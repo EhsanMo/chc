@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# Thin wrapper around the executable fat jar built by `mvn package`.
+set -euo pipefail
+
+script_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+jar="$script_dir/../target/chc.jar"
+
+if [[ ! -f "$jar" ]]; then
+  echo "chc.jar not found — run 'mvn package' first (looked in: $jar)" >&2
+  exit 1
+fi
+
+# A jar older than the sources silently audits the PREVIOUS build. This produced a phantom
+# "AuditCommand doesn't see the new detectors" blocker, and made the
+# before/after byte-identity check compare two runs of the same stale jar.
+if [[ -n "$(find "$script_dir/../src/main" "$script_dir/../pom.xml" -newer "$jar" -print -quit)" ]]; then
+  echo "chc.jar is older than src/main — run 'mvn package' first, or audits will run stale code." >&2
+  exit 1
+fi
+
+# Parallelized history/scoring keeps several commits' diffs+ASTs live at once (vs. one at a
+# time before), which needs more heap than the JVM's default ergonomic sizing on this box.
+exec java ${JAVA_OPTS:--Xmx8g -Xss32m -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath="$script_dir/../target/chc-heapdump.hprof"} -jar "$jar" "$@"

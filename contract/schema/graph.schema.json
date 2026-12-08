@@ -1,0 +1,183 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "graph.schema.json",
+  "title": "GraphEdge",
+  "description": "One line of `chc graph <root>` (JSONL; chc.structure.GraphJsonWriter): the structural metrics of one client->server pair. ca/cm/mm/icp and the Briand rollup (acaic..ommec) are counts; mpc = message-passing coupling; dac = data-abstraction coupling.",
+  "type": "object",
+  "properties": {
+    "client": {
+      "$ref": "common.schema.json#/definitions/fqn"
+    },
+    "server": {
+      "$ref": "common.schema.json#/definitions/fqn"
+    },
+    "uses": {
+      "type": "boolean"
+    },
+    "implAccessRatio": {
+      "$ref": "common.schema.json#/definitions/num"
+    },
+    "sumImplAlpha": {
+      "$ref": "common.schema.json#/definitions/num"
+    },
+    "sumIfaceAlpha": {
+      "$ref": "common.schema.json#/definitions/num"
+    },
+    "relationshipKind": {
+      "type": "string",
+      "enum": [
+        "ANCESTOR",
+        "OTHER"
+      ]
+    },
+    "dacPrime": {
+      "type": "boolean"
+    },
+    "dependencyKinds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "INHERITANCE",
+          "INTERFACE_IMPL",
+          "FIELD_TYPE",
+          "PARAM_TYPE",
+          "RETURN_TYPE",
+          "LOCAL_VAR",
+          "THROWS",
+          "ANNOTATION",
+          "GENERIC_BOUND",
+          "STATIC_IMPORT"
+        ]
+      }
+    },
+    "instabilityFactor": {
+      "$ref": "common.schema.json#/definitions/num"
+    },
+    "ca": {
+      "type": "integer"
+    },
+    "cm": {
+      "type": "integer"
+    },
+    "mm": {
+      "type": "integer"
+    },
+    "icp": {
+      "type": "integer"
+    },
+    "ihIcp": {
+      "type": "integer"
+    },
+    "nihIcp": {
+      "type": "integer"
+    },
+    "acaic": {
+      "type": "integer"
+    },
+    "acmic": {
+      "type": "integer"
+    },
+    "ammic": {
+      "type": "integer"
+    },
+    "ocaic": {
+      "type": "integer"
+    },
+    "ocmic": {
+      "type": "integer"
+    },
+    "ommic": {
+      "type": "integer"
+    },
+    "ifcaic": {
+      "type": "integer"
+    },
+    "ifcmic": {
+      "type": "integer"
+    },
+    "ifmmic": {
+      "type": "integer"
+    },
+    "dcaec": {
+      "type": "integer"
+    },
+    "dcmec": {
+      "type": "integer"
+    },
+    "dmmec": {
+      "type": "integer"
+    },
+    "fcaec": {
+      "type": "integer"
+    },
+    "fcmec": {
+      "type": "integer"
+    },
+    "fmmec": {
+      "type": "integer"
+    },
+    "ocaec": {
+      "type": "integer"
+    },
+    "ocmec": {
+      "type": "integer"
+    },
+    "ommec": {
+      "type": "integer"
+    },
+    "mpc": {
+      "type": "integer"
+    },
+    "dac": {
+      "type": "integer"
+    },
+    "usedApiSurfaceSize": {
+      "type": "integer"
+    },
+    "clientMethodCount": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "acaic",
+    "acmic",
+    "ammic",
+    "ca",
+    "client",
+    "clientMethodCount",
+    "cm",
+    "dac",
+    "dacPrime",
+    "dcaec",
+    "dcmec",
+    "dependencyKinds",
+    "dmmec",
+    "fcaec",
+    "fcmec",
+    "fmmec",
+    "icp",
+    "ifcaic",
+    "ifcmic",
+    "ifmmic",
+    "ihIcp",
+    "implAccessRatio",
+    "instabilityFactor",
+    "mm",
+    "mpc",
+    "nihIcp",
+    "ocaec",
+    "ocaic",
+    "ocmec",
+    "ocmic",
+    "ommec",
+    "ommic",
+    "relationshipKind",
+    "server",
+    "sumIfaceAlpha",
+    "sumImplAlpha",
+    "usedApiSurfaceSize",
+    "uses"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,125 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "common.schema.json",
+  "title": "chc common definitions",
+  "definitions": {
+    "num": {
+      "description": "A double written with Jackson `put(double)`. Jackson quotes non-finite values, so NaN/Infinity arrive as strings.",
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "string",
+          "enum": [
+            "NaN",
+            "Infinity",
+            "-Infinity"
+          ]
+        }
+      ],
+      "title": "Num"
+    },
+    "numOrNull": {
+      "description": "A double written with `putDoubleOrNull`: NaN/absent becomes null.",
+      "type": [
+        "number",
+        "null"
+      ],
+      "title": "NumOrNull"
+    },
+    "fqn": {
+      "type": "string",
+      "description": "Fully qualified Java type name.",
+      "title": "Fqn"
+    },
+    "holdout": {
+      "type": "object",
+      "properties": {
+        "cut": {
+          "$ref": "common.schema.json#/definitions/num"
+        },
+        "cutTime": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ISO instant of the cut, or null"
+        },
+        "trainTransactions": {
+          "type": "integer"
+        },
+        "testTransactions": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "cut",
+        "cutTime",
+        "testTransactions",
+        "trainTransactions"
+      ],
+      "additionalProperties": false,
+      "title": "Holdout"
+    },
+    "verdict": {
+      "type": "string",
+      "enum": [
+        "PREDICTIVE",
+        "SIZE_CONFOUNDED",
+        "NO_SIGNAL",
+        "INSUFFICIENT_EVIDENCE"
+      ],
+      "title": "Verdict"
+    },
+    "scorecardEntry": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "rho": {
+          "$ref": "common.schema.json#/definitions/numOrNull"
+        },
+        "auc": {
+          "$ref": "common.schema.json#/definitions/numOrNull"
+        },
+        "direction": {
+          "type": "integer"
+        },
+        "aucGivenSloc": {
+          "$ref": "common.schema.json#/definitions/numOrNull"
+        },
+        "precisionAtThreshold": {
+          "$ref": "common.schema.json#/definitions/numOrNull"
+        },
+        "recallAtThreshold": {
+          "$ref": "common.schema.json#/definitions/numOrNull"
+        },
+        "deltaStability": {
+          "$ref": "common.schema.json#/definitions/numOrNull"
+        },
+        "n": {
+          "type": "integer"
+        },
+        "verdict": {
+          "$ref": "#/definitions/verdict"
+        }
+      },
+      "required": [
+        "auc",
+        "aucGivenSloc",
+        "deltaStability",
+        "direction",
+        "n",
+        "name",
+        "precisionAtThreshold",
+        "recallAtThreshold",
+        "rho",
+        "verdict"
+      ],
+      "additionalProperties": false,
+      "title": "ScorecardEntry"
+    }
+  }
+}

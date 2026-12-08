@@ -1,0 +1,27 @@
+{
+  "id": "bridge-guava-splitter",
+  "rule": "BRIDGE",
+  "label": "confirmed-negative",
+  "status": "expected",
+  "source": {
+    "repository": "https://github.com/google/guava",
+    "revision": "14c81e523a4bae39b4329d6476e293867f3169c6",
+    "files": [
+      "guava/src/com/google/common/base/Splitter.java"
+    ],
+    "license": "Apache-2.0",
+    "trimming": "Javadoc comments removed; code and other comments as upstream."
+  },
+  "expect": [],
+  "forbid": [
+    {
+      "type": "BRIDGE",
+      "roles": {
+        "ABSTRACTION": [
+          "com.google.common.base.Splitter"
+        ]
+      }
+    }
+  ],
+  "justification": "No refined abstraction: Splitter is final, so nothing can refine it; its private Strategy (the splitting algorithm, supplied by lambdas in its static factories) is a Strategy. STRATEGY itself is a known miss here (scripts/pattern-known-cases G3), not asserted."
+}

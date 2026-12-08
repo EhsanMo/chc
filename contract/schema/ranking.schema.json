@@ -1,0 +1,111 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "ranking.schema.json",
+  "title": "RankingJson",
+  "description": "Written by chc.report.RankingJsonWriter. Calibrated pair ranking.",
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "RANKED",
+        "REFUSED"
+      ]
+    },
+    "usedMetrics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "clientLevelMetrics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "rankLabels": {
+      "type": "object",
+      "properties": {
+        "pooledRank": {
+          "type": "string"
+        },
+        "withinClientRank": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "pooledRank",
+        "withinClientRank"
+      ],
+      "additionalProperties": false,
+      "title": "RankLabels"
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "client": {
+            "$ref": "common.schema.json#/definitions/fqn"
+          },
+          "server": {
+            "$ref": "common.schema.json#/definitions/fqn"
+          },
+          "score": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          },
+          "pooledRank": {
+            "type": "integer"
+          },
+          "withinClientRank": {
+            "type": "integer"
+          },
+          "clientPairs": {
+            "type": "integer"
+          },
+          "metrics": {
+            "type": "object",
+            "description": "Metric name -> raw value and percentile.",
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "raw": {
+                  "$ref": "common.schema.json#/definitions/numOrNull"
+                },
+                "percentile": {
+                  "$ref": "common.schema.json#/definitions/numOrNull"
+                }
+              },
+              "required": [
+                "percentile",
+                "raw"
+              ],
+              "additionalProperties": false,
+              "title": "RankingMetric"
+            }
+          }
+        },
+        "required": [
+          "client",
+          "clientPairs",
+          "metrics",
+          "pooledRank",
+          "score",
+          "server",
+          "withinClientRank"
+        ],
+        "additionalProperties": false,
+        "title": "RankingRow"
+      }
+    }
+  },
+  "required": [
+    "clientLevelMetrics",
+    "rankLabels",
+    "rows",
+    "status",
+    "usedMetrics"
+  ],
+  "additionalProperties": false
+}

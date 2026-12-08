@@ -1,0 +1,56 @@
+/* Hotspots and Patterns pages. Tokens and shared primitives (panel, tbl, tag, chip, toolbar, tfoot, btn) live in index.css. */
+
+.hs-page h1 { font-size: var(--fs-lg); line-height: 1.15; font-weight: 600; letter-spacing: -0.01em; margin: 0; }
+.hs-page .stack { margin-top: 1rem; }
+
+.tabs { display: flex; gap: 1.5rem; border-bottom: 1px solid var(--line); margin-top: 1rem; }
+.tabs a {
+  padding: 0.55rem 0; color: var(--muted); border-bottom: 2px solid transparent; margin-bottom: -1px; font-weight: 500;
+}
+.tabs a.on { color: var(--ink); border-bottom-color: var(--accent); }
+.tabs a:hover { color: var(--ink); }
+
+.split { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 1rem; align-items: start; }
+
+.rowsel {
+  display: block; width: 100%; padding: 0; border: 0; background: none; color: inherit;
+  font: inherit; text-align: left; cursor: pointer;
+}
+.rowsel[aria-pressed="true"] { color: var(--accent); font-weight: 500; }
+.rowsel .pk { display: block; color: var(--muted); font-size: var(--fs-xs); overflow-wrap: anywhere; }
+.tbl tbody tr:hover td { background: var(--sunken); }
+.tbl .wrap { overflow-wrap: anywhere; }
+.pk { color: var(--muted); }
+
+.pager { display: flex; gap: 0.35rem; }
+.pager .btn { height: 26px; padding: 0 0.6rem; }
+
+.hint { padding: 1rem 1.1rem; color: var(--muted); display: flex; flex-direction: column; gap: 0.5rem; align-items: flex-start; }
+.hint p { margin: 0; }
+.hint ul { margin: 0.4rem 0 0; padding-left: 1.2rem; }
+
+.notice { padding: 0.75rem 1rem; border-radius: 6px; background: var(--med-bg); color: var(--med); }
+
+.detail h3 { padding: 0.9rem 1.1rem 0.2rem; }
+.detail h4 { padding: 0.9rem 1.1rem 0.4rem; font-size: var(--fs-xs); font-weight: 500; color: var(--muted); margin: 0; }
+.detail .sub { padding: 0 1.1rem 0.8rem; color: var(--muted); margin: 0; }
+.detail .fqn { font-family: var(--mono); font-size: var(--fs-sm); overflow-wrap: anywhere; padding-bottom: 0.2rem; }
+.detail .pad { padding: 0.9rem 1.1rem 0; }
+.detail .members li { display: flex; flex-direction: column; align-items: flex-start; gap: 0.1rem; }
+.detail .members .pk { font-size: var(--fs-xs); }
+.detail .actions { display: flex; gap: 0.6rem; flex-wrap: wrap; padding: 0.9rem 1.1rem; border-top: 1px solid var(--line); }
+
+.members { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.members li { padding: 0.55rem 1.1rem; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.members li:last-child { border-bottom: 0; }
+
+dl.def { margin: 0; display: grid; grid-template-columns: 1fr auto; }
+dl.def dt, dl.def dd { margin: 0; padding: 0.55rem 1.1rem; border-bottom: 1px solid var(--line); }
+dl.def dt { color: var(--ink-2); }
+dl.def dd { text-align: right; font-variant-numeric: tabular-nums; font-weight: 500; }
+dl.def dt:last-of-type, dl.def dd:last-of-type { border-bottom: 0; }
+
+@media (max-width: 820px) {
+  .split { grid-template-columns: minmax(0, 1fr); }
+  .tabs { gap: 1rem; }
+}

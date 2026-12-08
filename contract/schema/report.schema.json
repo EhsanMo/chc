@@ -1,0 +1,210 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "report.schema.json",
+  "title": "ReportJson",
+  "description": "Written by chc.report.ReportJsonWriter. One JSON object (not NDJSON). Pair-level scores. Undefined optional values are OMITTED here, unlike audit.json which writes null.",
+  "type": "object",
+  "properties": {
+    "repoPath": {
+      "type": "string"
+    },
+    "history": {
+      "type": "object",
+      "properties": {
+        "inputCount": {
+          "type": "integer"
+        },
+        "survivingTransactions": {
+          "type": "integer"
+        },
+        "innerClassEntitiesExcluded": {
+          "type": "integer"
+        },
+        "dropCounts": {
+          "type": "object",
+          "description": "Filter name -> dropped commits.",
+          "additionalProperties": {
+            "type": "integer"
+          }
+        }
+      },
+      "required": [
+        "dropCounts",
+        "innerClassEntitiesExcluded",
+        "inputCount",
+        "survivingTransactions"
+      ],
+      "additionalProperties": false,
+      "title": "HistorySummary"
+    },
+    "pairs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "client": {
+            "$ref": "common.schema.json#/definitions/fqn"
+          },
+          "server": {
+            "$ref": "common.schema.json#/definitions/fqn"
+          },
+          "headlineWindow": {
+            "type": "string",
+            "pattern": "^[0-9]+d$"
+          },
+          "clientMethodCount": {
+            "type": "integer"
+          },
+          "sumImplAlpha": {
+            "$ref": "common.schema.json#/definitions/num"
+          },
+          "sumIfaceAlpha": {
+            "$ref": "common.schema.json#/definitions/num"
+          },
+          "usedApiSurfaceSize": {
+            "type": "integer"
+          },
+          "implAccessRatio": {
+            "$ref": "common.schema.json#/definitions/num"
+          },
+          "edgeBirthSha": {
+            "type": "string"
+          },
+          "freqClient": {
+            "type": "integer"
+          },
+          "freqServer": {
+            "type": "integer"
+          },
+          "support": {
+            "type": "integer"
+          },
+          "confClientToServer": {
+            "type": "number"
+          },
+          "confServerToClient": {
+            "type": "number"
+          },
+          "p0": {
+            "$ref": "common.schema.json#/definitions/num"
+          },
+          "expectedFp": {
+            "$ref": "common.schema.json#/definitions/num"
+          },
+          "lift": {
+            "$ref": "common.schema.json#/definitions/num"
+          },
+          "pValue": {
+            "$ref": "common.schema.json#/definitions/num"
+          },
+          "reactionLag": {
+            "type": "object",
+            "properties": {
+              "reactionCount": {
+                "type": "integer"
+              },
+              "medianDays": {
+                "type": "integer"
+              },
+              "q3Days": {
+                "type": "integer"
+              },
+              "maxDays": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "maxDays",
+              "medianDays",
+              "q3Days",
+              "reactionCount"
+            ],
+            "additionalProperties": false,
+            "title": "ReactionLag"
+          },
+          "windows": {
+            "type": "object",
+            "propertyNames": {
+              "pattern": "^[0-9]+d$"
+            },
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "tp": {
+                  "type": "integer"
+                },
+                "fp": {
+                  "type": "integer"
+                },
+                "tn": {
+                  "type": "integer"
+                },
+                "fn": {
+                  "type": "integer"
+                },
+                "total": {
+                  "type": "integer"
+                },
+                "coChangeTruth": {
+                  "type": "integer"
+                },
+                "absorptionRate": {
+                  "type": "number"
+                },
+                "hidingCapacity": {
+                  "type": "number"
+                },
+                "leakRate": {
+                  "type": "number"
+                },
+                "exposureRate": {
+                  "type": "number"
+                },
+                "shield": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "coChangeTruth",
+                "fn",
+                "fp",
+                "tn",
+                "total",
+                "tp"
+              ],
+              "additionalProperties": false,
+              "description": "Propagation matrix for one co-change window. Rate keys are omitted (not null) when undefined.",
+              "title": "PropagationWindow"
+            }
+          }
+        },
+        "required": [
+          "client",
+          "clientMethodCount",
+          "expectedFp",
+          "freqClient",
+          "freqServer",
+          "headlineWindow",
+          "implAccessRatio",
+          "lift",
+          "p0",
+          "pValue",
+          "server",
+          "sumIfaceAlpha",
+          "sumImplAlpha",
+          "support",
+          "usedApiSurfaceSize",
+          "windows"
+        ],
+        "additionalProperties": false,
+        "title": "PairScore"
+      }
+    }
+  },
+  "required": [
+    "history",
+    "pairs",
+    "repoPath"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,33 @@
+{
+  "id": "adapter-wikipedia-runtime-provider",
+  "rule": "ADAPTER",
+  "label": "confirmed-positive",
+  "status": "expected",
+  "source": {
+    "repository": "https://en.wikipedia.org/wiki/Adapter_pattern",
+    "revision": "oldid=1340717395",
+    "files": [
+      "section 'Run-time adapter solution', first listing (StringProvider, ClassAFormat1)"
+    ],
+    "license": "CC BY-SA 4.0",
+    "trimming": "The listing verbatim plus an attribution comment and a package line; ClassA, which the page uses but never declares, added as a one-method stub."
+  },
+  "expect": [
+    {
+      "type": "ADAPTER",
+      "roles": {
+        "ADAPTER": [
+          "org.wikipedia.examples.ClassAFormat1"
+        ],
+        "TARGET": [
+          "org.wikipedia.examples.StringProvider"
+        ],
+        "ADAPTEE": [
+          "org.wikipedia.examples.ClassA"
+        ]
+      }
+    }
+  ],
+  "forbid": [],
+  "justification": "The page's run-time adapter: ClassAFormat1 implements the provider interface StringProvider (Target) by wrapping ClassA (Adaptee) and reformatting its getStringData() result."
+}

@@ -1,0 +1,6793 @@
+{
+  "status" : "RANKED",
+  "usedMetrics" : [ "cocc", "clientMethodCount", "usedApiSurfaceSize" ],
+  "clientLevelMetrics" : [ "clientMethodCount" ],
+  "rankLabels" : {
+    "pooledRank" : "Position among all (client, server) pairs in this repo, by score; ties broken by client then server.",
+    "withinClientRank" : "Position among this client's own dependencies, by the same score; equal scores share a rank. Client-level metrics (clientLevelMetrics) do not change it. Gated by the pooled holdout verdicts only: within-client predictive power is not calibrated per repo."
+  },
+  "rows" : [ {
+    "client" : "com.zaxxer.hikari.pool.PoolBase",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.9306418219461698,
+    "pooledRank" : 1,
+    "withinClientRank" : 1,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.29699601886576094,
+        "percentile" : 0.9161490683229814
+      },
+      "clientMethodCount" : {
+        "raw" : 26.0,
+        "percentile" : 0.8850931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 26.0,
+        "percentile" : 0.9906832298136646
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyConnection",
+    "server" : "com.zaxxer.hikari.pool.PoolEntry",
+    "score" : 0.9228778467908901,
+    "pooledRank" : 2,
+    "withinClientRank" : 1,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2952736723471326,
+        "percentile" : 0.9114906832298136
+      },
+      "clientMethodCount" : {
+        "raw" : 47.0,
+        "percentile" : 0.9580745341614907
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 8.0,
+        "percentile" : 0.8990683229813664
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.HikariPool",
+    "server" : "com.zaxxer.hikari.pool.PoolEntry",
+    "score" : 0.9151138716356108,
+    "pooledRank" : 3,
+    "withinClientRank" : 1,
+    "clientPairs" : 12,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2832234120640777,
+        "percentile" : 0.8804347826086957
+      },
+      "clientMethodCount" : {
+        "raw" : 30.0,
+        "percentile" : 0.9208074534161491
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 11.0,
+        "percentile" : 0.9440993788819876
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.HikariPool",
+    "server" : "com.zaxxer.hikari.pool.PoolBase",
+    "score" : 0.9037267080745343,
+    "pooledRank" : 4,
+    "withinClientRank" : 2,
+    "clientPairs" : 12,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2815171356641948,
+        "percentile" : 0.8742236024844721
+      },
+      "clientMethodCount" : {
+        "raw" : 30.0,
+        "percentile" : 0.9208074534161491
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 9.0,
+        "percentile" : 0.9161490683229814
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.HikariPool",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.8881987577639752,
+    "pooledRank" : 5,
+    "withinClientRank" : 3,
+    "clientPairs" : 12,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.21786385741920897,
+        "percentile" : 0.7608695652173914
+      },
+      "clientMethodCount" : {
+        "raw" : 30.0,
+        "percentile" : 0.9208074534161491
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 18.0,
+        "percentile" : 0.9829192546583851
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PoolBase",
+    "server" : "com.zaxxer.hikari.pool.ProxyConnection",
+    "score" : 0.8814699792960662,
+    "pooledRank" : 6,
+    "withinClientRank" : 2,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2859161467160628,
+        "percentile" : 0.8866459627329193
+      },
+      "clientMethodCount" : {
+        "raw" : 26.0,
+        "percentile" : 0.8850931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 7.0,
+        "percentile" : 0.8726708074534162
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyConnection",
+    "server" : "com.zaxxer.hikari.pool.ProxyFactory",
+    "score" : 0.874223602484472,
+    "pooledRank" : 7,
+    "withinClientRank" : 2,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.3387935650644546,
+        "percentile" : 0.9332298136645962
+      },
+      "clientMethodCount" : {
+        "raw" : 47.0,
+        "percentile" : 0.9580745341614907
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnections",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.8623188405797103,
+    "pooledRank" : 8,
+    "withinClientRank" : 1,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.20885805853711437,
+        "percentile" : 0.7484472049689441
+      },
+      "clientMethodCount" : {
+        "raw" : 25.0,
+        "percentile" : 0.8509316770186336
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 20.0,
+        "percentile" : 0.9875776397515528
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.HikariPool",
+    "server" : "com.zaxxer.hikari.util.ConcurrentBag",
+    "score" : 0.8592132505175982,
+    "pooledRank" : 9,
+    "withinClientRank" : 4,
+    "clientPairs" : 12,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.19369432890988053,
+        "percentile" : 0.6956521739130435
+      },
+      "clientMethodCount" : {
+        "raw" : 30.0,
+        "percentile" : 0.9208074534161491
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 13.0,
+        "percentile" : 0.9611801242236024
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestValidation",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.8586956521739131,
+    "pooledRank" : 10,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.23926974975671889,
+        "percentile" : 0.8198757763975155
+      },
+      "clientMethodCount" : {
+        "raw" : 16.0,
+        "percentile" : 0.7593167701863354
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 29.0,
+        "percentile" : 0.9968944099378882
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnections",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.8581780538302278,
+    "pooledRank" : 11,
+    "withinClientRank" : 2,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.19926083524942267,
+        "percentile" : 0.7236024844720497
+      },
+      "clientMethodCount" : {
+        "raw" : 25.0,
+        "percentile" : 0.8509316770186336
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 37.0,
+        "percentile" : 1.0
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyStatement",
+    "server" : "com.zaxxer.hikari.pool.ProxyConnection",
+    "score" : 0.8576604554865425,
+    "pooledRank" : 12,
+    "withinClientRank" : 1,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.42744355003147216,
+        "percentile" : 0.9627329192546584
+      },
+      "clientMethodCount" : {
+        "raw" : 24.0,
+        "percentile" : 0.8291925465838509
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 5.0,
+        "percentile" : 0.781055900621118
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.HikariDataSource",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.85351966873706,
+    "pooledRank" : 13,
+    "withinClientRank" : 1,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.22604249033965884,
+        "percentile" : 0.7888198757763976
+      },
+      "clientMethodCount" : {
+        "raw" : 21.0,
+        "percentile" : 0.8183229813664596
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 12.0,
+        "percentile" : 0.953416149068323
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.HikariDataSource",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.8297101449275361,
+    "pooledRank" : 14,
+    "withinClientRank" : 2,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.19853865160110923,
+        "percentile" : 0.717391304347826
+      },
+      "clientMethodCount" : {
+        "raw" : 21.0,
+        "percentile" : 0.8183229813664596
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 12.0,
+        "percentile" : 0.953416149068323
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.mocks.StubPreparedStatement",
+    "server" : "com.zaxxer.hikari.mocks.StubStatement",
+    "score" : 0.8198757763975154,
+    "pooledRank" : 15,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.568286067304789,
+        "percentile" : 0.9813664596273292
+      },
+      "clientMethodCount" : {
+        "raw" : 97.0,
+        "percentile" : 1.0
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.HikariConfig",
+    "server" : "com.zaxxer.hikari.util.PropertyElf",
+    "score" : 0.8178053830227743,
+    "pooledRank" : 16,
+    "withinClientRank" : 1,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2398912236689547,
+        "percentile" : 0.8245341614906833
+      },
+      "clientMethodCount" : {
+        "raw" : 93.0,
+        "percentile" : 0.9875776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.HikariConfig",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.8131469979296067,
+    "pooledRank" : 17,
+    "withinClientRank" : 2,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1990340803459692,
+        "percentile" : 0.7204968944099379
+      },
+      "clientMethodCount" : {
+        "raw" : 93.0,
+        "percentile" : 0.9875776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PoolBase",
+    "server" : "com.zaxxer.hikari.metrics.IMetricsTracker",
+    "score" : 0.7934782608695651,
+    "pooledRank" : 18,
+    "withinClientRank" : 3,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.19790525453206256,
+        "percentile" : 0.7142857142857143
+      },
+      "clientMethodCount" : {
+        "raw" : 26.0,
+        "percentile" : 0.8850931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 5.0,
+        "percentile" : 0.781055900621118
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PostgresTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.7867494824016563,
+    "pooledRank" : 19,
+    "withinClientRank" : 1,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.15940669682594522,
+        "percentile" : 0.6055900621118012
+      },
+      "clientMethodCount" : {
+        "raw" : 17.0,
+        "percentile" : 0.7717391304347826
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 18.0,
+        "percentile" : 0.9829192546583851
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnections",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.7857142857142857,
+    "pooledRank" : 20,
+    "withinClientRank" : 3,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.13636029368212357,
+        "percentile" : 0.5124223602484472
+      },
+      "clientMethodCount" : {
+        "raw" : 25.0,
+        "percentile" : 0.8509316770186336
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 28.0,
+        "percentile" : 0.9937888198757764
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.HikariPool",
+    "server" : "com.zaxxer.hikari.metrics.PoolStats",
+    "score" : 0.7805383022774327,
+    "pooledRank" : 21,
+    "withinClientRank" : 5,
+    "clientPairs" : 12,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.15487155119346904,
+        "percentile" : 0.593167701863354
+      },
+      "clientMethodCount" : {
+        "raw" : 30.0,
+        "percentile" : 0.9208074534161491
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyResultSet",
+    "server" : "com.zaxxer.hikari.pool.ProxyConnection",
+    "score" : 0.7795031055900621,
+    "pooledRank" : 22,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.3273205566062238,
+        "percentile" : 0.9285714285714286
+      },
+      "clientMethodCount" : {
+        "raw" : 9.0,
+        "percentile" : 0.6785714285714286
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PoolEntry",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.7722567287784678,
+    "pooledRank" : 23,
+    "withinClientRank" : 1,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2832234120640777,
+        "percentile" : 0.8804347826086957
+      },
+      "clientMethodCount" : {
+        "raw" : 18.0,
+        "percentile" : 0.7950310559006211
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusMetricsTrackerTest",
+    "server" : "com.zaxxer.hikari.metrics.IMetricsTracker",
+    "score" : 0.7712215320910972,
+    "pooledRank" : 24,
+    "withinClientRank" : 1,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.22194725597120385,
+        "percentile" : 0.7763975155279503
+      },
+      "clientMethodCount" : {
+        "raw" : 10.0,
+        "percentile" : 0.7096273291925466
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestPropertySetter",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.7712215320910972,
+    "pooledRank" : 25,
+    "withinClientRank" : 1,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.21860973296292568,
+        "percentile" : 0.7639751552795031
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 17.0,
+        "percentile" : 0.9767080745341615
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PoolBase",
+    "server" : "com.zaxxer.hikari.pool.PoolEntry",
+    "score" : 0.7650103519668736,
+    "pooledRank" : 26,
+    "withinClientRank" : 4,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2197531887305123,
+        "percentile" : 0.7686335403726708
+      },
+      "clientMethodCount" : {
+        "raw" : 26.0,
+        "percentile" : 0.8850931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyDatabaseMetaData",
+    "server" : "com.zaxxer.hikari.pool.ProxyConnection",
+    "score" : 0.7650103519668736,
+    "pooledRank" : 27,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.19787902640047547,
+        "percentile" : 0.7111801242236024
+      },
+      "clientMethodCount" : {
+        "raw" : 32.0,
+        "percentile" : 0.9425465838509317
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.util.PropertyElfTest",
+    "server" : "com.zaxxer.hikari.mocks.TestObject",
+    "score" : 0.7644927536231885,
+    "pooledRank" : 28,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.5701140346630423,
+        "percentile" : 0.984472049689441
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 10.0,
+        "percentile" : 0.9316770186335404
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyFactory",
+    "server" : "com.zaxxer.hikari.pool.ProxyConnection",
+    "score" : 0.7624223602484471,
+    "pooledRank" : 29,
+    "withinClientRank" : 1,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.3387935650644546,
+        "percentile" : 0.9332298136645962
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 5.0,
+        "percentile" : 0.781055900621118
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.HikariPool",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.7577639751552795,
+    "pooledRank" : 30,
+    "withinClientRank" : 6,
+    "clientPairs" : 12,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.16729353067322977,
+        "percentile" : 0.6211180124223602
+      },
+      "clientMethodCount" : {
+        "raw" : 30.0,
+        "percentile" : 0.9208074534161491
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.HikariPool",
+    "server" : "com.zaxxer.hikari.util.SuspendResumeLock",
+    "score" : 0.756728778467909,
+    "pooledRank" : 31,
+    "withinClientRank" : 7,
+    "clientPairs" : 12,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.13734556992321534,
+        "percentile" : 0.5217391304347826
+      },
+      "clientMethodCount" : {
+        "raw" : 30.0,
+        "percentile" : 0.9208074534161491
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.HikariCPCollectorTest",
+    "server" : "com.zaxxer.hikari.metrics.prometheus.HikariCPCollector",
+    "score" : 0.7525879917184265,
+    "pooledRank" : 32,
+    "withinClientRank" : 1,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.34282697026247294,
+        "percentile" : 0.937888198757764
+      },
+      "clientMethodCount" : {
+        "raw" : 9.0,
+        "percentile" : 0.6785714285714286
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ShutdownTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.7479296066252589,
+    "pooledRank" : 33,
+    "withinClientRank" : 1,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.13885082737002616,
+        "percentile" : 0.5341614906832298
+      },
+      "clientMethodCount" : {
+        "raw" : 11.0,
+        "percentile" : 0.7375776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 15.0,
+        "percentile" : 0.9720496894409938
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.HikariPool",
+    "server" : "com.zaxxer.hikari.pool.ProxyLeakTaskFactory",
+    "score" : 0.743271221532091,
+    "pooledRank" : 34,
+    "withinClientRank" : 8,
+    "clientPairs" : 12,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.18238517669601825,
+        "percentile" : 0.6677018633540373
+      },
+      "clientMethodCount" : {
+        "raw" : 30.0,
+        "percentile" : 0.9208074534161491
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnections",
+    "server" : "com.zaxxer.hikari.mocks.StubDataSource",
+    "score" : 0.7422360248447205,
+    "pooledRank" : 35,
+    "withinClientRank" : 4,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.13446756759632847,
+        "percentile" : 0.5031055900621118
+      },
+      "clientMethodCount" : {
+        "raw" : 25.0,
+        "percentile" : 0.8509316770186336
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 7.0,
+        "percentile" : 0.8726708074534162
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PoolEntry",
+    "server" : "com.zaxxer.hikari.pool.PoolBase",
+    "score" : 0.7349896480331263,
+    "pooledRank" : 36,
+    "withinClientRank" : 2,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2197531887305123,
+        "percentile" : 0.7686335403726708
+      },
+      "clientMethodCount" : {
+        "raw" : 18.0,
+        "percentile" : 0.7950310559006211
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnections",
+    "server" : "com.zaxxer.hikari.mocks.StubConnection",
+    "score" : 0.7261904761904763,
+    "pooledRank" : 37,
+    "withinClientRank" : 5,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.19183588130157822,
+        "percentile" : 0.6863354037267081
+      },
+      "clientMethodCount" : {
+        "raw" : 25.0,
+        "percentile" : 0.8509316770186336
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestMBean",
+    "server" : "com.zaxxer.hikari.HikariConfigMXBean",
+    "score" : 0.7246376811594203,
+    "pooledRank" : 38,
+    "withinClientRank" : 1,
+    "clientPairs" : 8,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.25601318002523477,
+        "percentile" : 0.8416149068322981
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 7.0,
+        "percentile" : 0.8726708074534162
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusHistogramMetricsTrackerFactoryTest",
+    "server" : "com.zaxxer.hikari.metrics.prometheus.PrometheusHistogramMetricsTrackerFactory",
+    "score" : 0.722567287784679,
+    "pooledRank" : 39,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.3801488736443723,
+        "percentile" : 0.953416149068323
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnections",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.7220496894409938,
+    "pooledRank" : 40,
+    "withinClientRank" : 6,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.13247245603488456,
+        "percentile" : 0.48757763975155277
+      },
+      "clientMethodCount" : {
+        "raw" : 25.0,
+        "percentile" : 0.8509316770186336
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.datasource.TestSealedConfig",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.7204968944099379,
+    "pooledRank" : 41,
+    "withinClientRank" : 1,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.23890593601479507,
+        "percentile" : 0.8167701863354038
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 14.0,
+        "percentile" : 0.967391304347826
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnections",
+    "server" : "com.zaxxer.hikari.pool.ProxyConnection",
+    "score" : 0.718944099378882,
+    "pooledRank" : 42,
+    "withinClientRank" : 7,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.18144400795258475,
+        "percentile" : 0.6645962732919255
+      },
+      "clientMethodCount" : {
+        "raw" : 25.0,
+        "percentile" : 0.8509316770186336
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyResultSet",
+    "server" : "com.zaxxer.hikari.pool.ProxyStatement",
+    "score" : 0.7184265010351968,
+    "pooledRank" : 43,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.6168241791476337,
+        "percentile" : 0.9984472049689441
+      },
+      "clientMethodCount" : {
+        "raw" : 9.0,
+        "percentile" : 0.6785714285714286
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ShutdownTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.7065217391304347,
+    "pooledRank" : 44,
+    "withinClientRank" : 2,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.11575347419840436,
+        "percentile" : 0.42857142857142855
+      },
+      "clientMethodCount" : {
+        "raw" : 11.0,
+        "percentile" : 0.7375776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 12.0,
+        "percentile" : 0.953416149068323
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ShutdownTest",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.703416149068323,
+    "pooledRank" : 45,
+    "withinClientRank" : 3,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.13415134561449535,
+        "percentile" : 0.5
+      },
+      "clientMethodCount" : {
+        "raw" : 11.0,
+        "percentile" : 0.7375776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 7.0,
+        "percentile" : 0.8726708074534162
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.HikariConfig",
+    "server" : "com.zaxxer.hikari.util.Credentials",
+    "score" : 0.7023809523809524,
+    "pooledRank" : 46,
+    "withinClientRank" : 3,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.10562980759148481,
+        "percentile" : 0.38819875776397517
+      },
+      "clientMethodCount" : {
+        "raw" : 93.0,
+        "percentile" : 0.9875776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestElf",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.7018633540372671,
+    "pooledRank" : 47,
+    "withinClientRank" : 1,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.20072014842612668,
+        "percentile" : 0.7267080745341615
+      },
+      "clientMethodCount" : {
+        "raw" : 11.0,
+        "percentile" : 0.7375776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusMetricsTrackerFactoryTest",
+    "server" : "com.zaxxer.hikari.metrics.prometheus.PrometheusMetricsTrackerFactory",
+    "score" : 0.6987577639751553,
+    "pooledRank" : 48,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.3555554808858657,
+        "percentile" : 0.9409937888198758
+      },
+      "clientMethodCount" : {
+        "raw" : 6.0,
+        "percentile" : 0.5139751552795031
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusHistogramMetricsTracker",
+    "server" : "com.zaxxer.hikari.metrics.prometheus.HikariCPCollector",
+    "score" : 0.6966873706004141,
+    "pooledRank" : 49,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.23627189960085979,
+        "percentile" : 0.8136645962732919
+      },
+      "clientMethodCount" : {
+        "raw" : 8.0,
+        "percentile" : 0.6350931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestIsRunning",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.6935817805383021,
+    "pooledRank" : 50,
+    "withinClientRank" : 1,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.19238551917837438,
+        "percentile" : 0.6894409937888198
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 10.0,
+        "percentile" : 0.9316770186335404
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.MiscTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.6920289855072465,
+    "pooledRank" : 51,
+    "withinClientRank" : 1,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.22428435676697706,
+        "percentile" : 0.782608695652174
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 9.0,
+        "percentile" : 0.9161490683229814
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnections",
+    "server" : "com.zaxxer.hikari.HikariPoolMXBean",
+    "score" : 0.6915113871635611,
+    "pooledRank" : 52,
+    "withinClientRank" : 8,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.20837004618864213,
+        "percentile" : 0.7453416149068323
+      },
+      "clientMethodCount" : {
+        "raw" : 25.0,
+        "percentile" : 0.8509316770186336
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestJNDI",
+    "server" : "com.zaxxer.hikari.HikariJNDIFactory",
+    "score" : 0.6915113871635611,
+    "pooledRank" : 53,
+    "withinClientRank" : 1,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.4354756529141365,
+        "percentile" : 0.9658385093167702
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusMetricsTracker",
+    "server" : "com.zaxxer.hikari.metrics.prometheus.HikariCPCollector",
+    "score" : 0.6894409937888198,
+    "pooledRank" : 54,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2296843739684796,
+        "percentile" : 0.7919254658385093
+      },
+      "clientMethodCount" : {
+        "raw" : 8.0,
+        "percentile" : 0.6350931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyConnection",
+    "server" : "com.zaxxer.hikari.pool.ProxyLeakTask",
+    "score" : 0.6894409937888198,
+    "pooledRank" : 55,
+    "withinClientRank" : 3,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1269181006342925,
+        "percentile" : 0.468944099378882
+      },
+      "clientMethodCount" : {
+        "raw" : 47.0,
+        "percentile" : 0.9580745341614907
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.HikariCPCollectorTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.6806418219461697,
+    "pooledRank" : 56,
+    "withinClientRank" : 2,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.11685171140921995,
+        "percentile" : 0.43167701863354035
+      },
+      "clientMethodCount" : {
+        "raw" : 9.0,
+        "percentile" : 0.6785714285714286
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 10.0,
+        "percentile" : 0.9316770186335404
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ConnectionStateTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.6806418219461697,
+    "pooledRank" : 57,
+    "withinClientRank" : 1,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.15195376524740203,
+        "percentile" : 0.5838509316770186
+      },
+      "clientMethodCount" : {
+        "raw" : 6.0,
+        "percentile" : 0.5139751552795031
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 11.0,
+        "percentile" : 0.9440993788819876
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.HikariConfig",
+    "server" : "com.zaxxer.hikari.HikariConfigMXBean",
+    "score" : 0.6801242236024846,
+    "pooledRank" : 58,
+    "withinClientRank" : 4,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2799551188304626,
+        "percentile" : 0.8664596273291926
+      },
+      "clientMethodCount" : {
+        "raw" : 93.0,
+        "percentile" : 0.9875776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.CodahaleMetricsTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.6801242236024844,
+    "pooledRank" : 59,
+    "withinClientRank" : 1,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.13520390767534754,
+        "percentile" : 0.5062111801242236
+      },
+      "clientMethodCount" : {
+        "raw" : 8.0,
+        "percentile" : 0.6350931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 8.0,
+        "percentile" : 0.8990683229813664
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyConnection",
+    "server" : "com.zaxxer.hikari.pool.PoolBase",
+    "score" : 0.6770186335403726,
+    "pooledRank" : 60,
+    "withinClientRank" : 4,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2859161467160628,
+        "percentile" : 0.8866459627329193
+      },
+      "clientMethodCount" : {
+        "raw" : 47.0,
+        "percentile" : 0.9580745341614907
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnectionTimeoutRetry",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.6728778467908901,
+    "pooledRank" : 61,
+    "withinClientRank" : 1,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.131569274040782,
+        "percentile" : 0.484472049689441
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 13.0,
+        "percentile" : 0.9611801242236024
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.HikariPool",
+    "server" : "com.zaxxer.hikari.pool.ProxyConnection",
+    "score" : 0.6713250517598345,
+    "pooledRank" : 62,
+    "withinClientRank" : 9,
+    "clientPairs" : 12,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1660652326507728,
+        "percentile" : 0.6149068322981367
+      },
+      "clientMethodCount" : {
+        "raw" : 30.0,
+        "percentile" : 0.9208074534161491
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyStatement",
+    "server" : "com.zaxxer.hikari.pool.ProxyResultSet",
+    "score" : 0.6713250517598345,
+    "pooledRank" : 63,
+    "withinClientRank" : 2,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.6168241791476337,
+        "percentile" : 0.9984472049689441
+      },
+      "clientMethodCount" : {
+        "raw" : 24.0,
+        "percentile" : 0.8291925465838509
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.mocks.StubStatement",
+    "server" : "com.zaxxer.hikari.mocks.StubResultSet",
+    "score" : 0.6692546583850931,
+    "pooledRank" : 64,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.27882039094949485,
+        "percentile" : 0.8633540372670807
+      },
+      "clientMethodCount" : {
+        "raw" : 47.0,
+        "percentile" : 0.9580745341614907
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.util.TestFastList",
+    "server" : "com.zaxxer.hikari.util.FastList",
+    "score" : 0.6687370600414079,
+    "pooledRank" : 65,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.12656817937998277,
+        "percentile" : 0.4658385093167702
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 14.0,
+        "percentile" : 0.967391304347826
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConcurrentBag",
+    "server" : "com.zaxxer.hikari.util.ConcurrentBag",
+    "score" : 0.6635610766045549,
+    "pooledRank" : 66,
+    "withinClientRank" : 1,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.22436567397491053,
+        "percentile" : 0.7857142857142857
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 10.0,
+        "percentile" : 0.9316770186335404
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestMBean",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.6620082815734989,
+    "pooledRank" : 67,
+    "withinClientRank" : 2,
+    "clientPairs" : 8,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.14078083365549485,
+        "percentile" : 0.5496894409937888
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 17.0,
+        "percentile" : 0.9767080745341615
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestIsRunning",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.6594202898550725,
+    "pooledRank" : 68,
+    "withinClientRank" : 2,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.17688209786151168,
+        "percentile" : 0.6459627329192547
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 7.0,
+        "percentile" : 0.8726708074534162
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PostgresTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.6542443064182195,
+    "pooledRank" : 69,
+    "withinClientRank" : 2,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.09847646683508565,
+        "percentile" : 0.36335403726708076
+      },
+      "clientMethodCount" : {
+        "raw" : 17.0,
+        "percentile" : 0.7717391304347826
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.CodahaleMetricsTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.6495859213250518,
+    "pooledRank" : 70,
+    "withinClientRank" : 2,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.12032246962028008,
+        "percentile" : 0.4409937888198758
+      },
+      "clientMethodCount" : {
+        "raw" : 8.0,
+        "percentile" : 0.6350931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 7.0,
+        "percentile" : 0.8726708074534162
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyDatabaseMetaData",
+    "server" : "com.zaxxer.hikari.pool.ProxyFactory",
+    "score" : 0.6485507246376812,
+    "pooledRank" : 71,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1377734089429076,
+        "percentile" : 0.5248447204968945
+      },
+      "clientMethodCount" : {
+        "raw" : 32.0,
+        "percentile" : 0.9425465838509317
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PoolBase",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.648550724637681,
+    "pooledRank" : 72,
+    "withinClientRank" : 5,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2815171356641948,
+        "percentile" : 0.8742236024844721
+      },
+      "clientMethodCount" : {
+        "raw" : 26.0,
+        "percentile" : 0.8850931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.HikariConfigMXBean",
+    "server" : "com.zaxxer.hikari.util.Credentials",
+    "score" : 0.6480331262939958,
+    "pooledRank" : 73,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.3589097532037513,
+        "percentile" : 0.9472049689440993
+      },
+      "clientMethodCount" : {
+        "raw" : 20.0,
+        "percentile" : 0.8105590062111802
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.HikariConfig",
+    "server" : "com.zaxxer.hikari.HikariCredentialsProvider",
+    "score" : 0.6459627329192547,
+    "pooledRank" : 74,
+    "withinClientRank" : 5,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.12898048002784387,
+        "percentile" : 0.4720496894409938
+      },
+      "clientMethodCount" : {
+        "raw" : 93.0,
+        "percentile" : 0.9875776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.HikariCPCollectorTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.6444099378881988,
+    "pooledRank" : 75,
+    "withinClientRank" : 3,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.10373383566156855,
+        "percentile" : 0.38198757763975155
+      },
+      "clientMethodCount" : {
+        "raw" : 9.0,
+        "percentile" : 0.6785714285714286
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 7.0,
+        "percentile" : 0.8726708074534162
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestMBean",
+    "server" : "com.zaxxer.hikari.HikariPoolMXBean",
+    "score" : 0.6444099378881987,
+    "pooledRank" : 76,
+    "withinClientRank" : 3,
+    "clientPairs" : 8,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2081547796993732,
+        "percentile" : 0.7422360248447205
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestHibernate",
+    "server" : "com.zaxxer.hikari.hibernate.HikariConnectionProvider",
+    "score" : 0.6387163561076604,
+    "pooledRank" : 77,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.5596247457075016,
+        "percentile" : 0.9782608695652174
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 7.0,
+        "percentile" : 0.8726708074534162
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.mocks.StubConnection",
+    "server" : "com.zaxxer.hikari.mocks.StubBaseConnection",
+    "score" : 0.6371635610766045,
+    "pooledRank" : 78,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.209183951209265,
+        "percentile" : 0.7515527950310559
+      },
+      "clientMethodCount" : {
+        "raw" : 57.0,
+        "percentile" : 0.9736024844720497
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyConnection",
+    "server" : "com.zaxxer.hikari.util.FastList",
+    "score" : 0.6371635610766045,
+    "pooledRank" : 79,
+    "withinClientRank" : 5,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.04845853234811212,
+        "percentile" : 0.08074534161490683
+      },
+      "clientMethodCount" : {
+        "raw" : 47.0,
+        "percentile" : 0.9580745341614907
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 7.0,
+        "percentile" : 0.8726708074534162
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusMetricsTrackerTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.6309523809523809,
+    "pooledRank" : 80,
+    "withinClientRank" : 2,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.07574332215272815,
+        "percentile" : 0.2391304347826087
+      },
+      "clientMethodCount" : {
+        "raw" : 10.0,
+        "percentile" : 0.7096273291925466
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 11.0,
+        "percentile" : 0.9440993788819876
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PoolEntry",
+    "server" : "com.zaxxer.hikari.pool.ProxyConnection",
+    "score" : 0.6309523809523808,
+    "pooledRank" : 81,
+    "withinClientRank" : 3,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2952736723471326,
+        "percentile" : 0.9114906832298136
+      },
+      "clientMethodCount" : {
+        "raw" : 18.0,
+        "percentile" : 0.7950310559006211
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PoolEntry",
+    "server" : "com.zaxxer.hikari.pool.ProxyFactory",
+    "score" : 0.6257763975155279,
+    "pooledRank" : 82,
+    "withinClientRank" : 4,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2898088843338316,
+        "percentile" : 0.8959627329192547
+      },
+      "clientMethodCount" : {
+        "raw" : 18.0,
+        "percentile" : 0.7950310559006211
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.HikariPool",
+    "server" : "com.zaxxer.hikari.util.ClockSource",
+    "score" : 0.624223602484472,
+    "pooledRank" : 83,
+    "withinClientRank" : 10,
+    "clientPairs" : 12,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.07148123328030538,
+        "percentile" : 0.2204968944099379
+      },
+      "clientMethodCount" : {
+        "raw" : 30.0,
+        "percentile" : 0.9208074534161491
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestMBean",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.6226708074534161,
+    "pooledRank" : 84,
+    "withinClientRank" : 4,
+    "clientPairs" : 8,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.13609290460604415,
+        "percentile" : 0.5093167701863354
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 8.0,
+        "percentile" : 0.8990683229813664
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PoolBase",
+    "server" : "com.zaxxer.hikari.util.Credentials",
+    "score" : 0.620600414078675,
+    "pooledRank" : 85,
+    "withinClientRank" : 6,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.09523422619409641,
+        "percentile" : 0.33540372670807456
+      },
+      "clientMethodCount" : {
+        "raw" : 26.0,
+        "percentile" : 0.8850931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusMetricsTrackerTest",
+    "server" : "com.zaxxer.hikari.metrics.prometheus.PrometheusMetricsTrackerFactory",
+    "score" : 0.6195652173913043,
+    "pooledRank" : 86,
+    "withinClientRank" : 3,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.18544768729613573,
+        "percentile" : 0.6708074534161491
+      },
+      "clientMethodCount" : {
+        "raw" : 10.0,
+        "percentile" : 0.7096273291925466
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyLeakTaskFactory",
+    "server" : "com.zaxxer.hikari.pool.ProxyLeakTask",
+    "score" : 0.6164596273291926,
+    "pooledRank" : 87,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.606507588801448,
+        "percentile" : 0.9937888198757764
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PoolBase",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.6149068322981366,
+    "pooledRank" : 88,
+    "withinClientRank" : 7,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.13141707129076158,
+        "percentile" : 0.4813664596273292
+      },
+      "clientMethodCount" : {
+        "raw" : 26.0,
+        "percentile" : 0.8850931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestIsRunning",
+    "server" : "com.zaxxer.hikari.HikariPoolMXBean",
+    "score" : 0.6149068322981366,
+    "pooledRank" : 89,
+    "withinClientRank" : 3,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2949996103626351,
+        "percentile" : 0.906832298136646
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.MiscTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.613871635610766,
+    "pooledRank" : 90,
+    "withinClientRank" : 2,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.18932837617338713,
+        "percentile" : 0.6832298136645962
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 5.0,
+        "percentile" : 0.781055900621118
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.Dropwizard5MetricsTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.6128364389233955,
+    "pooledRank" : 91,
+    "withinClientRank" : 1,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.11903245061748624,
+        "percentile" : 0.43788819875776397
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.HikariPool",
+    "server" : "com.zaxxer.hikari.HikariPoolMXBean",
+    "score" : 0.6123188405797101,
+    "pooledRank" : 92,
+    "withinClientRank" : 11,
+    "clientPairs" : 12,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.20122228482667695,
+        "percentile" : 0.7298136645962733
+      },
+      "clientMethodCount" : {
+        "raw" : 30.0,
+        "percentile" : 0.9208074534161491
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusHistogramMetricsTrackerTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.6061076604554865,
+    "pooledRank" : 93,
+    "withinClientRank" : 1,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.07917192404619498,
+        "percentile" : 0.2515527950310559
+      },
+      "clientMethodCount" : {
+        "raw" : 8.0,
+        "percentile" : 0.6350931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 10.0,
+        "percentile" : 0.9316770186335404
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.dropwizard.Dropwizard5MetricsTracker",
+    "server" : "com.zaxxer.hikari.metrics.IMetricsTracker",
+    "score" : 0.605072463768116,
+    "pooledRank" : 94,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.36925338622323606,
+        "percentile" : 0.9503105590062112
+      },
+      "clientMethodCount" : {
+        "raw" : 9.0,
+        "percentile" : 0.6785714285714286
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.dropwizard.CodaHaleMetricsTracker",
+    "server" : "com.zaxxer.hikari.metrics.IMetricsTracker",
+    "score" : 0.6030020703933747,
+    "pooledRank" : 95,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.3589022604738772,
+        "percentile" : 0.9440993788819876
+      },
+      "clientMethodCount" : {
+        "raw" : 9.0,
+        "percentile" : 0.6785714285714286
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestPropertySetter",
+    "server" : "com.zaxxer.hikari.util.PropertyElf",
+    "score" : 0.6019668737060041,
+    "pooledRank" : 96,
+    "withinClientRank" : 2,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.21212201610567955,
+        "percentile" : 0.7546583850931677
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyConnection",
+    "server" : "com.zaxxer.hikari.SQLExceptionOverride",
+    "score" : 0.6009316770186335,
+    "pooledRank" : 97,
+    "withinClientRank" : 6,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.17999357047778441,
+        "percentile" : 0.6583850931677019
+      },
+      "clientMethodCount" : {
+        "raw" : 47.0,
+        "percentile" : 0.9580745341614907
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestValidation",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.599896480331263,
+    "pooledRank" : 98,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.14689111209760006,
+        "percentile" : 0.562111801242236
+      },
+      "clientMethodCount" : {
+        "raw" : 16.0,
+        "percentile" : 0.7593167701863354
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PoolBase",
+    "server" : "com.zaxxer.hikari.util.ClockSource",
+    "score" : 0.5998964803312629,
+    "pooledRank" : 99,
+    "withinClientRank" : 8,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.08381152516719696,
+        "percentile" : 0.2732919254658385
+      },
+      "clientMethodCount" : {
+        "raw" : 26.0,
+        "percentile" : 0.8850931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ShutdownTest",
+    "server" : "com.zaxxer.hikari.mocks.StubConnection",
+    "score" : 0.5947204968944099,
+    "pooledRank" : 100,
+    "withinClientRank" : 4,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.14747012851824498,
+        "percentile" : 0.5683229813664596
+      },
+      "clientMethodCount" : {
+        "raw" : 11.0,
+        "percentile" : 0.7375776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyPreparedStatement",
+    "server" : "com.zaxxer.hikari.pool.ProxyConnection",
+    "score" : 0.5942028985507246,
+    "pooledRank" : 101,
+    "withinClientRank" : 1,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2572627588881661,
+        "percentile" : 0.84472049689441
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestMetricsBase",
+    "server" : "com.zaxxer.hikari.metrics.MetricsTrackerFactory",
+    "score" : 0.5890269151138715,
+    "pooledRank" : 102,
+    "withinClientRank" : 1,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.24217297769050816,
+        "percentile" : 0.8291925465838509
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PoolBase",
+    "server" : "com.zaxxer.hikari.HikariCredentialsProvider",
+    "score" : 0.5869565217391304,
+    "pooledRank" : 103,
+    "withinClientRank" : 9,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.10745963951611616,
+        "percentile" : 0.39751552795031053
+      },
+      "clientMethodCount" : {
+        "raw" : 26.0,
+        "percentile" : 0.8850931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusMetricsTrackerFactory",
+    "server" : "com.zaxxer.hikari.metrics.prometheus.HikariCPCollector",
+    "score" : 0.5864389233954451,
+    "pooledRank" : 104,
+    "withinClientRank" : 1,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2941567808950985,
+        "percentile" : 0.9037267080745341
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.MiscTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.5859213250517598,
+    "pooledRank" : 105,
+    "withinClientRank" : 3,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.17730692424287417,
+        "percentile" : 0.6490683229813664
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.util.PropertyElf",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.582815734989648,
+    "pooledRank" : 106,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2398912236689547,
+        "percentile" : 0.8245341614906833
+      },
+      "clientMethodCount" : {
+        "raw" : 11.0,
+        "percentile" : 0.7375776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusHistogramMetricsTrackerFactory",
+    "server" : "com.zaxxer.hikari.metrics.prometheus.HikariCPCollector",
+    "score" : 0.5822981366459627,
+    "pooledRank" : 107,
+    "withinClientRank" : 1,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2871009106633633,
+        "percentile" : 0.8913043478260869
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusHistogramMetricsTracker",
+    "server" : "com.zaxxer.hikari.metrics.IMetricsTracker",
+    "score" : 0.5822981366459626,
+    "pooledRank" : 108,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.3252126335755928,
+        "percentile" : 0.9254658385093167
+      },
+      "clientMethodCount" : {
+        "raw" : 8.0,
+        "percentile" : 0.6350931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusMetricsTracker",
+    "server" : "com.zaxxer.hikari.metrics.IMetricsTracker",
+    "score" : 0.5812629399585921,
+    "pooledRank" : 109,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.3149422068063644,
+        "percentile" : 0.922360248447205
+      },
+      "clientMethodCount" : {
+        "raw" : 8.0,
+        "percentile" : 0.6350931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnectionTimeoutRetry",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.5812629399585921,
+    "pooledRank" : 110,
+    "withinClientRank" : 2,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.08646921500762876,
+        "percentile" : 0.2981366459627329
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 7.0,
+        "percentile" : 0.8726708074534162
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestMetricsBase",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.5781573498964803,
+    "pooledRank" : 111,
+    "withinClientRank" : 2,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.12288579548867756,
+        "percentile" : 0.4472049689440994
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnectionTimeoutRetry",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.577639751552795,
+    "pooledRank" : 112,
+    "withinClientRank" : 3,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.13661571420747737,
+        "percentile" : 0.5186335403726708
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.UnwrapTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.5750517598343685,
+    "pooledRank" : 113,
+    "withinClientRank" : 1,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.22120748695082743,
+        "percentile" : 0.7732919254658385
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 5.0,
+        "percentile" : 0.781055900621118
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusMetricsTrackerTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.5745341614906833,
+    "pooledRank" : 114,
+    "withinClientRank" : 4,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06717734488618746,
+        "percentile" : 0.18633540372670807
+      },
+      "clientMethodCount" : {
+        "raw" : 10.0,
+        "percentile" : 0.7096273291925466
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ExceptionTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.5703933747412008,
+    "pooledRank" : 115,
+    "withinClientRank" : 1,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.10033312542293471,
+        "percentile" : 0.3695652173913043
+      },
+      "clientMethodCount" : {
+        "raw" : 6.0,
+        "percentile" : 0.5139751552795031
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.HikariDataSource",
+    "server" : "com.zaxxer.hikari.pool.PoolBase",
+    "score" : 0.5688405797101449,
+    "pooledRank" : 116,
+    "withinClientRank" : 3,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.19684240803881223,
+        "percentile" : 0.7018633540372671
+      },
+      "clientMethodCount" : {
+        "raw" : 21.0,
+        "percentile" : 0.8183229813664596
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnectionTimeoutRetry",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.5683229813664596,
+    "pooledRank" : 117,
+    "withinClientRank" : 4,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1329607578464413,
+        "percentile" : 0.4906832298136646
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.Dropwizard5MetricsTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.567287784679089,
+    "pooledRank" : 118,
+    "withinClientRank" : 2,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.08656262692238317,
+        "percentile" : 0.30124223602484473
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ExceptionTest",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.567287784679089,
+    "pooledRank" : 119,
+    "withinClientRank" : 2,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.14047283706716357,
+        "percentile" : 0.546583850931677
+      },
+      "clientMethodCount" : {
+        "raw" : 6.0,
+        "percentile" : 0.5139751552795031
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.dropwizard.Dropwizard5MetricsTracker",
+    "server" : "com.zaxxer.hikari.metrics.PoolStats",
+    "score" : 0.5657349896480331,
+    "pooledRank" : 120,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.24255082265520453,
+        "percentile" : 0.8322981366459627
+      },
+      "clientMethodCount" : {
+        "raw" : 9.0,
+        "percentile" : 0.6785714285714286
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.util.UtilityElf",
+    "server" : "com.zaxxer.hikari.util.IsolationLevel",
+    "score" : 0.5641821946169773,
+    "pooledRank" : 121,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0899972804050609,
+        "percentile" : 0.3136645962732919
+      },
+      "clientMethodCount" : {
+        "raw" : 11.0,
+        "percentile" : 0.7375776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PoolEntry",
+    "server" : "com.zaxxer.hikari.pool.ProxyLeakTask",
+    "score" : 0.5626293995859213,
+    "pooledRank" : 122,
+    "withinClientRank" : 5,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1973763870630725,
+        "percentile" : 0.7065217391304348
+      },
+      "clientMethodCount" : {
+        "raw" : 18.0,
+        "percentile" : 0.7950310559006211
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestJNDI",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.5610766045548655,
+    "pooledRank" : 123,
+    "withinClientRank" : 2,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1509324091982702,
+        "percentile" : 0.5745341614906833
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.RequestBoundariesTest",
+    "server" : "com.zaxxer.hikari.mocks.StubConnection",
+    "score" : 0.56055900621118,
+    "pooledRank" : 124,
+    "withinClientRank" : 1,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.18584447357317982,
+        "percentile" : 0.6770186335403726
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.dropwizard.CodaHaleMetricsTracker",
+    "server" : "com.zaxxer.hikari.metrics.PoolStats",
+    "score" : 0.5574534161490683,
+    "pooledRank" : 125,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.23575149688166483,
+        "percentile" : 0.8074534161490683
+      },
+      "clientMethodCount" : {
+        "raw" : 9.0,
+        "percentile" : 0.6785714285714286
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.HikariConfig",
+    "server" : "com.zaxxer.hikari.metrics.MetricsTrackerFactory",
+    "score" : 0.556935817805383,
+    "pooledRank" : 126,
+    "withinClientRank" : 6,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06910248788597811,
+        "percentile" : 0.20496894409937888
+      },
+      "clientMethodCount" : {
+        "raw" : 93.0,
+        "percentile" : 0.9875776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.hibernate.HikariConnectionProvider",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.556935817805383,
+    "pooledRank" : 127,
+    "withinClientRank" : 1,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.10706556493446555,
+        "percentile" : 0.3944099378881988
+      },
+      "clientMethodCount" : {
+        "raw" : 8.0,
+        "percentile" : 0.6350931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.MiscTest",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.556935817805383,
+    "pooledRank" : 128,
+    "withinClientRank" : 4,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1779695285940678,
+        "percentile" : 0.6521739130434783
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestElf",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.5559006211180124,
+    "pooledRank" : 129,
+    "withinClientRank" : 2,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06829436792077274,
+        "percentile" : 0.19875776397515527
+      },
+      "clientMethodCount" : {
+        "raw" : 11.0,
+        "percentile" : 0.7375776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ShutdownTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.5553830227743272,
+    "pooledRank" : 130,
+    "withinClientRank" : 5,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.12354972985753211,
+        "percentile" : 0.4503105590062112
+      },
+      "clientMethodCount" : {
+        "raw" : 11.0,
+        "percentile" : 0.7375776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestCredentials",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.5538302277432713,
+    "pooledRank" : 131,
+    "withinClientRank" : 1,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1875741885186331,
+        "percentile" : 0.6801242236024845
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 9.0,
+        "percentile" : 0.9161490683229814
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.util.TomcatConcurrentBagLeakTest",
+    "server" : "com.zaxxer.hikari.util.ConcurrentBag",
+    "score" : 0.5533126293995859,
+    "pooledRank" : 132,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.21266586434610868,
+        "percentile" : 0.7577639751552795
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestProxies",
+    "server" : "com.zaxxer.hikari.mocks.StubConnection",
+    "score" : 0.5522774327122154,
+    "pooledRank" : 133,
+    "withinClientRank" : 1,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.23387014461013478,
+        "percentile" : 0.8012422360248447
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyFactory",
+    "server" : "com.zaxxer.hikari.pool.PoolEntry",
+    "score" : 0.55175983436853,
+    "pooledRank" : 134,
+    "withinClientRank" : 2,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2898088843338316,
+        "percentile" : 0.8959627329192547
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.HikariConfigTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.5512422360248447,
+    "pooledRank" : 135,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.14191204229220822,
+        "percentile" : 0.5527950310559007
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusHistogramMetricsTrackerTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.5496894409937888,
+    "pooledRank" : 136,
+    "withinClientRank" : 2,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.07287855267376332,
+        "percentile" : 0.2329192546583851
+      },
+      "clientMethodCount" : {
+        "raw" : 8.0,
+        "percentile" : 0.6350931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 5.0,
+        "percentile" : 0.781055900621118
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.HikariPool",
+    "server" : "com.zaxxer.hikari.metrics.MetricsTrackerFactory",
+    "score" : 0.5491718426501034,
+    "pooledRank" : 137,
+    "withinClientRank" : 12,
+    "clientPairs" : 12,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.07781281176734618,
+        "percentile" : 0.2484472049689441
+      },
+      "clientMethodCount" : {
+        "raw" : 30.0,
+        "percentile" : 0.9208074534161491
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyLeakTask",
+    "server" : "com.zaxxer.hikari.pool.PoolEntry",
+    "score" : 0.5481366459627329,
+    "pooledRank" : 138,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1973763870630725,
+        "percentile" : 0.7065217391304348
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyStatement",
+    "server" : "com.zaxxer.hikari.pool.ProxyFactory",
+    "score" : 0.5481366459627329,
+    "pooledRank" : 139,
+    "withinClientRank" : 3,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1716964631991463,
+        "percentile" : 0.6288819875776398
+      },
+      "clientMethodCount" : {
+        "raw" : 24.0,
+        "percentile" : 0.8291925465838509
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestProxies",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.5481366459627329,
+    "pooledRank" : 140,
+    "withinClientRank" : 2,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.09758923894548316,
+        "percentile" : 0.35093167701863354
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 9.0,
+        "percentile" : 0.9161490683229814
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PoolEntry",
+    "server" : "com.zaxxer.hikari.util.ClockSource",
+    "score" : 0.5460662525879917,
+    "pooledRank" : 141,
+    "withinClientRank" : 6,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06904913096788041,
+        "percentile" : 0.20186335403726707
+      },
+      "clientMethodCount" : {
+        "raw" : 18.0,
+        "percentile" : 0.7950310559006211
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.datasource.TestSealedConfig",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.5455486542443064,
+    "pooledRank" : 142,
+    "withinClientRank" : 2,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.13084877532802375,
+        "percentile" : 0.4782608695652174
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 5.0,
+        "percentile" : 0.781055900621118
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyPreparedStatement",
+    "server" : "com.zaxxer.hikari.pool.ProxyStatement",
+    "score" : 0.5455486542443063,
+    "pooledRank" : 143,
+    "withinClientRank" : 2,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.6057869514080075,
+        "percentile" : 0.9906832298136646
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ConnectionStateTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.5445134575569358,
+    "pooledRank" : 144,
+    "withinClientRank" : 2,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0859663403443569,
+        "percentile" : 0.2919254658385093
+      },
+      "clientMethodCount" : {
+        "raw" : 6.0,
+        "percentile" : 0.5139751552795031
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.micrometer.MicrometerMetricsTracker",
+    "server" : "com.zaxxer.hikari.metrics.PoolStats",
+    "score" : 0.5346790890269152,
+    "pooledRank" : 145,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.16091331633873976,
+        "percentile" : 0.6118012422360248
+      },
+      "clientMethodCount" : {
+        "raw" : 6.0,
+        "percentile" : 0.5139751552795031
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ConnectionRaceConditionTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.5326086956521738,
+    "pooledRank" : 146,
+    "withinClientRank" : 1,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.15536888585707515,
+        "percentile" : 0.5993788819875776
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.JdbcDriverTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.5305383022774327,
+    "pooledRank" : 147,
+    "withinClientRank" : 1,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.11491216293617407,
+        "percentile" : 0.4192546583850932
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 8.0,
+        "percentile" : 0.8990683229813664
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.HouseKeeperCleanupTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.5295031055900621,
+    "pooledRank" : 148,
+    "withinClientRank" : 1,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.11487704636462419,
+        "percentile" : 0.4161490683229814
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 8.0,
+        "percentile" : 0.8990683229813664
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnectionTimeoutRetry",
+    "server" : "com.zaxxer.hikari.mocks.StubDataSource",
+    "score" : 0.5289855072463768,
+    "pooledRank" : 149,
+    "withinClientRank" : 5,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.08443576267225897,
+        "percentile" : 0.2826086956521739
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ConnectionPoolSizeVsThreadsTest",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.5253623188405797,
+    "pooledRank" : 150,
+    "withinClientRank" : 1,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.18130007554119587,
+        "percentile" : 0.6614906832298136
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnections",
+    "server" : "com.zaxxer.hikari.mocks.StubStatement",
+    "score" : 0.5217391304347826,
+    "pooledRank" : 151,
+    "withinClientRank" : 9,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.13799437391062713,
+        "percentile" : 0.5279503105590062
+      },
+      "clientMethodCount" : {
+        "raw" : 25.0,
+        "percentile" : 0.8509316770186336
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ConnectionStateTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.5196687370600414,
+    "pooledRank" : 152,
+    "withinClientRank" : 3,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.11158914443893686,
+        "percentile" : 0.40372670807453415
+      },
+      "clientMethodCount" : {
+        "raw" : 6.0,
+        "percentile" : 0.5139751552795031
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.micrometer.MicrometerMetricsTracker",
+    "server" : "com.zaxxer.hikari.metrics.IMetricsTracker",
+    "score" : 0.5160455486542442,
+    "pooledRank" : 153,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2593297024190598,
+        "percentile" : 0.8478260869565217
+      },
+      "clientMethodCount" : {
+        "raw" : 6.0,
+        "percentile" : 0.5139751552795031
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.util.UtilityElfTest",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.5155279503105591,
+    "pooledRank" : 154,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.16082666711918786,
+        "percentile" : 0.6086956521739131
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.util.ConcurrentBag",
+    "server" : "com.zaxxer.hikari.util.ClockSource",
+    "score" : 0.5124223602484471,
+    "pooledRank" : 155,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0819413432138556,
+        "percentile" : 0.2639751552795031
+      },
+      "clientMethodCount" : {
+        "raw" : 18.0,
+        "percentile" : 0.7950310559006211
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestMBean",
+    "server" : "com.zaxxer.hikari.mocks.StubDataSource",
+    "score" : 0.5113871635610766,
+    "pooledRank" : 156,
+    "withinClientRank" : 5,
+    "clientPairs" : 8,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.15507332063433715,
+        "percentile" : 0.5962732919254659
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.IsolationTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.5087991718426501,
+    "pooledRank" : 157,
+    "withinClientRank" : 1,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.16740702739630625,
+        "percentile" : 0.6242236024844721
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.RequestBoundariesTest",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.506728778467909,
+    "pooledRank" : 158,
+    "withinClientRank" : 2,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.13645480665444948,
+        "percentile" : 0.515527950310559
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.micrometer.MicrometerMetricsTrackerTest",
+    "server" : "com.zaxxer.hikari.metrics.micrometer.MicrometerMetricsTracker",
+    "score" : 0.5062111801242236,
+    "pooledRank" : 159,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2801932002366741,
+        "percentile" : 0.8695652173913043
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestStates",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.5056935817805382,
+    "pooledRank" : 160,
+    "withinClientRank" : 1,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.14732718023728222,
+        "percentile" : 0.5652173913043478
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 5.0,
+        "percentile" : 0.781055900621118
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnections",
+    "server" : "com.zaxxer.hikari.pool.PoolEntry",
+    "score" : 0.5041407867494824,
+    "pooledRank" : 161,
+    "withinClientRank" : 10,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1297272391445924,
+        "percentile" : 0.4751552795031056
+      },
+      "clientMethodCount" : {
+        "raw" : 25.0,
+        "percentile" : 0.8509316770186336
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ExceptionTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.5031055900621118,
+    "pooledRank" : 162,
+    "withinClientRank" : 3,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0976734061702859,
+        "percentile" : 0.35403726708074534
+      },
+      "clientMethodCount" : {
+        "raw" : 6.0,
+        "percentile" : 0.5139751552795031
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.mocks.StubConnection",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.5025879917184265,
+    "pooledRank" : 163,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.09719243910597651,
+        "percentile" : 0.34782608695652173
+      },
+      "clientMethodCount" : {
+        "raw" : 57.0,
+        "percentile" : 0.9736024844720497
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.dropwizard.CodaHaleMetricsTrackerTest",
+    "server" : "com.zaxxer.hikari.metrics.dropwizard.CodaHaleMetricsTracker",
+    "score" : 0.5010351966873706,
+    "pooledRank" : 164,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.26517683305431305,
+        "percentile" : 0.8540372670807453
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyPreparedStatement",
+    "server" : "com.zaxxer.hikari.pool.ProxyFactory",
+    "score" : 0.5010351966873705,
+    "pooledRank" : 165,
+    "withinClientRank" : 3,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.26885479339330987,
+        "percentile" : 0.8571428571428571
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.util.ClockSourceTest",
+    "server" : "com.zaxxer.hikari.util.ClockSource",
+    "score" : 0.5,
+    "pooledRank" : 166,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.4068589150976409,
+        "percentile" : 0.9565217391304348
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyLeakTaskFactory",
+    "server" : "com.zaxxer.hikari.pool.PoolEntry",
+    "score" : 0.4994824016563147,
+    "pooledRank" : 167,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.17529181212672107,
+        "percentile" : 0.6428571428571429
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PostgresTest",
+    "server" : "com.zaxxer.hikari.util.Credentials",
+    "score" : 0.4963768115942029,
+    "pooledRank" : 168,
+    "withinClientRank" : 3,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.13802420745815425,
+        "percentile" : 0.531055900621118
+      },
+      "clientMethodCount" : {
+        "raw" : 17.0,
+        "percentile" : 0.7717391304347826
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ConnectionPoolSizeVsThreadsTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.4953416149068323,
+    "pooledRank" : 169,
+    "withinClientRank" : 2,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.10482947701225705,
+        "percentile" : 0.38509316770186336
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.util.DriverDataSource",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.4943064182194617,
+    "pooledRank" : 170,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.15250343197050686,
+        "percentile" : 0.5869565217391305
+      },
+      "clientMethodCount" : {
+        "raw" : 10.0,
+        "percentile" : 0.7096273291925466
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusMetricsTrackerFactory",
+    "server" : "com.zaxxer.hikari.metrics.MetricsTrackerFactory",
+    "score" : 0.49430641821946164,
+    "pooledRank" : 171,
+    "withinClientRank" : 2,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.3012331353816472,
+        "percentile" : 0.9192546583850931
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.HikariConfig",
+    "server" : "com.zaxxer.hikari.SQLExceptionOverride",
+    "score" : 0.4917184265010352,
+    "pooledRank" : 172,
+    "withinClientRank" : 7,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.01177057882436952,
+        "percentile" : 0.009316770186335404
+      },
+      "clientMethodCount" : {
+        "raw" : 93.0,
+        "percentile" : 0.9875776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.UnwrapTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.489648033126294,
+    "pooledRank" : 173,
+    "withinClientRank" : 2,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.11523576430785301,
+        "percentile" : 0.4254658385093168
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 7.0,
+        "percentile" : 0.8726708074534162
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusHistogramMetricsTrackerFactory",
+    "server" : "com.zaxxer.hikari.metrics.MetricsTrackerFactory",
+    "score" : 0.4880952380952381,
+    "pooledRank" : 174,
+    "withinClientRank" : 2,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.29400752628202353,
+        "percentile" : 0.9006211180124224
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.util.TestFastList",
+    "server" : "com.zaxxer.hikari.mocks.StubStatement",
+    "score" : 0.4875776397515528,
+    "pooledRank" : 175,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.04360163974741044,
+        "percentile" : 0.062111801242236024
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.HikariCPCollectorTest",
+    "server" : "com.zaxxer.hikari.HikariConfigMXBean",
+    "score" : 0.48498964803312633,
+    "pooledRank" : 176,
+    "withinClientRank" : 4,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1545361654134754,
+        "percentile" : 0.5900621118012422
+      },
+      "clientMethodCount" : {
+        "raw" : 9.0,
+        "percentile" : 0.6785714285714286
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.hibernate.HikariConnectionProvider",
+    "server" : "com.zaxxer.hikari.hibernate.HikariConfigurationUtil",
+    "score" : 0.4849896480331262,
+    "pooledRank" : 177,
+    "withinClientRank" : 2,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1727432479459627,
+        "percentile" : 0.6335403726708074
+      },
+      "clientMethodCount" : {
+        "raw" : 8.0,
+        "percentile" : 0.6350931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.StatementTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.48343685300207034,
+    "pooledRank" : 178,
+    "withinClientRank" : 1,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.05296501382142098,
+        "percentile" : 0.09627329192546584
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 5.0,
+        "percentile" : 0.781055900621118
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.dropwizard.Dropwizard5MetricsTrackerFactory",
+    "server" : "com.zaxxer.hikari.metrics.MetricsTrackerFactory",
+    "score" : 0.4824016563146998,
+    "pooledRank" : 179,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.5961447399824277,
+        "percentile" : 0.9875776397515528
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.dropwizard.CodahaleHealthChecker",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.48188405797101447,
+    "pooledRank" : 180,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.13310874714220733,
+        "percentile" : 0.4937888198757764
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 5.0,
+        "percentile" : 0.781055900621118
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.db.BasicPoolTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.4813664596273292,
+    "pooledRank" : 181,
+    "withinClientRank" : 1,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.07961571175076183,
+        "percentile" : 0.2546583850931677
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 9.0,
+        "percentile" : 0.9161490683229814
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.HikariConfigTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.4813664596273291,
+    "pooledRank" : 182,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.232345530311108,
+        "percentile" : 0.7981366459627329
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.RequestBoundariesTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.47981366459627334,
+    "pooledRank" : 183,
+    "withinClientRank" : 3,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0956012666073219,
+        "percentile" : 0.3385093167701863
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestSaturatedPool830",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.4767080745341614,
+    "pooledRank" : 184,
+    "withinClientRank" : 1,
+    "clientPairs" : 8,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1391133541488057,
+        "percentile" : 0.5372670807453416
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.dropwizard.CodahaleMetricsTrackerFactory",
+    "server" : "com.zaxxer.hikari.metrics.MetricsTrackerFactory",
+    "score" : 0.4761904761904762,
+    "pooledRank" : 185,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.47387048321246183,
+        "percentile" : 0.968944099378882
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.dropwizard.Dropwizard5MetricsTrackerTest",
+    "server" : "com.zaxxer.hikari.metrics.dropwizard.Dropwizard5MetricsTracker",
+    "score" : 0.4761904761904761,
+    "pooledRank" : 186,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.22407444708930127,
+        "percentile" : 0.7795031055900621
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ExceptionTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.4715320910973085,
+    "pooledRank" : 187,
+    "withinClientRank" : 4,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.11517217315085623,
+        "percentile" : 0.422360248447205
+      },
+      "clientMethodCount" : {
+        "raw" : 6.0,
+        "percentile" : 0.5139751552795031
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ExceptionTest",
+    "server" : "com.zaxxer.hikari.mocks.StubConnection",
+    "score" : 0.4663561076604555,
+    "pooledRank" : 188,
+    "withinClientRank" : 5,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1965452306721079,
+        "percentile" : 0.6987577639751553
+      },
+      "clientMethodCount" : {
+        "raw" : 6.0,
+        "percentile" : 0.5139751552795031
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestPropertySetter",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.4663561076604555,
+    "pooledRank" : 189,
+    "withinClientRank" : 3,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.17451097009608213,
+        "percentile" : 0.639751552795031
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestProxies",
+    "server" : "com.zaxxer.hikari.mocks.StubBaseConnection",
+    "score" : 0.46635610766045543,
+    "pooledRank" : 190,
+    "withinClientRank" : 3,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.24812305028794077,
+        "percentile" : 0.8354037267080745
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnections",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.46583850931677023,
+    "pooledRank" : 191,
+    "withinClientRank" : 11,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.09846740975118635,
+        "percentile" : 0.36024844720496896
+      },
+      "clientMethodCount" : {
+        "raw" : 25.0,
+        "percentile" : 0.8509316770186336
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PoolBase",
+    "server" : "com.zaxxer.hikari.util.PropertyElf",
+    "score" : 0.4637681159420289,
+    "pooledRank" : 192,
+    "withinClientRank" : 10,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.09034718035007887,
+        "percentile" : 0.3198757763975155
+      },
+      "clientMethodCount" : {
+        "raw" : 26.0,
+        "percentile" : 0.8850931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyFactory",
+    "server" : "com.zaxxer.hikari.pool.ProxyStatement",
+    "score" : 0.46273291925465837,
+    "pooledRank" : 193,
+    "withinClientRank" : 3,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1716964631991463,
+        "percentile" : 0.6288819875776398
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestStates",
+    "server" : "com.zaxxer.hikari.mocks.StubConnection",
+    "score" : 0.4616977225672878,
+    "pooledRank" : 194,
+    "withinClientRank" : 2,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.20514727573984634,
+        "percentile" : 0.7360248447204969
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestSaturatedPool830",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.46066252587991724,
+    "pooledRank" : 195,
+    "withinClientRank" : 2,
+    "clientPairs" : 8,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.25125950492838917,
+        "percentile" : 0.8385093167701864
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.HikariDataSource",
+    "server" : "com.zaxxer.hikari.metrics.MetricsTrackerFactory",
+    "score" : 0.45910973084886125,
+    "pooledRank" : 196,
+    "withinClientRank" : 4,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.10146842730216424,
+        "percentile" : 0.37267080745341613
+      },
+      "clientMethodCount" : {
+        "raw" : 21.0,
+        "percentile" : 0.8183229813664596
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyFactory",
+    "server" : "com.zaxxer.hikari.pool.ProxyLeakTask",
+    "score" : 0.45910973084886125,
+    "pooledRank" : 197,
+    "withinClientRank" : 4,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.16707164579651024,
+        "percentile" : 0.6180124223602484
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConcurrentBag",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.45910973084886125,
+    "pooledRank" : 198,
+    "withinClientRank" : 2,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.12624027675401836,
+        "percentile" : 0.46273291925465837
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestProxies",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.458592132505176,
+    "pooledRank" : 199,
+    "withinClientRank" : 4,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.07139933230496066,
+        "percentile" : 0.21739130434782608
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 5.0,
+        "percentile" : 0.781055900621118
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.datasource.TestSealedConfig",
+    "server" : "com.zaxxer.hikari.util.Credentials",
+    "score" : 0.4580745341614907,
+    "pooledRank" : 200,
+    "withinClientRank" : 3,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2361480893518064,
+        "percentile" : 0.8105590062111802
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PostgresTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.45703933747412,
+    "pooledRank" : 201,
+    "withinClientRank" : 4,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.11473108102919378,
+        "percentile" : 0.41304347826086957
+      },
+      "clientMethodCount" : {
+        "raw" : 17.0,
+        "percentile" : 0.7717391304347826
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.mocks.StubDataSource",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.4534161490683229,
+    "pooledRank" : 202,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.10270471310715534,
+        "percentile" : 0.37888198757763975
+      },
+      "clientMethodCount" : {
+        "raw" : 18.0,
+        "percentile" : 0.7950310559006211
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.StatementTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.45031055900621125,
+    "pooledRank" : 203,
+    "withinClientRank" : 2,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06022425259660737,
+        "percentile" : 0.13664596273291926
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.db.BasicPoolTest",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.4487577639751552,
+    "pooledRank" : 204,
+    "withinClientRank" : 2,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.09575684025437264,
+        "percentile" : 0.3416149068322981
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.StatementTest",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.44824016563147,
+    "pooledRank" : 205,
+    "withinClientRank" : 3,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.05795499710733376,
+        "percentile" : 0.13043478260869565
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConcurrentBag",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.44772256728778465,
+    "pooledRank" : 206,
+    "withinClientRank" : 3,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.07662108243433548,
+        "percentile" : 0.2422360248447205
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnectionTimeoutRetry",
+    "server" : "com.zaxxer.hikari.mocks.StubConnection",
+    "score" : 0.4435817805383022,
+    "pooledRank" : 207,
+    "withinClientRank" : 6,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.14815515894878922,
+        "percentile" : 0.5714285714285714
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.micrometer.MicrometerMetricsTrackerFactory",
+    "server" : "com.zaxxer.hikari.metrics.MetricsTrackerFactory",
+    "score" : 0.4430641821946169,
+    "pooledRank" : 208,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.5533101402089012,
+        "percentile" : 0.9720496894409938
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PostgresTest",
+    "server" : "com.zaxxer.hikari.util.ClockSource",
+    "score" : 0.44047619047619047,
+    "pooledRank" : 209,
+    "withinClientRank" : 5,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.044560012829041776,
+        "percentile" : 0.07142857142857142
+      },
+      "clientMethodCount" : {
+        "raw" : 17.0,
+        "percentile" : 0.7717391304347826
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ShutdownTest",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.4384057971014492,
+    "pooledRank" : 210,
+    "withinClientRank" : 6,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.10610539707506066,
+        "percentile" : 0.391304347826087
+      },
+      "clientMethodCount" : {
+        "raw" : 11.0,
+        "percentile" : 0.7375776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ConnectionRaceConditionTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.43633540372670804,
+    "pooledRank" : 211,
+    "withinClientRank" : 2,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.13345293458450103,
+        "percentile" : 0.4968944099378882
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.PoolStats",
+    "server" : "com.zaxxer.hikari.util.ClockSource",
+    "score" : 0.4353002070393375,
+    "pooledRank" : 212,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06272261806541843,
+        "percentile" : 0.14906832298136646
+      },
+      "clientMethodCount" : {
+        "raw" : 9.0,
+        "percentile" : 0.6785714285714286
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestElf",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.43322981366459623,
+    "pooledRank" : 213,
+    "withinClientRank" : 3,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.10217992259926115,
+        "percentile" : 0.37577639751552794
+      },
+      "clientMethodCount" : {
+        "raw" : 11.0,
+        "percentile" : 0.7375776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ShutdownTest",
+    "server" : "com.zaxxer.hikari.util.ClockSource",
+    "score" : 0.43115942028985504,
+    "pooledRank" : 214,
+    "withinClientRank" : 7,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.047204130131168455,
+        "percentile" : 0.07763975155279502
+      },
+      "clientMethodCount" : {
+        "raw" : 11.0,
+        "percentile" : 0.7375776397515528
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestMBean",
+    "server" : "com.zaxxer.hikari.util.Credentials",
+    "score" : 0.4275362318840579,
+    "pooledRank" : 215,
+    "withinClientRank" : 6,
+    "clientPairs" : 8,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.17388902631796474,
+        "percentile" : 0.6366459627329193
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.hibernate.HikariConnectionProvider",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.425983436853002,
+    "pooledRank" : 216,
+    "withinClientRank" : 3,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.12429306649238904,
+        "percentile" : 0.45652173913043476
+      },
+      "clientMethodCount" : {
+        "raw" : 8.0,
+        "percentile" : 0.6350931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PostgresTest",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.42287784679089024,
+    "pooledRank" : 217,
+    "withinClientRank" : 6,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.08944525597011926,
+        "percentile" : 0.3105590062111801
+      },
+      "clientMethodCount" : {
+        "raw" : 17.0,
+        "percentile" : 0.7717391304347826
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.HikariJNDIFactory",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.42132505175983437,
+    "pooledRank" : 218,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.23461704760885152,
+        "percentile" : 0.8043478260869565
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestMetricsBase",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.42132505175983437,
+    "pooledRank" : 219,
+    "withinClientRank" : 3,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0940756040832493,
+        "percentile" : 0.32608695652173914
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.RampUpDown",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.41770186335403725,
+    "pooledRank" : 220,
+    "withinClientRank" : 1,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.08561763085508273,
+        "percentile" : 0.2888198757763975
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 8.0,
+        "percentile" : 0.8990683229813664
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.db.BasicPoolTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.41563146997929606,
+    "pooledRank" : 221,
+    "withinClientRank" : 3,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.09484730324175517,
+        "percentile" : 0.33229813664596275
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.CodahaleMetricsTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.40942028985507245,
+    "pooledRank" : 222,
+    "withinClientRank" : 3,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.05608253964990435,
+        "percentile" : 0.11490683229813664
+      },
+      "clientMethodCount" : {
+        "raw" : 8.0,
+        "percentile" : 0.6350931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.MetricsTrackerTest",
+    "server" : "com.zaxxer.hikari.metrics.IMetricsTracker",
+    "score" : 0.40890269151138714,
+    "pooledRank" : 223,
+    "withinClientRank" : 1,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.5535443711001452,
+        "percentile" : 0.9751552795031055
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestJNDI",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.40890269151138714,
+    "pooledRank" : 224,
+    "withinClientRank" : 3,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.05629996181928852,
+        "percentile" : 0.11801242236024845
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestIsRunning",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.40734989648033126,
+    "pooledRank" : 225,
+    "withinClientRank" : 4,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.056663304727363646,
+        "percentile" : 0.12111801242236025
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.db.BasicPoolTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.4063146997929607,
+    "pooledRank" : 226,
+    "withinClientRank" : 4,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.07095701724688158,
+        "percentile" : 0.21428571428571427
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.util.PropertyElfTest",
+    "server" : "com.zaxxer.hikari.util.PropertyElf",
+    "score" : 0.4063146997929606,
+    "pooledRank" : 227,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.17937284937355252,
+        "percentile" : 0.65527950310559
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnectionTimeoutRetry",
+    "server" : "com.zaxxer.hikari.util.ClockSource",
+    "score" : 0.4052795031055901,
+    "pooledRank" : 228,
+    "withinClientRank" : 7,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06516595668062158,
+        "percentile" : 0.16459627329192547
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.JdbcDriverTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.40424430641821946,
+    "pooledRank" : 229,
+    "withinClientRank" : 2,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06428159469391768,
+        "percentile" : 0.15838509316770186
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 5.0,
+        "percentile" : 0.781055900621118
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyCallableStatement",
+    "server" : "com.zaxxer.hikari.pool.ProxyPreparedStatement",
+    "score" : 0.40372670807453415,
+    "pooledRank" : 230,
+    "withinClientRank" : 1,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.40732850053655867,
+        "percentile" : 0.9596273291925466
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.mocks.StubPoolStats",
+    "server" : "com.zaxxer.hikari.metrics.PoolStats",
+    "score" : 0.4026915113871636,
+    "pooledRank" : 231,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.25995923130245024,
+        "percentile" : 0.8509316770186336
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.Dropwizard5MetricsTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.3949275362318841,
+    "pooledRank" : 232,
+    "withinClientRank" : 3,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.060112741827159734,
+        "percentile" : 0.13354037267080746
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.HikariCPCollectorTest",
+    "server" : "com.zaxxer.hikari.mocks.StubConnection",
+    "score" : 0.3907867494824016,
+    "pooledRank" : 233,
+    "withinClientRank" : 5,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0888704626365781,
+        "percentile" : 0.30745341614906835
+      },
+      "clientMethodCount" : {
+        "raw" : 9.0,
+        "percentile" : 0.6785714285714286
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.mocks.StubStatement",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.3907867494824016,
+    "pooledRank" : 234,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.03646521035896341,
+        "percentile" : 0.027950310559006212
+      },
+      "clientMethodCount" : {
+        "raw" : 47.0,
+        "percentile" : 0.9580745341614907
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConcurrentBag",
+    "server" : "com.zaxxer.hikari.pool.PoolEntry",
+    "score" : 0.386128364389234,
+    "pooledRank" : 235,
+    "withinClientRank" : 4,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.11242361950318468,
+        "percentile" : 0.40683229813664595
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.MetricsTrackerTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.38457556935817805,
+    "pooledRank" : 236,
+    "withinClientRank" : 2,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0984121740126448,
+        "percentile" : 0.35714285714285715
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 4.0,
+        "percentile" : 0.7313664596273292
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestJavassistCodegen",
+    "server" : "com.zaxxer.hikari.util.JavassistProxyFactory",
+    "score" : 0.3840579710144927,
+    "pooledRank" : 237,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2315417790861788,
+        "percentile" : 0.7950310559006211
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestMBean",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.3819875776397515,
+    "pooledRank" : 238,
+    "withinClientRank" : 7,
+    "clientPairs" : 8,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06957078673539697,
+        "percentile" : 0.2080745341614907
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ConnectionPoolSizeVsThreadsTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.38146997929606624,
+    "pooledRank" : 239,
+    "withinClientRank" : 3,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.07251795381454512,
+        "percentile" : 0.22981366459627328
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.JdbcDriverTest",
+    "server" : "com.zaxxer.hikari.util.DriverDataSource",
+    "score" : 0.3778467908902691,
+    "pooledRank" : 240,
+    "withinClientRank" : 3,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.18545395164820264,
+        "percentile" : 0.6739130434782609
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.StatementTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.3721532091097308,
+    "pooledRank" : 241,
+    "withinClientRank" : 4,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.04380390994417975,
+        "percentile" : 0.06521739130434782
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnectionCloseBlocking",
+    "server" : "com.zaxxer.hikari.mocks.MockDataSource",
+    "score" : 0.37060041407867494,
+    "pooledRank" : 242,
+    "withinClientRank" : 1,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.2720718566619931,
+        "percentile" : 0.860248447204969
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.MiscTest",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.3680124223602484,
+    "pooledRank" : 243,
+    "withinClientRank" : 5,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1396010070971234,
+        "percentile" : 0.5403726708074534
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.MetricsTrackerTest",
+    "server" : "com.zaxxer.hikari.mocks.StubDataSource",
+    "score" : 0.36749482401656314,
+    "pooledRank" : 244,
+    "withinClientRank" : 3,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.14435807790883584,
+        "percentile" : 0.5590062111801242
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestJNDI",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.363871635610766,
+    "pooledRank" : 245,
+    "withinClientRank" : 4,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0742887717692722,
+        "percentile" : 0.2360248447204969
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.util.ConcurrentBagVirtualThreadTest",
+    "server" : "com.zaxxer.hikari.util.ConcurrentBag",
+    "score" : 0.3633540372670807,
+    "pooledRank" : 246,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.20151810701251588,
+        "percentile" : 0.7329192546583851
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnectionCloseBlocking",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.36076604554865427,
+    "pooledRank" : 247,
+    "withinClientRank" : 2,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06737602348945278,
+        "percentile" : 0.18944099378881987
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 6.0,
+        "percentile" : 0.827639751552795
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PoolBase",
+    "server" : "com.zaxxer.hikari.SQLExceptionOverride",
+    "score" : 0.3592132505175983,
+    "pooledRank" : 248,
+    "withinClientRank" : 11,
+    "clientPairs" : 11,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.010408823331701114,
+        "percentile" : 0.006211180124223602
+      },
+      "clientMethodCount" : {
+        "raw" : 26.0,
+        "percentile" : 0.8850931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ConnectionPoolSizeVsThreadsTest",
+    "server" : "com.zaxxer.hikari.mocks.StubDataSource",
+    "score" : 0.35196687370600416,
+    "pooledRank" : 249,
+    "withinClientRank" : 4,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.08699389244863205,
+        "percentile" : 0.30434782608695654
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.PoolEntry",
+    "server" : "com.zaxxer.hikari.util.FastList",
+    "score" : 0.34679089026915105,
+    "pooledRank" : 250,
+    "withinClientRank" : 7,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.04266745607940276,
+        "percentile" : 0.059006211180124224
+      },
+      "clientMethodCount" : {
+        "raw" : 18.0,
+        "percentile" : 0.7950310559006211
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.HikariCPCollectorTest",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.3442028985507246,
+    "pooledRank" : 251,
+    "withinClientRank" : 6,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06565928077561321,
+        "percentile" : 0.16770186335403728
+      },
+      "clientMethodCount" : {
+        "raw" : 9.0,
+        "percentile" : 0.6785714285714286
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConcurrentBag",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.3385093167701863,
+    "pooledRank" : 252,
+    "withinClientRank" : 5,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.14232160598203816,
+        "percentile" : 0.5559006211180124
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.CodahaleMetricsTest",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.332815734989648,
+    "pooledRank" : 253,
+    "withinClientRank" : 4,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06678933625598837,
+        "percentile" : 0.17701863354037267
+      },
+      "clientMethodCount" : {
+        "raw" : 8.0,
+        "percentile" : 0.6350931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestSaturatedPool830",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.33229813664596275,
+    "pooledRank" : 254,
+    "withinClientRank" : 3,
+    "clientPairs" : 8,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.12391100105002771,
+        "percentile" : 0.453416149068323
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.dropwizard.CodahaleHealthChecker",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.33126293995859213,
+    "pooledRank" : 255,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.09714230335706468,
+        "percentile" : 0.3447204968944099
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestSaturatedPool830",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.3302277432712215,
+    "pooledRank" : 256,
+    "withinClientRank" : 4,
+    "clientPairs" : 8,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.20708488140306083,
+        "percentile" : 0.7391304347826086
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.Dropwizard5MetricsTest",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.3234989648033127,
+    "pooledRank" : 257,
+    "withinClientRank" : 4,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06992083382141413,
+        "percentile" : 0.2111801242236025
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.MetricsTrackerTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.3214285714285714,
+    "pooledRank" : 258,
+    "withinClientRank" : 4,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.07997057389251952,
+        "percentile" : 0.2577639751552795
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.util.TomcatConcurrentBagLeakTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.3198757763975156,
+    "pooledRank" : 259,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.15837081738535735,
+        "percentile" : 0.6024844720496895
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestMetrics",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.31780538302277433,
+    "pooledRank" : 260,
+    "withinClientRank" : 1,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.11266501735051984,
+        "percentile" : 0.40993788819875776
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyCallableStatement",
+    "server" : "com.zaxxer.hikari.pool.ProxyConnection",
+    "score" : 0.3146997929606625,
+    "pooledRank" : 261,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.19297784667390144,
+        "percentile" : 0.6925465838509317
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestMetrics",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.3146997929606625,
+    "pooledRank" : 262,
+    "withinClientRank" : 2,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.11034114313582152,
+        "percentile" : 0.40062111801242234
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.UnwrapTest",
+    "server" : "com.zaxxer.hikari.mocks.StubDataSource",
+    "score" : 0.31262939958592134,
+    "pooledRank" : 263,
+    "withinClientRank" : 3,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.15105129736893036,
+        "percentile" : 0.5807453416149069
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConcurrentBag",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.3115942028985507,
+    "pooledRank" : 264,
+    "withinClientRank" : 6,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06717167692576474,
+        "percentile" : 0.18322981366459629
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusMetricsTrackerTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.31004140786749484,
+    "pooledRank" : 265,
+    "withinClientRank" : 5,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.038026401905615674,
+        "percentile" : 0.034161490683229816
+      },
+      "clientMethodCount" : {
+        "raw" : 10.0,
+        "percentile" : 0.7096273291925466
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.UnwrapTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.30848861283643897,
+    "pooledRank" : 266,
+    "withinClientRank" : 4,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.08392779573435989,
+        "percentile" : 0.27639751552795033
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.HikariJNDIFactory",
+    "server" : "com.zaxxer.hikari.util.PropertyElf",
+    "score" : 0.3064182194616977,
+    "pooledRank" : 267,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1243396212677849,
+        "percentile" : 0.45962732919254656
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.IsolationTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.30383022774327123,
+    "pooledRank" : 268,
+    "withinClientRank" : 2,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.05322363537251929,
+        "percentile" : 0.09937888198757763
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestSaturatedPool830",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.303312629399586,
+    "pooledRank" : 269,
+    "withinClientRank" : 5,
+    "clientPairs" : 8,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.09973351578963074,
+        "percentile" : 0.36645962732919257
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ConnectionPoolSizeVsThreadsTest",
+    "server" : "com.zaxxer.hikari.util.ClockSource",
+    "score" : 0.30227743271221535,
+    "pooledRank" : 270,
+    "withinClientRank" : 5,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06423085633251156,
+        "percentile" : 0.15527950310559005
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.HikariCPCollectorTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.3007246376811594,
+    "pooledRank" : 271,
+    "withinClientRank" : 7,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.03933180554955711,
+        "percentile" : 0.037267080745341616
+      },
+      "clientMethodCount" : {
+        "raw" : 9.0,
+        "percentile" : 0.6785714285714286
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestStates",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.2986542443064182,
+    "pooledRank" : 272,
+    "withinClientRank" : 3,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.04875956538564269,
+        "percentile" : 0.08385093167701864
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 3.0,
+        "percentile" : 0.6413043478260869
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ConnectionStateTest",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.291407867494824,
+    "pooledRank" : 273,
+    "withinClientRank" : 4,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06644003917811492,
+        "percentile" : 0.17391304347826086
+      },
+      "clientMethodCount" : {
+        "raw" : 6.0,
+        "percentile" : 0.5139751552795031
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusHistogramMetricsTrackerTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.2800207039337474,
+    "pooledRank" : 274,
+    "withinClientRank" : 3,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.03148628160626659,
+        "percentile" : 0.018633540372670808
+      },
+      "clientMethodCount" : {
+        "raw" : 8.0,
+        "percentile" : 0.6350931677018633
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.RampUpDown",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.27950310559006214,
+    "pooledRank" : 275,
+    "withinClientRank" : 2,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0863879058451557,
+        "percentile" : 0.2950310559006211
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestSaturatedPool830",
+    "server" : "com.zaxxer.hikari.mocks.StubConnection",
+    "score" : 0.2763975155279503,
+    "pooledRank" : 276,
+    "withinClientRank" : 6,
+    "clientPairs" : 8,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.1510217012993146,
+        "percentile" : 0.577639751552795
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ProxyFactory",
+    "server" : "com.zaxxer.hikari.util.FastList",
+    "score" : 0.275879917184265,
+    "pooledRank" : 277,
+    "withinClientRank" : 5,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.04389566988326774,
+        "percentile" : 0.06832298136645963
+      },
+      "clientMethodCount" : {
+        "raw" : 7.0,
+        "percentile" : 0.5729813664596274
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestMBean",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.2722567287784679,
+    "pooledRank" : 278,
+    "withinClientRank" : 8,
+    "clientPairs" : 8,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06588805312920429,
+        "percentile" : 0.17080745341614906
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.datasource.TestSealedConfig",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.2696687370600414,
+    "pooledRank" : 279,
+    "withinClientRank" : 4,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.07691375447428561,
+        "percentile" : 0.2453416149068323
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ConnectionPoolSizeVsThreadsTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.2650103519668737,
+    "pooledRank" : 280,
+    "withinClientRank" : 6,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.03977320106585099,
+        "percentile" : 0.043478260869565216
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestSaturatedPool830",
+    "server" : "com.zaxxer.hikari.mocks.StubStatement",
+    "score" : 0.26501035196687367,
+    "pooledRank" : 281,
+    "withinClientRank" : 7,
+    "clientPairs" : 8,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.13993295449889365,
+        "percentile" : 0.5434782608695652
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ConnectionRaceConditionTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.2639751552795031,
+    "pooledRank" : 282,
+    "withinClientRank" : 3,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.11783317286704421,
+        "percentile" : 0.43478260869565216
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.RequestBoundariesTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.2639751552795031,
+    "pooledRank" : 283,
+    "withinClientRank" : 4,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.03970209937738824,
+        "percentile" : 0.040372670807453416
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.HouseKeeperCleanupTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.2587991718426501,
+    "pooledRank" : 284,
+    "withinClientRank" : 2,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.09002543780697088,
+        "percentile" : 0.3167701863354037
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.RampUpDown",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.2567287784679089,
+    "pooledRank" : 285,
+    "withinClientRank" : 3,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0720933125756884,
+        "percentile" : 0.2267080745341615
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestMetricsBase",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.2525879917184265,
+    "pooledRank" : 286,
+    "withinClientRank" : 4,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.05423804690525913,
+        "percentile" : 0.11180124223602485
+      },
+      "clientMethodCount" : {
+        "raw" : 5.0,
+        "percentile" : 0.45962732919254656
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.JdbcDriverTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.2484472049689441,
+    "pooledRank" : 287,
+    "withinClientRank" : 4,
+    "clientPairs" : 4,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.08561249168090931,
+        "percentile" : 0.2857142857142857
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestJNDI",
+    "server" : "com.zaxxer.hikari.mocks.StubDataSource",
+    "score" : 0.24792960662525879,
+    "pooledRank" : 288,
+    "withinClientRank" : 5,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06714263312326313,
+        "percentile" : 0.18012422360248448
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConcurrentBag",
+    "server" : "com.zaxxer.hikari.pool.PoolBase",
+    "score" : 0.2463768115942029,
+    "pooledRank" : 289,
+    "withinClientRank" : 7,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.08410765219015878,
+        "percentile" : 0.2795031055900621
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ConcurrentCloseConnectionTest",
+    "server" : "com.zaxxer.hikari.HikariConfig",
+    "score" : 0.2453416149068323,
+    "pooledRank" : 290,
+    "withinClientRank" : 1,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06758987557491075,
+        "percentile" : 0.19254658385093168
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ConcurrentCloseConnectionTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.2318840579710145,
+    "pooledRank" : 291,
+    "withinClientRank" : 2,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06318865229414448,
+        "percentile" : 0.15217391304347827
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestSaturatedPool830",
+    "server" : "com.zaxxer.hikari.util.ClockSource",
+    "score" : 0.2287784679089027,
+    "pooledRank" : 292,
+    "withinClientRank" : 8,
+    "clientPairs" : 8,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.062235069671101796,
+        "percentile" : 0.14285714285714285
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.RampUpDown",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.22774327122153207,
+    "pooledRank" : 293,
+    "withinClientRank" : 4,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06081796177810492,
+        "percentile" : 0.13975155279503104
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestStates",
+    "server" : "com.zaxxer.hikari.mocks.StubBaseConnection",
+    "score" : 0.2267080745341615,
+    "pooledRank" : 294,
+    "withinClientRank" : 4,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.09138209364030932,
+        "percentile" : 0.32298136645962733
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnectionCloseBlocking",
+    "server" : "com.zaxxer.hikari.util.ClockSource",
+    "score" : 0.22360248447204967,
+    "pooledRank" : 295,
+    "withinClientRank" : 3,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0576451824869363,
+        "percentile" : 0.12732919254658384
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestProxies",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.2230848861283644,
+    "pooledRank" : 296,
+    "withinClientRank" : 5,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.05372734221447837,
+        "percentile" : 0.10559006211180125
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.MetricsTracker",
+    "server" : "com.zaxxer.hikari.metrics.IMetricsTracker",
+    "score" : 0.21066252587991718,
+    "pooledRank" : 297,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.12287785789167256,
+        "percentile" : 0.4440993788819876
+      },
+      "clientMethodCount" : {
+        "raw" : 0.0,
+        "percentile" : 0.0015527950310559005
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.UnwrapTest",
+    "server" : "com.zaxxer.hikari.mocks.StubConnection",
+    "score" : 0.2080745341614907,
+    "pooledRank" : 298,
+    "withinClientRank" : 5,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.08224093219744055,
+        "percentile" : 0.2670807453416149
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnectionCloseBlocking",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.1977225672877847,
+    "pooledRank" : 299,
+    "withinClientRank" : 4,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.04235659990498844,
+        "percentile" : 0.049689440993788817
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 2.0,
+        "percentile" : 0.4782608695652174
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.HikariCPCollector",
+    "server" : "com.zaxxer.hikari.metrics.PoolStats",
+    "score" : 0.19513457556935818,
+    "pooledRank" : 300,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.03321690297919368,
+        "percentile" : 0.021739130434782608
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ConnectionPoolSizeVsThreadsTest",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.19461697722567287,
+    "pooledRank" : 301,
+    "withinClientRank" : 7,
+    "clientPairs" : 7,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0575811004246487,
+        "percentile" : 0.12422360248447205
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.MetricsTrackerFactory",
+    "server" : "com.zaxxer.hikari.metrics.PoolStats",
+    "score" : 0.1935817805383023,
+    "pooledRank" : 302,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0944092817728992,
+        "percentile" : 0.32919254658385094
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.UnwrapTest",
+    "server" : "com.zaxxer.hikari.pool.HikariPool",
+    "score" : 0.1935817805383023,
+    "pooledRank" : 303,
+    "withinClientRank" : 6,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.07163225250680004,
+        "percentile" : 0.2236024844720497
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusMetricsTrackerFactory",
+    "server" : "com.zaxxer.hikari.metrics.PoolStats",
+    "score" : 0.19306418219461696,
+    "pooledRank" : 304,
+    "withinClientRank" : 3,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.025937921046785994,
+        "percentile" : 0.015527950310559006
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.prometheus.PrometheusHistogramMetricsTrackerFactory",
+    "server" : "com.zaxxer.hikari.metrics.PoolStats",
+    "score" : 0.19202898550724637,
+    "pooledRank" : 305,
+    "withinClientRank" : 3,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.02531575417227025,
+        "percentile" : 0.012422360248447204
+      },
+      "clientMethodCount" : {
+        "raw" : 4.0,
+        "percentile" : 0.37732919254658387
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.osgi.OSGiBundleTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.18944099378881987,
+    "pooledRank" : 306,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.05400279407655081,
+        "percentile" : 0.10869565217391304
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.HouseKeeperCleanupTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.18426501035196688,
+    "pooledRank" : 307,
+    "withinClientRank" : 3,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.05191046639515503,
+        "percentile" : 0.09316770186335403
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestStates",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.18426501035196688,
+    "pooledRank" : 308,
+    "withinClientRank" : 5,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0681479898690867,
+        "percentile" : 0.1956521739130435
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.dropwizard.Dropwizard5MetricsTrackerFactory",
+    "server" : "com.zaxxer.hikari.metrics.PoolStats",
+    "score" : 0.18322981366459626,
+    "pooledRank" : 309,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.051300718002620004,
+        "percentile" : 0.09006211180124224
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.RequestBoundariesTest",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.1821946169772257,
+    "pooledRank" : 310,
+    "withinClientRank" : 5,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.04964309060781052,
+        "percentile" : 0.08695652173913043
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnectionCloseBlocking",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.17391304347826086,
+    "pooledRank" : 311,
+    "withinClientRank" : 5,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.08373667741809637,
+        "percentile" : 0.2701863354037267
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestCredentials",
+    "server" : "com.zaxxer.hikari.HikariDataSource",
+    "score" : 0.17080745341614909,
+    "pooledRank" : 312,
+    "withinClientRank" : 2,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.08143551903321834,
+        "percentile" : 0.2608695652173913
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.dropwizard.CodahaleMetricsTrackerFactory",
+    "server" : "com.zaxxer.hikari.metrics.PoolStats",
+    "score" : 0.16873706004140787,
+    "pooledRank" : 313,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.04077851299965232,
+        "percentile" : 0.046583850931677016
+      },
+      "clientMethodCount" : {
+        "raw" : 3.0,
+        "percentile" : 0.2732919254658385
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.metrics.micrometer.MicrometerMetricsTrackerFactory",
+    "server" : "com.zaxxer.hikari.metrics.PoolStats",
+    "score" : 0.14389233954451344,
+    "pooledRank" : 314,
+    "withinClientRank" : 2,
+    "clientPairs" : 2,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.04718325237154425,
+        "percentile" : 0.07453416149068323
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestCredentials",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.13768115942028983,
+    "pooledRank" : 315,
+    "withinClientRank" : 3,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06431089790007341,
+        "percentile" : 0.16149068322981366
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.ConcurrentCloseConnectionTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.13250517598343683,
+    "pooledRank" : 316,
+    "withinClientRank" : 3,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.06236120492574698,
+        "percentile" : 0.14596273291925466
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.IsolationTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.12939958592132506,
+    "pooledRank" : 317,
+    "withinClientRank" : 3,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.03663132213457453,
+        "percentile" : 0.031055900621118012
+      },
+      "clientMethodCount" : {
+        "raw" : 2.0,
+        "percentile" : 0.17080745341614906
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.RampUpDown",
+    "server" : "com.zaxxer.hikari.util.UtilityElf",
+    "score" : 0.11801242236024845,
+    "pooledRank" : 318,
+    "withinClientRank" : 5,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0533413565807589,
+        "percentile" : 0.10248447204968944
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnectionCloseBlocking",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.10248447204968943,
+    "pooledRank" : 319,
+    "withinClientRank" : 6,
+    "clientPairs" : 6,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.042577352232816015,
+        "percentile" : 0.055900621118012424
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.MetricsTrackerTest",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.10144927536231885,
+    "pooledRank" : 320,
+    "withinClientRank" : 5,
+    "clientPairs" : 5,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.042401477687368565,
+        "percentile" : 0.052795031055900624
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestMetrics",
+    "server" : "com.zaxxer.hikari.pool.TestElf",
+    "score" : 0.09213250517598344,
+    "pooledRank" : 321,
+    "withinClientRank" : 3,
+    "clientPairs" : 3,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.03347214628090645,
+        "percentile" : 0.024844720496894408
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.pool.TestConnections.BadConnection",
+    "server" : "com.zaxxer.hikari.mocks.StubConnection",
+    "score" : 0.08436853002070394,
+    "pooledRank" : 322,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0,
+        "percentile" : 0.0015527950310559005
+      },
+      "clientMethodCount" : {
+        "raw" : 1.0,
+        "percentile" : 0.06521739130434782
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  }, {
+    "client" : "com.zaxxer.hikari.util.TestFastList.Bar",
+    "server" : "com.zaxxer.hikari.util.TestFastList.Foo",
+    "score" : 0.06314699792960662,
+    "pooledRank" : 323,
+    "withinClientRank" : 1,
+    "clientPairs" : 1,
+    "metrics" : {
+      "cocc" : {
+        "raw" : 0.0,
+        "percentile" : 0.0015527950310559005
+      },
+      "clientMethodCount" : {
+        "raw" : 0.0,
+        "percentile" : 0.0015527950310559005
+      },
+      "usedApiSurfaceSize" : {
+        "raw" : 1.0,
+        "percentile" : 0.18633540372670807
+      }
+    }
+  } ]
+}

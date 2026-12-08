@@ -1,0 +1,39 @@
+{
+  "id": "bridge-wikipedia-account",
+  "rule": "BRIDGE",
+  "label": "confirmed-positive",
+  "status": "xfail",
+  "statusNote": "Known miss by design: the example forwards a single Logger.log hook from one method, which the detector treats as Strategy, not Bridge. Single-hook reports were rejected during labelling.",
+  "source": {
+    "repository": "https://en.wikipedia.org/wiki/Bridge_pattern",
+    "revision": "oldid=1352638337",
+    "files": [
+      "section 'Java'"
+    ],
+    "license": "CC BY-SA 4.0",
+    "trimming": "The page's single Java listing, verbatim, saved as BridgeDemo.java with a one-line attribution comment on top."
+  },
+  "expect": [
+    {
+      "type": "BRIDGE",
+      "xfail": "single logger.log hook is the Strategy subset; Bridge needs >=2 forwarding operations",
+      "roles": {
+        "ABSTRACTION": [
+          "org.wikipedia.examples.AbstractAccount"
+        ],
+        "REFINED_ABSTRACTION": [
+          "org.wikipedia.examples.SimpleAccount"
+        ],
+        "IMPLEMENTOR": [
+          "org.wikipedia.examples.Logger"
+        ],
+        "CONCRETE_IMPLEMENTOR": [
+          "org.wikipedia.examples.Logger$lambda$1",
+          "org.wikipedia.examples.Logger$lambda$2"
+        ]
+      }
+    }
+  ],
+  "forbid": [],
+  "justification": "The page's own Java example: account operations (AbstractAccount, refined by SimpleAccount) are separated from logging (Logger, implemented by two lambdas) and the implementor can be swapped at run time with setLogger."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "adapter-cc-enumeration-iterator",
+  "rule": "ADAPTER",
+  "label": "confirmed-positive",
+  "status": "out-of-scope",
+  "statusNote": "Target and Adaptee are both JDK types; external Targets are parked for later work.",
+  "source": {
+    "repository": "https://github.com/apache/commons-collections",
+    "revision": "a6094d11c12ea47ae774256f43e82c7d3097899b",
+    "files": [
+      "src/main/java/org/apache/commons/collections4/iterators/EnumerationIterator.java"
+    ],
+    "license": "Apache-2.0",
+    "trimming": "Javadoc comments removed; code and other comments as upstream."
+  },
+  "expect": [
+    {
+      "type": "ADAPTER",
+      "roles": {
+        "ADAPTER": [
+          "org.apache.commons.collections4.iterators.EnumerationIterator"
+        ],
+        "TARGET": [
+          "java.util.Iterator"
+        ],
+        "EXTERNAL_ADAPTEE": [
+          "java.util.Enumeration"
+        ]
+      }
+    }
+  ],
+  "forbid": [],
+  "justification": "Implements Iterator (Target) by delegating hasNext/next to a wrapped Enumeration (Adaptee), the reverse of IteratorEnumeration."
+}

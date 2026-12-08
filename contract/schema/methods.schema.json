@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "methods.schema.json",
+  "title": "MethodEdge",
+  "description": "One line of `chc graph --methods <root>` or of `chc audit -o DIR <root>` methods.jsonl (JSONL; chc.structure.MethodEdgeWriter): one resolved caller-method -> callee-method edge between a client and a server class. Lines are sorted by (client, server, caller, callee).",
+  "type": "object",
+  "properties": {
+    "client": {
+      "$ref": "common.schema.json#/definitions/fqn"
+    },
+    "server": {
+      "$ref": "common.schema.json#/definitions/fqn"
+    },
+    "caller": {
+      "type": "string",
+      "description": "Caller callable signature, or \"<no-enclosing-callable>\" for call sites outside any method/constructor."
+    },
+    "callee": {
+      "type": "string",
+      "description": "Qualified signature of the resolved server callee."
+    }
+  },
+  "required": [
+    "callee",
+    "caller",
+    "client",
+    "server"
+  ],
+  "additionalProperties": false
+}

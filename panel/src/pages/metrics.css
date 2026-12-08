@@ -1,0 +1,44 @@
+/* Metrics screens (Classes, Clients, CoCC, Scorecard). Shell, tokens and primitives (.panel, .tbl, .tag, .btn, .field, .toolbar, .tfoot, .pagehead) live in index.css; .tabs and .notice in hotspots.css. */
+
+.mt-head .tabs { margin-top: 0; margin-bottom: 1rem; }
+.mt-stack { display: flex; flex-direction: column; gap: 1rem; }
+.mt-pk { display: block; color: var(--muted); font-size: var(--fs-xs); overflow-wrap: anywhere; }
+.mt-strong { font-weight: 600; }
+.mt-empty { text-align: center; color: var(--muted); padding: 2rem 1rem; }
+
+.mt-sort {
+  display: inline-flex; align-items: center; gap: 0.35rem;
+  padding: 0; border: 0; background: none; cursor: pointer; font: inherit; color: inherit; white-space: nowrap;
+}
+.mt-sort:hover { color: var(--ink); }
+th.num .mt-sort { justify-content: flex-end; width: 100%; }
+.mt-glyph { font-size: var(--fs-xs); color: var(--muted); }
+th[aria-sort="none"] .mt-glyph { opacity: 0.45; }
+th[aria-sort] .mt-sort { color: var(--ink); }
+
+.mt-cellbar { display: flex; align-items: center; justify-content: flex-end; gap: 0.6rem; font-variant-numeric: tabular-nums; }
+.mt-bar {
+  display: block; width: 64px; height: 4px; border-radius: 2px; background: var(--line); overflow: hidden; flex: none;
+}
+.mt-bar i { display: block; height: 100%; border-radius: 2px; background: var(--accent); }
+.mt-bar i.tone-high { background: var(--high); }
+.mt-bar i.tone-med { background: var(--med); }
+.mt-bar i.tone-ok { background: var(--ok); }
+
+.mt-pager { display: flex; gap: 0.35rem; }
+.mt-pager .btn { height: 26px; padding: 0 0.6rem; }
+
+.mt-notice {
+  display: flex; flex-direction: column; gap: 0.6rem;
+  padding: 0.9rem 1.1rem; border: 1px solid var(--line-2); border-radius: 6px; background: var(--surface);
+}
+.mt-notice.refused { border-color: var(--high); }
+.mt-notice p { color: var(--ink-2); }
+.mt-notice .meta { color: var(--muted); font-size: var(--fs-xs); }
+.mt-notice .tbl th, .mt-notice .tbl td { padding-left: 0.6rem; padding-right: 0.6rem; }
+.mt-notice .tbl th:first-child, .mt-notice .tbl td:first-child { padding-left: 0; }
+.mt-notice .tbl th:last-child, .mt-notice .tbl td:last-child { padding-right: 0; }
+
+@media (max-width: 820px) {
+  .mt-bar { width: 40px; }
+}

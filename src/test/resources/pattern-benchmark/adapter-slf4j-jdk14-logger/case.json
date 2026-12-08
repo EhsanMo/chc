@@ -1,0 +1,51 @@
+{
+  "id": "adapter-slf4j-jdk14-logger",
+  "rule": "ADAPTER",
+  "label": "confirmed-positive",
+  "status": "expected",
+  "source": {
+    "repository": "https://github.com/qos-ch/slf4j",
+    "revision": "58b66c2c7e840f525c07db4509534ea53ef95b82",
+    "tag": "v_2.0.18",
+    "files": [
+      "slf4j-jdk14/src/main/java/org/slf4j/jul/JDK14LoggerAdapter.java",
+      "slf4j-api/src/main/java/org/slf4j/Logger.java",
+      "slf4j-api/src/main/java/org/slf4j/spi/LocationAwareLogger.java",
+      "slf4j-api/src/main/java/org/slf4j/helpers/LegacyAbstractLogger.java",
+      "slf4j-api/src/main/java/org/slf4j/helpers/AbstractLogger.java",
+      "slf4j-api/src/main/java/org/slf4j/Marker.java"
+    ],
+    "license": "MIT",
+    "trimming": "Javadoc comments removed; code and other comments as upstream."
+  },
+  "expect": [
+    {
+      "type": "ADAPTER",
+      "roles": {
+        "ADAPTER": [
+          "org.slf4j.jul.JDK14LoggerAdapter"
+        ],
+        "TARGET": [
+          "org.slf4j.Logger"
+        ],
+        "EXTERNAL_ADAPTEE": [
+          "java.util.logging.Logger"
+        ]
+      }
+    }
+  ],
+  "forbid": [
+    {
+      "type": "ADAPTER",
+      "roles": {
+        "ADAPTER": [
+          "org.slf4j.jul.JDK14LoggerAdapter"
+        ],
+        "ADAPTEE": [
+          "org.slf4j.helpers.LegacyAbstractLogger"
+        ]
+      }
+    }
+  ],
+  "justification": "Implements the slf4j Logger interface its clients call (Target) by translating each call to the wrapped, incompatible java.util.logging.Logger (Adaptee outside the project); LegacyAbstractLogger is its own base class, itself a Logger, so never an adaptee."
+}

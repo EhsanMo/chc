@@ -1,0 +1,24 @@
+# id project polarity(+ real / - not a pattern) type roles note
+N1	netty	+	FACTORY_METHOD	CREATOR=io.netty.channel.nio.NioEventLoopGroup;PRODUCT=io.netty.channel.IoEventLoop;CONCRETE_PRODUCT=io.netty.channel.nio.NioEventLoop	newChild() overrides MultiThreadIoEventLoopGroup, product 3 levels up
+N2	netty	+	FACTORY_METHOD	CREATOR=io.netty.channel.nio.AbstractNioByteChannel;PRODUCT=io.netty.channel.nio.AbstractNioChannel.AbstractNioUnsafe;CONCRETE_PRODUCT=io.netty.channel.nio.AbstractNioByteChannel.NioByteUnsafe	newUnsafe(): product is a member type inherited from the superclass
+N3	netty	+	STRATEGY	CONTEXT=io.netty.util.concurrent.MultithreadEventExecutorGroup;STRATEGY_IFACE=io.netty.util.concurrent.EventExecutorChooserFactory.EventExecutorChooser;CONCRETE_STRATEGY=io.netty.util.concurrent.DefaultEventExecutorChooserFactory.PowerOfTwoEventExecutorChooser,io.netty.util.concurrent.DefaultEventExecutorChooserFactory.GenericEventExecutorChooser	nested interface, nested private implementors that name it via an inherited member type
+N4	netty	+	SINGLETON	INSTANCE_HOLDER=io.netty.channel.DefaultSelectStrategy	INSTANCE field typed as the interface, not the class
+N5	netty	+	TEMPLATE_METHOD	ABSTRACT_TEMPLATE=io.netty.handler.codec.ByteToMessageDecoder;CONCRETE_STEP=io.netty.handler.codec.LineBasedFrameDecoder	callDecode -> decode() hook
+N6	netty	+	DECORATOR	DECORATOR=io.netty.buffer.WrappedByteBuf;COMPONENT=io.netty.buffer.ByteBuf	base of SimpleLeakAware -> AdvancedLeakAware chain
+N7	netty	+	DECORATOR	DECORATOR=io.netty.buffer.SwappedByteBuf;COMPONENT=io.netty.buffer.ByteBuf	
+N8	netty	+	BRIDGE	ABSTRACTION=io.netty.channel.AbstractChannel;IMPLEMENTOR=io.netty.channel.Channel.Unsafe	Channel/Unsafe: inherited member type, used through the unsafe() accessor
+C1	commons-collections	+	DECORATOR	DECORATOR=org.apache.commons.collections4.functors.NotPredicate;COMPONENT=org.apache.commons.collections4.Predicate	Component reached through AbstractPredicate / PredicateDecorator
+C2	commons-collections	+	DECORATOR	DECORATOR=org.apache.commons.collections4.functors.AndPredicate;COMPONENT=org.apache.commons.collections4.Predicate	two wrapped fields, Predicate<? super T>
+IO1	commons-io	+	DECORATOR	DECORATOR=org.apache.commons.io.filefilter.NotFileFilter;COMPONENT=org.apache.commons.io.filefilter.IOFileFilter	IOFileFilter reached through AbstractFileFilter
+IO2	commons-io	+	OBSERVER	SUBJECT=org.apache.commons.io.monitor.FileAlterationObserver;OBSERVER_IFACE=org.apache.commons.io.monitor.FileAlterationListener	KNOWN MISS: forEach hands each listener to a BiConsumer lambda built elsewhere (higher-order call)
+IO3	commons-io	-	OBSERVER	SUBJECT=org.apache.commons.io.filefilter.AndFileFilter	Composite, not Observer
+L1	commons-lang	+	STRATEGY	CONTEXT=org.apache.commons.lang3.text.StrTokenizer;STRATEGY_IFACE=org.apache.commons.lang3.text.StrMatcher;CONCRETE_STRATEGY=org.apache.commons.lang3.text.StrMatcher.CharMatcher,org.apache.commons.lang3.text.StrMatcher.TrimMatcher	abstract class with 5 nested static strategies
+L2	commons-lang	+	STRATEGY	CONTEXT=org.apache.commons.lang3.text.StrSubstitutor;STRATEGY_IFACE=org.apache.commons.lang3.text.StrMatcher	invoked via local var from getter
+L3	commons-lang	-	OBSERVER	SUBJECT=org.apache.commons.lang3.time.FastDatePrinter	Rule[] interpreter, not Observer
+G1	guava	+	SINGLETON	INSTANCE_HOLDER=com.google.common.base.Absent	generic self-typed INSTANCE
+G2	guava	+	SINGLETON	INSTANCE_HOLDER=com.google.common.base.Functions.ToStringFunction	nested private enum singleton
+G3	guava	+	STRATEGY	CONTEXT=com.google.common.base.Splitter;STRATEGY_IFACE=com.google.common.base.Splitter.Strategy	KNOWN MISS: every strategy is a lambda (lambdas are not seen)
+GS1	gson	+	ADAPTER	ADAPTER=com.google.gson.internal.bind.TreeTypeAdapter;ADAPTEE=com.google.gson.JsonSerializer,com.google.gson.JsonDeserializer	two adaptees
+GS2	gson	+	DECORATOR	DECORATOR=com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper;COMPONENT=com.google.gson.TypeAdapter	
+LG1	log4j2	+	FLYWEIGHT	FLYWEIGHT_FACTORY=org.apache.logging.log4j.MarkerManager;CONCRETE_FLYWEIGHT=org.apache.logging.log4j.Marker	computeIfAbsent(name, Log4jMarker::new)
+U1	undertow	+	OBSERVER	SUBJECT=io.undertow.server.session.SessionListeners;OBSERVER_IFACE=io.undertow.server.session.SessionListener	

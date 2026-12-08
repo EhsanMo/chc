@@ -1,0 +1,36 @@
+{
+  "id": "bridge-lang-strtokenizer",
+  "rule": "BRIDGE",
+  "label": "ambiguous",
+  "status": "observe",
+  "statusNote": "No pass/fail; the runner prints whether the Bridge reading below is reported (main: REPORTED, together with STRATEGY). Not counted as a false positive: the page's own Java example has the same shape.",
+  "source": {
+    "repository": "https://github.com/apache/commons-lang",
+    "revision": "d83eabf4ac76fd401d2bf5771e3a6b8a26358857",
+    "files": [
+      "src/main/java/org/apache/commons/lang3/text/StrTokenizer.java",
+      "src/main/java/org/apache/commons/lang3/text/StrMatcher.java",
+      "src/main/java/org/apache/commons/lang3/text/StrBuilder.java"
+    ],
+    "license": "Apache-2.0",
+    "trimming": "Javadoc comments removed; code and other comments as upstream. StrBuilder cut to its header, the StrBuilderTokenizer inner class, buffer/size, asTokenizer(), size() and toString(); gaps marked '[trimmed: upstream lines a-b]'."
+  },
+  "expect": [
+    {
+      "type": "BRIDGE",
+      "roles": {
+        "ABSTRACTION": [
+          "org.apache.commons.lang3.text.StrTokenizer"
+        ],
+        "REFINED_ABSTRACTION": [
+          "org.apache.commons.lang3.text.StrBuilder.StrBuilderTokenizer"
+        ],
+        "IMPLEMENTOR": [
+          "org.apache.commons.lang3.text.StrMatcher"
+        ]
+      }
+    }
+  ],
+  "forbid": [],
+  "justification": "Fills every role on the Bridge page: StrTokenizer holds StrMatcher implementors swapped through setters and has a subclass, StrBuilderTokenizer; read as Strategy, the matchers are interchangeable algorithms and the subclass only changes the character source. The page's structural criteria do not separate the two readings (it lists the Abstraction as an abstract class; StrTokenizer is concrete)."
+}

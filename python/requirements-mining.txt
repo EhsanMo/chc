@@ -1,0 +1,10 @@
+# Python packages for the mining scripts (python/idc_release.py, python/vhat_holdout_check.py)
+# and their reference driver (python/reference/run_multiproject_study_v5.py).
+# Python 3.10 or newer.
+tree-sitter==0.25.2
+tree-sitter-java==0.23.5
+tree-sitter-scala==0.26.0
+# optional: the reference driver draws plots when matplotlib is importable
+matplotlib==3.10.3
+# only for python/test_idc_release.py
+pytest==9.1.1

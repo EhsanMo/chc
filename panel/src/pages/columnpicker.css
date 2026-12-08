@@ -1,0 +1,22 @@
+/* Column picker: the Columns button and its popover. Tokens, .btn and .toolbar live in index.css. */
+
+.colpick { position: relative; }
+.colpick-btn[aria-expanded="true"] { border-color: var(--accent); background: var(--accent-weak); }
+
+.colpick-pop {
+  position: absolute; top: calc(100% + 0.35rem); inset-inline-end: 0; z-index: 10;
+  width: min(20rem, calc(100vw - 2rem)); max-height: min(70vh, 30rem); overflow-y: auto;
+  padding: 0.7rem 0.9rem; background: var(--surface); border: 1px solid var(--line-2); border-radius: 6px;
+}
+
+.colpick .colpick-set { margin: 0; padding: 0; border: 0; min-width: 0; }
+.colpick .sr-only {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+.colpick-h { margin: 0.6rem 0 0.25rem; color: var(--muted); font-size: var(--fs-xs); font-weight: 500; }
+.colpick-h:first-child { margin-top: 0; }
+.colpick-item { display: flex; align-items: center; gap: 0.5rem; padding: 0.2rem 0; cursor: pointer; }
+.colpick-item:has(input:disabled) { color: var(--muted); cursor: default; }
+.colpick-foot {
+  display: flex; justify-content: flex-end; margin-top: 0.7rem; padding-top: 0.6rem; border-top: 1px solid var(--line);
+}

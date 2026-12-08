@@ -1,0 +1,33 @@
+{
+  "id": "adapter-wikipedia-phone",
+  "rule": "ADAPTER",
+  "label": "confirmed-positive",
+  "status": "expected",
+  "source": {
+    "repository": "https://en.wikipedia.org/wiki/Adapter_pattern",
+    "revision": "oldid=1340717395",
+    "files": [
+      "section 'Implementation of the adapter pattern' > Java"
+    ],
+    "license": "CC BY-SA 4.0",
+    "trimming": "The page's single Java listing, verbatim, saved as AdapterDemo.java with a one-line attribution comment on top."
+  },
+  "expect": [
+    {
+      "type": "ADAPTER",
+      "roles": {
+        "ADAPTER": [
+          "org.wikipedia.examples.LightningToMicroUsbAdapter"
+        ],
+        "TARGET": [
+          "org.wikipedia.examples.IMicroUsbPhone"
+        ],
+        "ADAPTEE": [
+          "org.wikipedia.examples.ILightningPhone"
+        ]
+      }
+    }
+  ],
+  "forbid": [],
+  "justification": "The page's own Java example: LightningToMicroUsbAdapter implements the client's interface IMicroUsbPhone (Target) and translates its calls to the wrapped ILightningPhone (Adaptee), the object-adapter form."
+}

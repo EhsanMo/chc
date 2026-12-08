@@ -1,0 +1,41 @@
+{
+  "id": "bridge-lang-strsubstitutor",
+  "rule": "BRIDGE",
+  "label": "confirmed-negative",
+  "status": "expected",
+  "source": {
+    "repository": "https://github.com/apache/commons-lang",
+    "revision": "d83eabf4ac76fd401d2bf5771e3a6b8a26358857",
+    "files": [
+      "src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java",
+      "src/main/java/org/apache/commons/lang3/text/StrLookup.java",
+      "src/main/java/org/apache/commons/lang3/text/StrMatcher.java"
+    ],
+    "license": "Apache-2.0",
+    "trimming": "Javadoc comments removed; code and other comments as upstream."
+  },
+  "expect": [
+    {
+      "type": "STRATEGY",
+      "roles": {
+        "CONTEXT": [
+          "org.apache.commons.lang3.text.StrSubstitutor"
+        ],
+        "STRATEGY_IFACE": [
+          "org.apache.commons.lang3.text.StrLookup"
+        ]
+      }
+    }
+  ],
+  "forbid": [
+    {
+      "type": "BRIDGE",
+      "roles": {
+        "ABSTRACTION": [
+          "org.apache.commons.lang3.text.StrSubstitutor"
+        ]
+      }
+    }
+  ],
+  "justification": "No refined abstraction: StrSubstitutor has no subclass in commons-lang, so there is no abstraction hierarchy to vary independently of its StrLookup/StrMatcher implementors; what it holds are per-instance strategies (variable resolver, prefix/suffix/escape matchers)."
+}

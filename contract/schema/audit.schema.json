@@ -1,0 +1,694 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "audit.schema.json",
+  "title": "AuditJson",
+  "description": "Written by chc.report.AuditJsonWriter (`chc audit -o DIR`). Class-, pattern-, hotspot- and client-level results plus the predictor scorecard and calibration card.",
+  "type": "object",
+  "properties": {
+    "couplingFactor": {
+      "$ref": "common.schema.json#/definitions/num"
+    },
+    "classMetrics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "classFqn": {
+            "$ref": "common.schema.json#/definitions/fqn"
+          },
+          "cbo": {
+            "type": "integer"
+          },
+          "cboPrime": {
+            "type": "integer"
+          },
+          "rfc": {
+            "type": "integer"
+          },
+          "lcom": {
+            "type": "integer"
+          },
+          "wmc": {
+            "type": "integer"
+          },
+          "wmc_cc": {
+            "type": "integer"
+          },
+          "noc": {
+            "type": "integer"
+          },
+          "dit": {
+            "type": "integer"
+          },
+          "ce": {
+            "type": "integer"
+          },
+          "ca": {
+            "type": "integer"
+          },
+          "instability": {
+            "$ref": "common.schema.json#/definitions/num"
+          },
+          "dlre": {
+            "$ref": "common.schema.json#/definitions/num"
+          },
+          "ds": {
+            "$ref": "common.schema.json#/definitions/num"
+          },
+          "abstractness": {
+            "type": "string",
+            "enum": [
+              "INTERFACE",
+              "ABSTRACT",
+              "CONCRETE"
+            ]
+          },
+          "publicApiSurface": {
+            "type": "integer"
+          },
+          "d": {
+            "$ref": "common.schema.json#/definitions/num"
+          }
+        },
+        "required": [
+          "abstractness",
+          "ca",
+          "cbo",
+          "cboPrime",
+          "ce",
+          "classFqn",
+          "d",
+          "dit",
+          "dlre",
+          "ds",
+          "instability",
+          "lcom",
+          "noc",
+          "publicApiSurface",
+          "rfc",
+          "wmc",
+          "wmc_cc"
+        ],
+        "additionalProperties": false,
+        "title": "ClassMetricsRow"
+      },
+      "description": "One row per class (chc.classmetrics.ClassMetrics)."
+    },
+    "hotspots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "UNSTABLE_INTERFACE",
+              "MODULARITY_VIOLATION",
+              "CROSSING",
+              "CLIQUE",
+              "PACKAGE_CYCLE"
+            ]
+          },
+          "members": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "members",
+          "type"
+        ],
+        "additionalProperties": false,
+        "title": "Hotspot"
+      },
+      "description": "Architectural hotspots (chc.hotspot). Members are the entities involved."
+    },
+    "patterns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "SINGLETON",
+              "FACTORY_METHOD",
+              "TEMPLATE_METHOD",
+              "OBSERVER",
+              "DECORATOR",
+              "STRATEGY",
+              "FACADE",
+              "ADAPTER",
+              "BRIDGE",
+              "FLYWEIGHT"
+            ]
+          },
+          "roles": {
+            "type": "object",
+            "description": "Role name -> class FQNs playing it.",
+            "propertyNames": {
+              "enum": [
+                "INSTANCE_HOLDER",
+                "CREATOR",
+                "PRODUCT",
+                "CONCRETE_PRODUCT",
+                "ABSTRACT_TEMPLATE",
+                "CONCRETE_STEP",
+                "SUBJECT",
+                "OBSERVER_IFACE",
+                "CONCRETE_OBSERVER",
+                "COMPONENT",
+                "DECORATOR",
+                "CONCRETE_COMPONENT",
+                "CONTEXT",
+                "STRATEGY_IFACE",
+                "CONCRETE_STRATEGY",
+                "FACADE",
+                "SUBSYSTEM",
+                "ADAPTER",
+                "TARGET",
+                "ADAPTEE",
+                "EXTERNAL_ADAPTEE",
+                "ABSTRACTION",
+                "REFINED_ABSTRACTION",
+                "IMPLEMENTOR",
+                "CONCRETE_IMPLEMENTOR",
+                "FLYWEIGHT_FACTORY",
+                "CONCRETE_FLYWEIGHT"
+              ]
+            },
+            "additionalProperties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "required": [
+          "roles",
+          "type"
+        ],
+        "additionalProperties": false,
+        "title": "PatternInstance"
+      },
+      "description": "Detected GoF pattern instances. Detector precision is not yet measured (reports/pattern-precision-sample.md)."
+    },
+    "scorecard": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/definitions/scorecardEntry"
+      },
+      "description": "In-sample predictor scorecard, one row per metric."
+    },
+    "patternEffect": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "pattern": {
+            "type": "string",
+            "enum": [
+              "SINGLETON",
+              "FACTORY_METHOD",
+              "TEMPLATE_METHOD",
+              "OBSERVER",
+              "DECORATOR",
+              "STRATEGY",
+              "FACADE",
+              "ADAPTER",
+              "BRIDGE",
+              "FLYWEIGHT"
+            ]
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "INSTANCE_HOLDER",
+              "CREATOR",
+              "PRODUCT",
+              "CONCRETE_PRODUCT",
+              "ABSTRACT_TEMPLATE",
+              "CONCRETE_STEP",
+              "SUBJECT",
+              "OBSERVER_IFACE",
+              "CONCRETE_OBSERVER",
+              "COMPONENT",
+              "DECORATOR",
+              "CONCRETE_COMPONENT",
+              "CONTEXT",
+              "STRATEGY_IFACE",
+              "CONCRETE_STRATEGY",
+              "FACADE",
+              "SUBSYSTEM",
+              "ADAPTER",
+              "TARGET",
+              "ADAPTEE",
+              "EXTERNAL_ADAPTEE",
+              "ABSTRACTION",
+              "REFINED_ABSTRACTION",
+              "IMPLEMENTOR",
+              "CONCRETE_IMPLEMENTOR",
+              "FLYWEIGHT_FACTORY",
+              "CONCRETE_FLYWEIGHT"
+            ]
+          },
+          "populationN": {
+            "type": "integer"
+          },
+          "controlN": {
+            "type": "integer"
+          },
+          "popMedianAbsorption": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          },
+          "popIqrAbsorption": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          },
+          "ctrlMedianAbsorption": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          },
+          "ctrlIqrAbsorption": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          },
+          "mannWhitneyU": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          },
+          "cliffsDelta": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          },
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "NO_SIGNAL",
+              "SMALL_EFFECT",
+              "MEDIUM_EFFECT",
+              "LARGE_EFFECT",
+              "INSUFFICIENT_EVIDENCE"
+            ]
+          }
+        },
+        "required": [
+          "cliffsDelta",
+          "controlN",
+          "ctrlIqrAbsorption",
+          "ctrlMedianAbsorption",
+          "mannWhitneyU",
+          "pattern",
+          "popIqrAbsorption",
+          "popMedianAbsorption",
+          "populationN",
+          "role",
+          "verdict"
+        ],
+        "additionalProperties": false,
+        "title": "PatternEffectRow"
+      }
+    },
+    "coccPairs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "client": {
+            "$ref": "common.schema.json#/definitions/fqn"
+          },
+          "server": {
+            "$ref": "common.schema.json#/definitions/fqn"
+          },
+          "cocc": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          }
+        },
+        "required": [
+          "client",
+          "cocc",
+          "server"
+        ],
+        "additionalProperties": false,
+        "title": "CoccPair"
+      }
+    },
+    "idc": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "clientFqn": {
+            "$ref": "common.schema.json#/definitions/fqn"
+          },
+          "outDegree": {
+            "type": "integer"
+          },
+          "idc": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          },
+          "idcUnweighted": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          },
+          "idcShield": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          },
+          "idcCounterfactual": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          },
+          "idcDecoupling": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          },
+          "idcAbsorbed": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          },
+          "idcUsage": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          },
+          "idcNet": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          }
+        },
+        "required": [
+          "clientFqn",
+          "idc",
+          "idcAbsorbed",
+          "idcCounterfactual",
+          "idcDecoupling",
+          "idcNet",
+          "idcShield",
+          "idcUnweighted",
+          "idcUsage",
+          "outDegree"
+        ],
+        "additionalProperties": false,
+        "title": "IdcRow"
+      },
+      "description": "Per-client IDC scores."
+    },
+    "sgc": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "clientFqn": {
+            "$ref": "common.schema.json#/definitions/fqn"
+          },
+          "outDegree": {
+            "type": "integer"
+          },
+          "counts": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "minItems": 5,
+            "maxItems": 5,
+            "description": "Edges per SGC grade 1..5"
+          },
+          "meanGrade": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          },
+          "unstableShare": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          },
+          "severeShare": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          },
+          "maxGrade": {
+            "type": "integer"
+          },
+          "maxGradeLetter": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "clientFqn",
+          "counts",
+          "maxGrade",
+          "maxGradeLetter",
+          "meanGrade",
+          "outDegree",
+          "severeShare",
+          "unstableShare"
+        ],
+        "additionalProperties": false,
+        "title": "SgcProfile"
+      },
+      "description": "Per-client SGC profile."
+    },
+    "volatility": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "fqn": {
+            "$ref": "common.schema.json#/definitions/fqn"
+          },
+          "interfaceChanging": {
+            "type": "integer"
+          },
+          "touching": {
+            "type": "integer"
+          },
+          "vHat": {
+            "$ref": "common.schema.json#/definitions/numOrNull"
+          }
+        },
+        "required": [
+          "fqn",
+          "interfaceChanging",
+          "touching",
+          "vHat"
+        ],
+        "additionalProperties": false,
+        "title": "VolatilityRow"
+      },
+      "description": "Per-server interface volatility."
+    },
+    "idcPrior": {
+      "type": "object",
+      "properties": {
+        "p0": {
+          "$ref": "common.schema.json#/definitions/numOrNull"
+        },
+        "alpha": {
+          "$ref": "common.schema.json#/definitions/numOrNull"
+        },
+        "alphaSource": {
+          "type": "string",
+          "enum": [
+            "fitted",
+            "default",
+            "override"
+          ]
+        }
+      },
+      "required": [
+        "alpha",
+        "alphaSource",
+        "p0"
+      ],
+      "additionalProperties": false,
+      "title": "IdcPrior"
+    },
+    "scorecardHoldout": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/definitions/scorecardEntry"
+      },
+      "description": "Temporal-holdout scorecard, same rows as scorecard."
+    },
+    "holdout": {
+      "$ref": "common.schema.json#/definitions/holdout"
+    },
+    "calibrationCard": {
+      "type": "object",
+      "properties": {
+        "candidates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "auc": {
+                "$ref": "common.schema.json#/definitions/numOrNull"
+              },
+              "direction": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "verdict": {
+                "anyOf": [
+                  {
+                    "$ref": "common.schema.json#/definitions/verdict"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "n": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "used": {
+                "type": "boolean"
+              },
+              "reason": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "auc",
+              "direction",
+              "n",
+              "name",
+              "reason",
+              "used",
+              "verdict"
+            ],
+            "additionalProperties": false,
+            "title": "CalibrationCandidate"
+          }
+        },
+        "controls": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "auc": {
+                "$ref": "common.schema.json#/definitions/numOrNull"
+              },
+              "direction": {
+                "type": "integer"
+              },
+              "verdict": {
+                "$ref": "common.schema.json#/definitions/verdict"
+              },
+              "n": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "auc",
+              "direction",
+              "n",
+              "name",
+              "verdict"
+            ],
+            "additionalProperties": false,
+            "title": "CalibrationControl"
+          }
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "RANKED",
+            "REFUSED"
+          ]
+        },
+        "rule": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "holdout": {
+          "$ref": "common.schema.json#/definitions/holdout"
+        }
+      },
+      "required": [
+        "candidates",
+        "controls",
+        "holdout",
+        "label",
+        "rule",
+        "status"
+      ],
+      "additionalProperties": false,
+      "description": "Calibration card: which candidate metrics the ranking uses and why, or why it refuses to rank.",
+      "title": "CalibrationCard"
+    },
+    "hotspotDigest": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "entity": {
+            "type": "string"
+          },
+          "flags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "UNSTABLE_INTERFACE",
+                "MODULARITY_VIOLATION",
+                "CROSSING",
+                "CLIQUE",
+                "PACKAGE_CYCLE"
+              ]
+            }
+          },
+          "findingCount": {
+            "type": "integer"
+          },
+          "coChangeSupport": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "structuralDependents": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "coChangeSupport",
+          "entity",
+          "findingCount",
+          "flags",
+          "structuralDependents"
+        ],
+        "additionalProperties": false,
+        "title": "HotspotDigestEntry"
+      },
+      "description": "Ranked hotspot digest (chc.hotspot.HotspotDigest): one row per entity named by a hotspot finding, sorted by distinct flag count, then co-change support, then finding count, then entity. Counts only, no score."
+    }
+  },
+  "required": [
+    "calibrationCard",
+    "classMetrics",
+    "coccPairs",
+    "couplingFactor",
+    "holdout",
+    "hotspotDigest",
+    "hotspots",
+    "idc",
+    "idcPrior",
+    "patternEffect",
+    "patterns",
+    "scorecard",
+    "scorecardHoldout",
+    "sgc",
+    "volatility"
+  ],
+  "additionalProperties": false
+}

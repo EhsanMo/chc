@@ -1,0 +1,12 @@
+target/
+.git/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.class
+*.hprof
+chc-report-*/
+chc-audit/
+chc-out/
+panel/node_modules/

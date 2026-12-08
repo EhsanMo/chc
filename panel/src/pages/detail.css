@@ -1,0 +1,31 @@
+/* Packages, package, class and pair detail screens. Shared primitives (.panel, .tbl, .crumbs, .pagehead, .tfoot, .empty, .ov-kpi*, .rk-sort) live in index.css and the other page stylesheets. */
+
+.dt-crumbs { margin-bottom: 0.9rem; }
+.dt-sep { color: var(--line-2); }
+
+/* The overview KPI band is five columns; detail bands take their own count. Below 1101px the overview 2-column rules apply. */
+@media (min-width: 1101px) {
+  .ov-kpis.dt-kpis { grid-template-columns: repeat(var(--kpi-cols), minmax(0, 1fr)); }
+  .ov-kpis.dt-kpis .dt-kpi-start { border-left: 0; }
+  .ov-kpis.dt-kpis .dt-kpi-wrapped { border-top: 1px solid var(--line); }
+}
+
+.dt-two {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(0, 1fr);
+  margin-bottom: 1rem;
+}
+@media (min-width: 900px) {
+  .dt-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.dt-empty { color: var(--muted); text-align: center; padding: 1.5rem 1rem; }
+.dt-note { color: var(--muted); font-size: var(--fs-xs); margin-bottom: 1rem; }
+.dt-fq { overflow-wrap: anywhere; }
+
+/* Class detail: coupling profile (IDC, SGC and volatility panels). */
+.dt-profile { margin-bottom: 1rem; }
+.dt-profile-title { font-size: 1rem; font-weight: 600; margin: 0 0 0.6rem; }
+.dt-profile .dt-two { margin-bottom: 0; }
+.dt-profile .dt-note { margin: 0; padding: 0.7rem 1.1rem; }

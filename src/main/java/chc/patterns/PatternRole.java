@@ -1,0 +1,35 @@
+package chc.patterns;
+
+/**
+ * The role a class plays within a detected design-pattern instance.
+ * One class may hold several roles across several instances.
+ */
+public enum PatternRole {
+  INSTANCE_HOLDER,
+  CREATOR,
+  PRODUCT,
+  CONCRETE_PRODUCT,
+  ABSTRACT_TEMPLATE,
+  CONCRETE_STEP,
+  SUBJECT,
+  OBSERVER_IFACE,
+  CONCRETE_OBSERVER,
+  COMPONENT,
+  DECORATOR,
+  CONCRETE_COMPONENT,
+  CONTEXT,
+  STRATEGY_IFACE,
+  CONCRETE_STRATEGY,
+  FACADE,
+  SUBSYSTEM,
+  ADAPTER,
+  TARGET,
+  ADAPTEE,
+  EXTERNAL_ADAPTEE,
+  ABSTRACTION,
+  REFINED_ABSTRACTION,
+  IMPLEMENTOR,
+  CONCRETE_IMPLEMENTOR,
+  FLYWEIGHT_FACTORY,
+  CONCRETE_FLYWEIGHT
+}

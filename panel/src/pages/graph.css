@@ -1,0 +1,96 @@
+/* Relationship graph: toolbar, canvas, legend and side panel. Shared primitives (.panel, .toolbar, .crumbs, .btn,
+   .field, .tag) live in index.css; .detail, .members and dl.def live in hotspots.css, which GraphPage imports first. */
+
+.gwrap { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 1rem; align-items: start; }
+.gpanel { min-width: 0; }
+.gside { min-width: 0; }
+@media (max-width: 1100px) {
+  .gwrap { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Toolbar above the canvas */
+.gtools { align-items: center; }
+.gtools .gl { font-weight: 500; color: var(--ink-2); }
+.gfind { width: 260px; max-width: 100%; }
+.gfind input { width: 100%; }
+.gmin { display: inline-flex; align-items: center; gap: 0.55rem; color: var(--ink-2); white-space: nowrap; }
+.gmin output { font-variant-numeric: tabular-nums; color: var(--muted); min-width: 2.6em; display: inline-block; }
+.gmin input { width: 110px; accent-color: var(--accent); }
+.gcheck { display: inline-flex; align-items: center; gap: 0.45rem; color: var(--ink-2); white-space: nowrap; }
+@media (max-width: 820px) {
+  .gfind { width: 100%; }
+}
+
+/* Breadcrumbs above the canvas */
+.gcrumbs { font-size: var(--fs-sm); }
+.gsep { color: var(--line-2); }
+.gwrap .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Canvas: fitted viewBox; on phones the canvas scrolls inside its panel, the page does not */
+.gcanvas { padding: 0.4rem 0.6rem; overflow-x: auto; }
+.gcanvas svg { display: block; width: 100%; height: auto; max-height: 620px; }
+.gcanvas text { font-family: var(--sans); fill: var(--ink); }
+@media (max-width: 820px) {
+  .gcanvas svg { min-width: 660px; }
+}
+
+/* Zoom: going deeper zooms in, going up zooms out; only under prefers-reduced-motion: no-preference */
+.stage { transform-box: view-box; }
+@media (prefers-reduced-motion: no-preference) {
+  .stage.z-in { animation: gzin 0.45s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .stage.z-out { animation: gzout 0.45s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .lk, .gn { transition: opacity 0.15s; }
+}
+@keyframes gzin { from { opacity: 0; transform: scale(0.3); } }
+@keyframes gzout { from { opacity: 0; transform: scale(1.7); } }
+
+/* Interactive elements: focus ring, hover dimming, selected link */
+.gn, .lk { cursor: pointer; outline: none; }
+.gn .fr { fill: none; stroke: var(--accent); stroke-width: 2; opacity: 0; }
+.gn:focus-visible .fr, .gn:hover .fr { opacity: 1; }
+.lk:focus-visible .ln { stroke: var(--ink); }
+.lk.sel .ln { stroke: var(--ink); stroke-opacity: 1; }
+svg.hov .lk:not(.on) { opacity: 0.08; }
+svg.hov .gn:not(.on) { opacity: 0.4; }
+
+/* Labels that only appear for the hovered or focused neighbourhood in dense rings; visibility keeps them in bbox */
+svg .hl { visibility: hidden; }
+svg.hov .gn.on .hl, svg .gn:focus .hl { visibility: visible; }
+
+/* Labels: halo via paint-order so they stay readable over links */
+svg .lbl { font-size: 17px; font-weight: 600; }
+svg .lbl2 { font-size: 13.5px; fill: var(--muted); }
+svg .lblm { font-family: var(--mono); font-size: 15px; }
+svg .lblm.big { font-size: 19px; font-weight: 600; }
+svg .lbl, svg .lbl2, svg .lblm {
+  paint-order: stroke; stroke: var(--sunken); stroke-width: 5px; stroke-linejoin: round;
+}
+svg .satl, svg .ev { stroke: var(--surface); }
+svg .satl { fill: var(--ink-2); }
+svg .colh { font-size: 14px; font-weight: 500; fill: var(--ink-2); }
+svg .ev {
+  font-size: 13px; fill: var(--ink-2); paint-order: stroke; stroke-width: 4px; stroke-linejoin: round;
+}
+
+/* Legend row under the canvas */
+.glegend {
+  display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; padding: 0.75rem 1.1rem;
+  border-top: 1px solid var(--line); color: var(--muted); font-size: 0.857rem;
+}
+.glegend span { display: inline-flex; align-items: center; gap: 0.45rem; }
+
+/* Side panel */
+.gside .gh { font-size: 1rem; display: flex; align-items: center; gap: 0.35rem; flex-wrap: wrap; overflow-wrap: anywhere; }
+.gside .sub { overflow-wrap: anywhere; }
+.gside .gflags { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0 1.1rem 0.6rem; }
+.gside .members li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.3rem 0.6rem; }
+.gside .members a { display: inline-flex; align-items: center; gap: 0.3rem; min-width: 0; overflow-wrap: anywhere; }
+.gside .members a:hover, .gpick:hover { color: var(--accent); }
+.gpick { background: none; border: 0; padding: 0; font: inherit; color: var(--ink); cursor: pointer; text-align: start; min-width: 0; overflow-wrap: anywhere; }
+.gsec {
+  font-size: 0.857rem; font-weight: 500; color: var(--ink-2); padding: 0.9rem 1.1rem 0.45rem;
+  border-top: 1px solid var(--line); margin: 0;
+}
+.gsec + .members { border-top: 0; }
+.gfoot { padding: 0.9rem 1.1rem; display: flex; gap: 0.6rem; flex-wrap: wrap; border-top: 1px solid var(--line); }
+.gempty { color: var(--muted); padding: 1rem 1.1rem; }

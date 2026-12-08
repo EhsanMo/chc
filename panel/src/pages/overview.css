@@ -1,0 +1,84 @@
+/* Overview page only. Shared tokens, panels, tables and tags come from index.css. Every class here is prefixed ov- or scoped under .ov. */
+
+.ov .sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+.ov-main { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(300px, 1fr); gap: 1rem; align-items: start; margin-bottom: 1rem; }
+.ov-two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem; }
+.ov-two > .panel { min-width: 0; }
+
+/* KPI band */
+.ov-kpis { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin-bottom: 1rem; }
+.ov-kpi { padding: 1rem 1.25rem; border-left: 1px solid var(--line); min-width: 0; }
+.ov-kpi:first-child { border-left: 0; }
+.ov-kpi-l { color: var(--muted); font-size: var(--fs-xs); }
+.ov-kpi-v {
+  font-size: var(--fs-lg); line-height: 1.2; font-weight: 600; font-variant-numeric: tabular-nums;
+  margin: 0.15rem 0 0.35rem; letter-spacing: -0.01em; overflow-wrap: anywhere;
+}
+.ov-kpi-s {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 0.4rem 0.6rem;
+  font-size: var(--fs-xs); color: var(--muted);
+}
+.ov-kpi-s .tag { font-size: var(--fs-xs); }
+.ov-spark { display: block; flex: none; }
+.ov-spark .ln { fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linejoin: round; }
+.ov-spark .dot { fill: var(--accent); }
+
+/* Package coupling matrix */
+.ov-legend { display: flex; align-items: center; gap: 0.6rem; color: var(--muted); font-size: var(--fs-xs); white-space: nowrap; }
+.ov-ramp {
+  width: 140px; height: 8px; border-radius: 2px; border: 1px solid var(--line);
+  background: linear-gradient(90deg, var(--surface), var(--heat));
+}
+.ov-dsm { border-collapse: separate; border-spacing: 2px; margin: 0 auto; }
+.ov-dsm th { font-weight: 400; color: var(--ink-2); font-size: var(--fs-xs); padding: 0 0.5rem 0 0; text-align: right; white-space: nowrap; }
+.ov-dsm th.top { padding: 0 0 0.35rem; text-align: left; vertical-align: bottom; }
+.ov-dsm th.top span { writing-mode: vertical-rl; transform: rotate(180deg); display: inline-block; }
+.ov-dsm td { width: 44px; height: 38px; text-align: center; font-size: 0.8rem; font-variant-numeric: tabular-nums; border-radius: 3px; padding: 0; }
+.ov-dsm td a {
+  display: grid; place-items: center; width: 100%; height: 100%; border-radius: 3px;
+  color: inherit; font-weight: 500;
+}
+.ov-dsm td a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.ov-diag { background: repeating-linear-gradient(135deg, var(--line) 0 2px, transparent 2px 6px); }
+
+/* Needs attention */
+.ov-attn { list-style: none; margin: 0; padding: 0; }
+.ov-attn li { display: flex; gap: 0.8rem; padding: 0.75rem 1.1rem; border-bottom: 1px solid var(--line); align-items: flex-start; }
+.ov-attn li:last-child { border-bottom: 0; }
+.ov-tt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.1rem; }
+.ov-tt b { font-weight: 500; overflow-wrap: anywhere; }
+.ov-tt > span { overflow-wrap: anywhere; }
+
+/* Score bars in the pairs table */
+.ov-barcol { width: 150px; }
+.ov-track {
+  display: block; height: 4px; border-radius: 2px; background: var(--line); width: 100%; min-width: 80px;
+}
+.ov-track i { display: block; height: 100%; border-radius: 2px; background: var(--accent); }
+
+/* Charts */
+.ov-line, .ov-hist { display: block; width: 100%; height: auto; }
+.ov-line .ov-grid, .ov-hist .ov-base { stroke: var(--line); }
+.ov-hist .ov-base { stroke: var(--line-2); }
+.ov-line .ov-ln { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
+.ov-line .ov-dot { fill: var(--surface); stroke: var(--accent); stroke-width: 2; }
+.ov-line .ov-value { font-size: 12px; font-weight: 600; fill: var(--ink); }
+.ov-hist .ov-bar { fill: var(--accent); opacity: 0.8; }
+.ov-hist .ov-bar.hot { fill: var(--high); opacity: 0.85; }
+.ov-axis { fill: var(--muted); font-size: 11px; }
+
+@media (max-width: 1100px) {
+  .ov-main, .ov-two { grid-template-columns: minmax(0, 1fr); }
+  .ov-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ov-kpi { border-top: 1px solid var(--line); }
+  .ov-kpi:nth-child(-n + 2) { border-top: 0; }
+  .ov-kpi:nth-child(odd) { border-left: 0; }
+}
+@media (max-width: 820px) {
+  .ov-kpi:nth-child(even) { border-left: 1px solid var(--line); }
+  .ov-kpi:nth-child(odd) { border-left: 0; }
+}

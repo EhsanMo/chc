@@ -1,0 +1,35 @@
+{
+  "id": "adapter-spring-message-listener-adapter",
+  "rule": "ADAPTER",
+  "label": "ambiguous",
+  "status": "observe",
+  "statusNote": "No pass/fail; the runner prints whether the positive reading below is reported. Main and the later revision report TARGET=AbstractAdaptableMessageListener (its own base class) and EXTERNAL_ADAPTEE=org.apache.commons.logging.Log (the logger), not the delegate.",
+  "source": {
+    "repository": "https://github.com/spring-projects/spring-framework",
+    "revision": "1195bbd50dbdb3e786028aa247aa5d8f7dd5be9f",
+    "tag": "v6.1.18",
+    "files": [
+      "spring-jms/src/main/java/org/springframework/jms/listener/adapter/MessageListenerAdapter.java",
+      "spring-jms/src/main/java/org/springframework/jms/listener/adapter/AbstractAdaptableMessageListener.java",
+      "spring-jms/src/main/java/org/springframework/jms/listener/SessionAwareMessageListener.java",
+      "spring-jms/src/main/java/org/springframework/jms/listener/SubscriptionNameProvider.java"
+    ],
+    "license": "Apache-2.0",
+    "trimming": "Javadoc comments removed; code and other comments as upstream."
+  },
+  "expect": [
+    {
+      "type": "ADAPTER",
+      "roles": {
+        "ADAPTER": [
+          "org.springframework.jms.listener.adapter.MessageListenerAdapter"
+        ],
+        "TARGET": [
+          "org.springframework.jms.listener.SessionAwareMessageListener"
+        ]
+      }
+    }
+  ],
+  "forbid": [],
+  "justification": "Named and documented as an adapter: it implements the JMS listener interfaces (Target) and calls a handler method on an arbitrary delegate by reflection (MethodInvoker over an Object field), so the Adaptee has no static type; whether a reflective call is the page's call on the wrapped adaptee is open."
+}

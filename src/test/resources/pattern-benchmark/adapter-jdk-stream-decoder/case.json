@@ -1,0 +1,49 @@
+{
+  "id": "adapter-jdk-stream-decoder",
+  "rule": "ADAPTER",
+  "label": "false-negative-regression",
+  "status": "expected",
+  "source": {
+    "repository": "https://github.com/openjdk/jdk",
+    "revision": "890adb6410dab4606a4f26a942aed02fb2f55387",
+    "tag": "jdk-21+35",
+    "files": [
+      "src/java.base/share/classes/java/io/Reader.java",
+      "src/java.base/share/classes/java/io/InputStream.java",
+      "src/java.base/share/classes/java/io/InputStreamReader.java",
+      "src/java.base/share/classes/sun/nio/cs/StreamDecoder.java"
+    ],
+    "license": "GPL-2.0 WITH Classpath-exception-2.0",
+    "trimming": "Javadoc comments removed; code and other comments as upstream."
+  },
+  "expect": [
+    {
+      "type": "ADAPTER",
+      "roles": {
+        "ADAPTER": [
+          "sun.nio.cs.StreamDecoder"
+        ],
+        "TARGET": [
+          "java.io.Reader"
+        ],
+        "ADAPTEE": [
+          "java.io.InputStream"
+        ]
+      }
+    }
+  ],
+  "forbid": [
+    {
+      "type": "ADAPTER",
+      "roles": {
+        "ADAPTER": [
+          "java.io.InputStreamReader"
+        ],
+        "ADAPTEE": [
+          "sun.nio.cs.StreamDecoder"
+        ]
+      }
+    }
+  ],
+  "justification": "InputStreamReader is the textbook InputStream-to-Reader adapter, but it hands the whole adaptation to StreamDecoder, which extends Reader (Target), holds the InputStream (Adaptee) and serves read(char[],int,int) through lockedRead -> implRead -> readBytes -> in.read; InputStreamReader -> StreamDecoder is Reader forwarding to a Reader, a proxy. An earlier detector found StreamDecoder; a later revision lost it."
+}

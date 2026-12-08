@@ -1,0 +1,60 @@
+{
+  "id": "adapter-cc-transforming-comparator",
+  "rule": "ADAPTER",
+  "label": "false-positive-regression",
+  "status": "expected",
+  "source": {
+    "repository": "https://github.com/apache/commons-collections",
+    "revision": "a6094d11c12ea47ae774256f43e82c7d3097899b",
+    "files": [
+      "src/main/java/org/apache/commons/collections4/comparators/TransformingComparator.java",
+      "src/main/java/org/apache/commons/collections4/Transformer.java",
+      "src/main/java/org/apache/commons/collections4/functors/ConstantTransformer.java",
+      "src/main/java/org/apache/commons/collections4/functors/NOPTransformer.java",
+      "src/main/java/org/apache/commons/collections4/functors/StringValueTransformer.java"
+    ],
+    "license": "Apache-2.0",
+    "trimming": "Javadoc comments removed; code and other comments as upstream. Only 3 of the 15 Transformer implementations kept (enough for STRATEGY's concrete-strategy gate)."
+  },
+  "expect": [
+    {
+      "type": "STRATEGY",
+      "roles": {
+        "CONTEXT": [
+          "org.apache.commons.collections4.comparators.TransformingComparator"
+        ],
+        "STRATEGY_IFACE": [
+          "org.apache.commons.collections4.Transformer"
+        ]
+      }
+    }
+  ],
+  "forbid": [
+    {
+      "type": "ADAPTER",
+      "roles": {
+        "ADAPTER": [
+          "org.apache.commons.collections4.comparators.TransformingComparator"
+        ],
+        "ADAPTEE": [
+          "org.apache.commons.collections4.Transformer"
+        ]
+      }
+    }
+  ],
+  "futureExpect": [
+    {
+      "type": "DECORATOR",
+      "roles": {
+        "DECORATOR": [
+          "org.apache.commons.collections4.comparators.TransformingComparator"
+        ],
+        "COMPONENT": [
+          "java.util.Comparator"
+        ]
+      }
+    }
+  ],
+  "futureNote": "DECORATOR once external (JDK) components are supported (later work); not asserted now.",
+  "justification": "The earlier detector reported ADAPTER with the Transformer as Adaptee, but the Transformer is a pluggable Strategy (any of 15 interchangeable functors), not a wrapped object whose interface is translated; the case pins that pair only. Whether the class adapts a wrapped Comparator<O> into Comparator<I> (it also reads as a Decorator over Comparator) involves only JDK types and is not asserted."
+}

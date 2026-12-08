@@ -1,0 +1,134 @@
+/* Ranking page only. Shell, tokens and primitives (.panel, .tbl, .tag, .btn, .field, .toolbar, .tfoot) live in index.css. */
+
+.rk-notice {
+  border: 1px solid var(--med);
+  border-radius: 6px;
+  background: var(--med-bg);
+  color: var(--ink);
+  padding: 1rem 1.1rem;
+}
+.rk-notice h2 {
+  margin-bottom: 0.4rem;
+}
+.rk-notice p {
+  color: var(--ink-2);
+}
+.rk-notice ul {
+  margin: 0.6rem 0 0;
+  padding-inline-start: 1.2rem;
+  color: var(--ink-2);
+}
+.rk-notice li + li {
+  margin-top: 0.3rem;
+}
+
+.rk-labels {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.3rem 1rem;
+  margin: 0;
+  padding: 0.8rem 1.1rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.857rem;
+  color: var(--ink-2);
+}
+.rk-labels dt {
+  color: var(--muted);
+  white-space: nowrap;
+}
+.rk-labels dd {
+  margin: 0;
+}
+
+.rk-metrics {
+  padding: 0.6rem 1.1rem 0;
+  font-size: 0.857rem;
+  color: var(--muted);
+}
+
+.rk-min {
+  width: 170px;
+  color: var(--muted);
+  font-size: 0.857rem;
+  white-space: nowrap;
+}
+.rk-min input {
+  width: 64px;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  outline: 0;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.rk-pkgsel {
+  max-width: 260px;
+}
+
+.rk-sort {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font-weight: 500;
+  color: inherit;
+}
+.rk-sort:hover {
+  color: var(--ink);
+}
+th[aria-sort] .rk-sort {
+  color: var(--ink);
+}
+
+.rk-pkg {
+  overflow-wrap: anywhere;
+}
+.rk-fqn {
+  min-width: 160px;
+}
+
+.rk-score {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.6rem;
+  font-variant-numeric: tabular-nums;
+}
+.rk-bar {
+  display: block;
+  width: 64px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--line);
+  overflow: hidden;
+  flex: none;
+}
+.rk-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 2px;
+  background: var(--accent);
+}
+
+.rk-empty {
+  text-align: center;
+  color: var(--muted);
+  padding: 2rem 1rem;
+}
+
+.rk-pager {
+  display: flex;
+  gap: 0.35rem;
+}
+.rk-pager .btn {
+  height: 26px;
+  padding: 0 0.6rem;
+}
+
+/* Export CSV and the Columns picker, side by side at the toolbar end. */
+.rk-actions { display: flex; align-items: center; gap: 0.5rem; }

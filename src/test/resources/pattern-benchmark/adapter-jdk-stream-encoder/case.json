@@ -1,0 +1,49 @@
+{
+  "id": "adapter-jdk-stream-encoder",
+  "rule": "ADAPTER",
+  "label": "false-negative-regression",
+  "status": "expected",
+  "source": {
+    "repository": "https://github.com/openjdk/jdk",
+    "revision": "890adb6410dab4606a4f26a942aed02fb2f55387",
+    "tag": "jdk-21+35",
+    "files": [
+      "src/java.base/share/classes/java/io/Writer.java",
+      "src/java.base/share/classes/java/io/OutputStream.java",
+      "src/java.base/share/classes/java/io/OutputStreamWriter.java",
+      "src/java.base/share/classes/sun/nio/cs/StreamEncoder.java"
+    ],
+    "license": "GPL-2.0 WITH Classpath-exception-2.0",
+    "trimming": "Javadoc comments removed; code and other comments as upstream."
+  },
+  "expect": [
+    {
+      "type": "ADAPTER",
+      "roles": {
+        "ADAPTER": [
+          "sun.nio.cs.StreamEncoder"
+        ],
+        "TARGET": [
+          "java.io.Writer"
+        ],
+        "ADAPTEE": [
+          "java.io.OutputStream"
+        ]
+      }
+    }
+  ],
+  "forbid": [
+    {
+      "type": "ADAPTER",
+      "roles": {
+        "ADAPTER": [
+          "java.io.OutputStreamWriter"
+        ],
+        "ADAPTEE": [
+          "sun.nio.cs.StreamEncoder"
+        ]
+      }
+    }
+  ],
+  "justification": "Mirror of StreamDecoder: OutputStreamWriter, the textbook Writer-over-OutputStream adapter, hands the adaptation to StreamEncoder, which extends Writer (Target), holds the OutputStream (Adaptee) and writes through lockedWrite -> implWrite -> writeBytes -> out.write; OutputStreamWriter -> StreamEncoder is a proxy. Found by an earlier detector, lost in a later revision."
+}
