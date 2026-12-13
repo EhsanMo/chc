@@ -38,13 +38,13 @@ efferent (Ce) coupling, and instability:
 Each release on GitHub has the self-contained jar (`chc-<version>.jar`, needs Java 21):
 
 ```bash
-java -jar chc-0.1.1.jar --help
+java -jar chc-0.1.2.jar --help
 ```
 
 The same release is published as a container image:
 
 ```bash
-docker run --rm ghcr.io/ehsanmo/chc:0.1.1 --help
+docker run --rm ghcr.io/ehsanmo/chc:0.1.2 --help
 ```
 
 ## Build

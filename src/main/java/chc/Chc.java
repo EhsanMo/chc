@@ -28,7 +28,7 @@ import picocli.CommandLine.Command;
 @Command(
     name = "chc",
     mixinStandardHelpOptions = true,
-    version = "chc 0.1.0",
+    versionProvider = Chc.ManifestVersion.class,
     description = "Reports, per ordered (client, server) class pair in a Java repo, "
         + "whether historical server changes were hidden from or exposed to the client.",
     subcommands = {
@@ -53,6 +53,15 @@ public final class Chc implements Runnable {
   @Override
   public void run() {
     new CommandLine(this).usage(System.out);
+  }
+
+  /** Reads the version that Maven writes into the jar manifest, so it always matches pom.xml. */
+  static final class ManifestVersion implements CommandLine.IVersionProvider {
+    @Override
+    public String[] getVersion() {
+      String v = Chc.class.getPackage().getImplementationVersion();
+      return new String[] {"chc " + (v == null ? "(development build)" : v)};
+    }
   }
 
   public static void main(String[] args) {
