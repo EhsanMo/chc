@@ -21,6 +21,20 @@ structural and class metrics predict the historical outcome.
 The target repository is opened read-only (`git show <sha>:<path>`, no checkout,
 no working-tree writes).
 
+## Install
+
+Each release on GitHub has the self-contained jar (`chc-<version>.jar`, needs Java 21):
+
+```bash
+java -jar chc-0.1.0.jar --help
+```
+
+The same release is published as a container image:
+
+```bash
+docker run --rm ghcr.io/ehsanmo/chc:0.1.0 --help
+```
+
 ## Build
 
 Requires JDK 21 and Maven.
@@ -76,7 +90,7 @@ directory named after the command (`chc-audit/`, `chc-report/`, `chc-validate/`)
 
 ## Docker
 
-The `Dockerfile` builds a multi-stage image on JDK 21:
+The published image is `ghcr.io/ehsanmo/chc` (see Install). The `Dockerfile` builds a multi-stage image on JDK 21:
 
 ```bash
 docker build -t chc .
