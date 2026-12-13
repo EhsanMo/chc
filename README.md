@@ -21,6 +21,18 @@ structural and class metrics predict the historical outcome.
 The target repository is opened read-only (`git show <sha>:<path>`, no checkout,
 no working-tree writes).
 
+## Screenshots
+
+The web panel (`panel/`, see below) on a `chc audit` of HikariCP. The graph view shows the
+package-level coupling; red marks cycles and hotspot classes:
+
+![Graph view of the web panel on HikariCP](docs/images/panel-graph.png)
+
+The metrics view lists the per-class measures, such as CBO, RFC, LCOM, WMC, afferent (Ca) and
+efferent (Ce) coupling, and instability:
+
+![Metrics view of the web panel on HikariCP](docs/images/panel-metrics.png)
+
 ## Install
 
 Each release on GitHub has the self-contained jar (`chc-<version>.jar`, needs Java 21):
