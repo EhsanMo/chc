@@ -1,6 +1,6 @@
 import type { Bundle } from '../types/bundle.js'
-import type { GraphEdge, MethodEdge } from '../types/contract.gen.js'
-import { parseAuditJson, parseJsonl, parseRankingJson, parseReportJson, toNum } from '../lib/parseReport.js'
+import type { AdviceJson, GraphEdge, MethodEdge } from '../types/contract.gen.js'
+import { parseAdviceJson, parseAuditJson, parseJsonl, parseRankingJson, parseReportJson, toNum } from '../lib/parseReport.js'
 
 /** Client for `chc serve`. Calls are relative so the Vite dev/preview proxy forwards them to 127.0.0.1:8787. */
 
@@ -150,20 +150,32 @@ async function fetchRunSummary(id: string): Promise<RunSummary> {
   }
 }
 
-/** Loads the five artifacts of a DONE job. audit, report and graph are required; ranking and methods are optional. */
+/** Advice is a nice-to-have: a response that does not parse yields null, not a failed bundle. */
+function parseAdviceOrNull(advice: unknown): AdviceJson | null {
+  if (advice === null) return null
+  try {
+    return parseAdviceJson(advice)
+  } catch {
+    return null
+  }
+}
+
+/** Loads the artifacts of a DONE job. audit, report and graph are required; ranking, advice and methods are optional. */
 export async function loadBundle(id: string): Promise<Bundle> {
   const base = `/api/jobs/${encodeURIComponent(id)}`
-  const [audit, report, graph, ranking, methods] = await Promise.all([
+  const [audit, report, graph, ranking, advice, methods] = await Promise.all([
     request(`${base}/audit`).then((r) => r.json() as Promise<unknown>),
     request(`${base}/report`).then((r) => r.json() as Promise<unknown>),
     request(`${base}/graph`).then((r) => r.text()),
     getOptional<unknown>(`${base}/ranking`, (r) => r.json()),
+    getOptional<unknown>(`${base}/advice`, (r) => r.json().catch(() => null)),
     getOptional<string>(`${base}/methods`, (r) => r.text()),
   ])
   return {
     audit: parseAuditJson(audit),
     report: parseReportJson(report),
     ranking: ranking === null ? null : parseRankingJson(ranking),
+    advice: parseAdviceOrNull(advice),
     graph: parseJsonl<GraphEdge>(graph),
     methods: methods === null ? null : parseJsonl<MethodEdge>(methods),
   }

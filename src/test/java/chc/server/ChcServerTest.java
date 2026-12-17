@@ -3,6 +3,7 @@ package chc.server;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
+import chc.fixture.AdviceFixture;
 import chc.fixture.FixtureRepoBuilder;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
@@ -188,6 +189,67 @@ class ChcServerTest {
     JsonNode list = JSON.readTree(get("/api/jobs").body());
     assertThat(list.get(0).get("id").asText()).isEqualTo(second);
     assertThat(list.get(1).get("id").asText()).isEqualTo(first);
+  }
+
+  @Test
+  void adviceIsGeneratedOnDemandForAJobThatFinishedWithoutIt() throws Exception {
+    start(
+        null,
+        (source, out) -> {
+          AdviceFixture.writeAuditDir(out);
+          return 0;
+        });
+    String id = submit(sourceDir.toString());
+    assertThat(awaitTerminal(id).get("status").asText()).isEqualTo("DONE");
+
+    HttpResponse<String> advice = get("/api/jobs/" + id + "/advice");
+    assertThat(advice.statusCode()).isEqualTo(200);
+    assertThat(advice.headers().firstValue("Content-Type")).hasValue("application/json");
+    assertThat(JSON.readTree(advice.body()).get("cards").isArray()).isTrue();
+  }
+
+  @Test
+  void unknownArtifactIsNotFound() throws Exception {
+    start(null, WRITES_STUBS);
+    String id = submit(sourceDir.toString());
+    awaitTerminal(id);
+    assertThat(get("/api/jobs/" + id + "/nope").statusCode()).isEqualTo(404);
+  }
+
+  @Test
+  void adviceIsNotFoundWithoutAuditOutput() throws Exception {
+    start(
+        null,
+        (source, out) -> {
+          Files.createDirectories(out);
+          Files.writeString(out.resolve("graph.jsonl"), "{\"g\":1}\n");
+          return 0;
+        });
+    String id = submit(sourceDir.toString());
+    assertThat(awaitTerminal(id).get("status").asText()).isEqualTo("DONE");
+    assertThat(get("/api/jobs/" + id + "/advice").statusCode()).isEqualTo(404);
+  }
+
+  @Test
+  void aFailedAdviceGenerationIsRememberedAndNotRetried() throws Exception {
+    java.util.concurrent.atomic.AtomicReference<java.nio.file.Path> outDir =
+        new java.util.concurrent.atomic.AtomicReference<>();
+    start(
+        null,
+        (source, out) -> {
+          Files.createDirectories(out);
+          Files.writeString(out.resolve("audit.json"), "not json");
+          Files.writeString(out.resolve("graph.jsonl"), "");
+          outDir.set(out);
+          return 0;
+        });
+    String id = submit(sourceDir.toString());
+    assertThat(awaitTerminal(id).get("status").asText()).isEqualTo("DONE");
+    assertThat(get("/api/jobs/" + id + "/advice").statusCode()).isEqualTo(404);
+
+    // A now-valid audit is not picked up: the failure is remembered for this job.
+    AdviceFixture.writeAuditDir(outDir.get());
+    assertThat(get("/api/jobs/" + id + "/advice").statusCode()).isEqualTo(404);
   }
 
   @Test

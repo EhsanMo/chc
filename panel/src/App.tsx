@@ -12,6 +12,7 @@ import PatternsPage from "./pages/PatternsPage.js";
 import { HotspotsPage } from "./pages/HotspotsPage.js";
 import { GraphPage } from "./pages/GraphPage.js";
 import { RankingPage } from "./pages/RankingPage.js";
+import AdvicePage from "./pages/AdvicePage.js";
 import { ClientProfilesPage } from "./pages/ClientProfilesPage.js";
 import { HomePage } from "./pages/HomePage.js";
 import { useData } from "./context/DataContext.js";
@@ -32,6 +33,7 @@ function sectionRoutes(): ReactNode {
     <Route key="hotspots-patterns" path="hotspots/patterns" element={<PatternsPage />} />,
     <Route key="graph" path="graph" element={<GraphPage />} />,
     <Route key="ranking" path="ranking" element={<RankingPage />} />,
+    <Route key="advice" path="advice" element={<AdvicePage />} />,
     <Route key="packages" path="packages" element={<PackagesPage />} />,
     <Route key="package" path="packages/:packageName" element={<PackageDetail />} />,
     <Route key="class" path="packages/:packageName/classes/:className" element={<ClassDetail />} />,

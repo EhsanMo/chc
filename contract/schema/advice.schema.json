@@ -1,0 +1,175 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "advice.schema.json",
+  "title": "AdviceJson",
+  "description": "Written by chc.advice.AdviceWriter (chc advise, and the server advice artifact). Refactoring cards ranked by priority.",
+  "type": "object",
+  "properties": {
+    "repo": {
+      "type": "string"
+    },
+    "predictiveMetrics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "cards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "title": "AdviceCard",
+        "description": "One entity with its diagnoses, raw evidence, balance and priority.",
+        "properties": {
+          "entity": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "class",
+              "package"
+            ]
+          },
+          "diagnoses": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "title": "AdviceDiagnosis",
+              "properties": {
+                "code": {
+                  "type": "string"
+                },
+                "move": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "code",
+                "move"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "evidence": {
+            "type": "object",
+            "title": "AdviceEvidence",
+            "description": "Raw metric values for the entity; null when the audit has no such value for it.",
+            "properties": {
+              "cbo": {
+                "$ref": "common.schema.json#/definitions/numOrNull"
+              },
+              "rfc": {
+                "$ref": "common.schema.json#/definitions/numOrNull"
+              },
+              "lcom": {
+                "$ref": "common.schema.json#/definitions/numOrNull"
+              },
+              "wmc": {
+                "$ref": "common.schema.json#/definitions/numOrNull"
+              },
+              "ca": {
+                "$ref": "common.schema.json#/definitions/numOrNull"
+              },
+              "ce": {
+                "$ref": "common.schema.json#/definitions/numOrNull"
+              },
+              "publicApiSurface": {
+                "$ref": "common.schema.json#/definitions/numOrNull"
+              },
+              "vHat": {
+                "$ref": "common.schema.json#/definitions/numOrNull"
+              },
+              "idcNet": {
+                "$ref": "common.schema.json#/definitions/numOrNull"
+              },
+              "outDegree": {
+                "$ref": "common.schema.json#/definitions/numOrNull"
+              },
+              "percentiles": {
+                "type": "object",
+                "description": "Metric name -> percentile (0..1).",
+                "additionalProperties": {
+                  "type": "number"
+                }
+              }
+            },
+            "required": [
+              "cbo",
+              "rfc",
+              "lcom",
+              "wmc",
+              "ca",
+              "ce",
+              "publicApiSurface",
+              "vHat",
+              "idcNet",
+              "outDegree",
+              "percentiles"
+            ],
+            "additionalProperties": false
+          },
+          "hotspotFlags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "balance": {
+            "type": "object",
+            "title": "AdviceBalance",
+            "properties": {
+              "strength": {
+                "type": "number"
+              },
+              "volatility": {
+                "type": "number"
+              },
+              "distance": {
+                "type": "number"
+              },
+              "score": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "strength",
+              "volatility",
+              "distance",
+              "score"
+            ],
+            "additionalProperties": false
+          },
+          "priority": {
+            "type": "number"
+          },
+          "confidence": {
+            "type": "string",
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          }
+        },
+        "required": [
+          "entity",
+          "kind",
+          "diagnoses",
+          "evidence",
+          "hotspotFlags",
+          "balance",
+          "priority",
+          "confidence"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "repo",
+    "predictiveMetrics",
+    "cards"
+  ],
+  "additionalProperties": false
+}

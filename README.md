@@ -77,6 +77,7 @@ build cannot silently audit old code. The default JVM options are
 | `chc analyze <repo> [-o dir]` | Score every (client, server) pair and write a JSON and an HTML report. |
 | `chc validate <repo> [-o dir]` | Check the propagation score against a SLOC baseline, calibration constants, and Δ-window sensitivity. |
 | `chc audit <repo> [-o dir]` | Run every analysis (pair scores, class metrics, hotspots, pattern annotations, IDC, SGC profiles, predictor scorecard) and write a combined report. |
+| `chc advise <audit-dir> [-o dir]` | Turn an audit output directory into ranked refactoring advice (advice.json, advice.md). Reads audit.json and graph.jsonl; runs no analysis. |
 | `chc explain <repo> <client> <server>` | Dump one (client, server) edge commit by commit, for checking the co-change proxy by hand. |
 | `chc exit-test <repo>` | Calibrate the ranking on a 3-way temporal split, then report precision@20 on the last window against simple baselines. |
 | `chc idc-release ...` | Release-level IDC and out-degree per client class from release tags (uses the Python miner, see below). |
@@ -99,6 +100,26 @@ pass), so expect it to be slow on large repositories.
 
 Output files are written to the directory given with `-o`, or to a default
 directory named after the command (`chc-audit/`, `chc-report/`, `chc-validate/`).
+
+### chc advise
+
+`chc advise <audit-dir>` reads the `audit.json` and `graph.jsonl` that `chc audit -o` wrote
+and ranks refactoring cards by priority. It writes `advice.json` (the card data) and `advice.md`
+(the top 15 cards, readable) into the same directory, or into `-o`. `chc audit` and `chc serve`
+produce these files too (`chc serve` writes them next to the audit output).
+
+Each card has one or more diagnosis codes:
+
+- `GOD_CLASS`: low cohesion, many methods and a large API (extract a class).
+- `WIDE_API`: a large public surface relative to what clients use (interface segregation).
+- `UNSTABLE_HUB`: a volatile class that many others depend on (a stable interface in front).
+- `UNSHIELDED_CLIENT`: a client that depends on many classes without a shield (put one in front).
+- `HIDDEN_COUPLING`: co-changing classes with no explicit dependency (make it explicit or merge).
+- `PACKAGE_CYCLE`: packages that depend on each other in a cycle.
+
+The web panel shows the cards under **Advice**. Accessor-only (data) classes get no `GOD_CLASS`
+or `WIDE_API`. Test and mock code, and entities that are not in the audit's class metrics (deleted
+classes), get no card; a package flagged `PACKAGE_CYCLE` gets a `package` card (`kind`).
 
 ## Docker
 

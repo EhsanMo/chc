@@ -2,7 +2,7 @@ import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import '@testing-library/jest-dom'
 import FileUpload from '../FileUpload'
-import { makeAudit, makeEdge, makeReport, readFixture } from '../../lib/__tests__/fixtures'
+import { makeAdvice, makeAudit, makeEdge, makeReport, readFixture } from '../../lib/__tests__/fixtures'
 
 function jsonFile(name: string, value: unknown) {
   return new File([JSON.stringify(value)], name, { type: 'application/json' })
@@ -10,13 +10,14 @@ function jsonFile(name: string, value: unknown) {
 
 const graphFile = () => new File([JSON.stringify(makeEdge({ client: 'A', server: 'B' })) + '\n'], 'graph.jsonl', { type: 'application/x-ndjson' })
 
-test('renders the five file inputs with the real file names', () => {
+test('renders the six file inputs with the real file names', () => {
   render(<FileUpload onLoad={vi.fn()} />)
   expect(screen.getByLabelText(/audit\.json \(required\)/)).toBeInTheDocument()
   expect(screen.getByLabelText(/report\.json \(required\)/)).toBeInTheDocument()
   expect(screen.getByLabelText(/graph\.jsonl \(required\)/)).toBeInTheDocument()
   expect(screen.getByLabelText(/ranking\.json \(optional\)/)).toBeInTheDocument()
   expect(screen.getByLabelText(/methods\.jsonl \(optional\)/)).toBeInTheDocument()
+  expect(screen.getByLabelText(/advice\.json \(optional\)/)).toBeInTheDocument()
 })
 
 test('button is disabled until the three required files are chosen', async () => {
@@ -45,9 +46,23 @@ test('calls onLoad with a bundle when the required files are loaded', async () =
     audit: expect.objectContaining({ couplingFactor: 0.5 }),
     report: expect.objectContaining({ repoPath: 'HikariCP' }),
     ranking: null,
+    advice: null,
     graph: [expect.objectContaining({ client: 'A', server: 'B' })],
     methods: null,
   })
+})
+
+test('parses the optional advice file when given', async () => {
+  const user = userEvent.setup()
+  const onLoad = vi.fn()
+  render(<FileUpload onLoad={onLoad} />)
+  await user.upload(screen.getByLabelText(/audit\.json/), jsonFile('audit.json', makeAudit()))
+  await user.upload(screen.getByLabelText(/report\.json/), jsonFile('report.json', makeReport()))
+  await user.upload(screen.getByLabelText(/graph\.jsonl/), graphFile())
+  await user.upload(screen.getByLabelText(/advice\.json/), jsonFile('advice.json', makeAdvice({ repo: 'acme/svc' })))
+  await user.click(screen.getByRole('button', { name: /load/i }))
+
+  expect(onLoad.mock.calls[0][0].advice.repo).toBe('acme/svc')
 })
 
 test('parses the optional ranking and methods files when given', async () => {

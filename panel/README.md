@@ -7,7 +7,7 @@ load it into the page; the panel itself does not run `chc`.
 ## Data
 
 `chc audit <repo> -o <out>` writes five data files (plus two HTML reports) into `<out>`. The upload
-form takes the five data files. The contract (`../contract/README.md`) is the reference for every field.
+form takes six data files (`advice.json` comes from `chc advise`). The contract (`../contract/README.md`) is the reference for every field.
 
 | File | Required | Format | Contents |
 |---|---|---|---|
@@ -15,6 +15,7 @@ form takes the five data files. The contract (`../contract/README.md`) is the re
 | `report.json` | yes | JSON object (one document) | `{repoPath, history, pairs}`: pair-level scores per `(client, server)` |
 | `graph.jsonl` | yes | JSON Lines, one class-pair edge per line | coupling metrics per `(client, server)` |
 | `ranking.json` | no | JSON object | pair ranking (`status`, `rows`); absent means no ranking page data |
+| `advice.json` | no | JSON object | ranked refactoring cards (`repo`, `predictiveMetrics`, `cards`), written by `chc advise`; absent means no advice page data |
 | `methods.jsonl` | no | JSON Lines | method-level edges under each class pair |
 
 `quickstart.sh` in the repository root produces all five on HikariCP in under a minute (see the root
@@ -52,6 +53,7 @@ Tests need Node 22.19 or later.
 | `/hotspots` | Ranked hotspot digest, then hotspots grouped by type |
 | `/graph` | Relationship graph: packages → classes of one package → method call sites of one pair |
 | `/ranking` | Pair ranking (or why ranking was refused) |
+| `/advice` | Ranked refactoring suggestions per class: diagnoses, balance and key evidence, filterable by diagnosis and confidence |
 | `/packages` | Packages → classes → pair drill-down |
 | `/class-metrics` | CK/Martin class metrics |
 | `/clients` | Per-client IDC and SGC profiles, alphabetical, not ranked |

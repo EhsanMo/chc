@@ -1,0 +1,884 @@
+{
+  "repo" : "HikariCP",
+  "predictiveMetrics" : [ "usedApiSurfaceSize", "clientMethodCount", "sumIfaceAlpha", "methodInvocationCount", "methodSitePairs", "icpWeight", "mpc", "instabilityFactor", "cocc", "idc", "idcUnweighted", "idcUsage", "idcNet", "idcNetXCocc", "sgcEdgeGrade", "sgcEdgeGradePat", "sgcMeanGrade", "sgcUnstableShare", "instability", "lcom", "wmc_cc", "dit", "abstractness" ],
+  "cards" : [ {
+    "entity" : "com.zaxxer.hikari.HikariConfig",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "GOD_CLASS",
+      "move" : "Extract Class: split into cohesive groups of methods/fields"
+    }, {
+      "code" : "WIDE_API",
+      "move" : "Interface segregation / move members to the features that own them"
+    }, {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 53.0,
+      "rfc" : 143.0,
+      "lcom" : 3763.0,
+      "wmc" : 90.0,
+      "ca" : 47.0,
+      "ce" : 7.0,
+      "publicApiSurface" : 85.0,
+      "vHat" : 0.2575609591109446,
+      "idcNet" : 0.5906074146340307,
+      "outDegree" : 7.0,
+      "percentiles" : {
+        "cbo" : 1.0,
+        "rfc" : 1.0,
+        "lcom" : 1.0,
+        "wmc" : 1.0,
+        "ca" : 1.0,
+        "ce" : 0.9705882352941176,
+        "publicApiSurface" : 1.0,
+        "idcNet" : 0.9791666666666666,
+        "outDegree" : 0.9583333333333334
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "MODULARITY_VIOLATION", "CROSSING", "CLIQUE" ],
+    "balance" : {
+      "strength" : 1.0,
+      "volatility" : 0.2575609591109446,
+      "distance" : 0.75,
+      "score" : 0.22536583922207654
+    },
+    "priority" : 0.8877743794165573,
+    "confidence" : "high"
+  }, {
+    "entity" : "com.zaxxer.hikari.util.UtilityElf",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 22.0,
+      "rfc" : 46.0,
+      "lcom" : 43.0,
+      "wmc" : 10.0,
+      "ca" : 21.0,
+      "ce" : 1.0,
+      "publicApiSurface" : 9.0,
+      "vHat" : 0.34746110631702504,
+      "idcNet" : 0.037996400957668014,
+      "outDegree" : 1.0,
+      "percentiles" : {
+        "cbo" : 0.9558823529411765,
+        "rfc" : 0.8676470588235294,
+        "lcom" : 0.8823529411764706,
+        "wmc" : 0.8235294117647058,
+        "ca" : 0.9705882352941176,
+        "ce" : 0.6029411764705882,
+        "publicApiSurface" : 0.8382352941176471,
+        "idcNet" : 0.3125,
+        "outDegree" : 0.4375
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "MODULARITY_VIOLATION", "CROSSING", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.9705882352941176,
+      "volatility" : 0.34746110631702504,
+      "distance" : 0.8,
+      "score" : 0.3035174958122248
+    },
+    "priority" : 0.7460204748003452,
+    "confidence" : "medium"
+  }, {
+    "entity" : "com.zaxxer.hikari.HikariDataSource",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 42.0,
+      "rfc" : 50.0,
+      "lcom" : 0.0,
+      "wmc" : 19.0,
+      "ca" : 38.0,
+      "ce" : 4.0,
+      "publicApiSurface" : 21.0,
+      "vHat" : 0.18841039816533195,
+      "idcNet" : 0.24360726993135493,
+      "outDegree" : 4.0,
+      "percentiles" : {
+        "cbo" : 0.9852941176470589,
+        "rfc" : 0.8823529411764706,
+        "lcom" : 0.5588235294117647,
+        "wmc" : 0.8676470588235294,
+        "ca" : 0.9852941176470589,
+        "ce" : 0.8970588235294118,
+        "publicApiSurface" : 0.9117647058823529,
+        "idcNet" : 0.6458333333333334,
+        "outDegree" : 0.8541666666666666
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "MODULARITY_VIOLATION", "CROSSING", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.9852941176470589,
+      "volatility" : 0.18841039816533195,
+      "distance" : 1.0,
+      "score" : 0.18563965701584179
+    },
+    "priority" : 0.6855532721736461,
+    "confidence" : "medium"
+  }, {
+    "entity" : "com.zaxxer.hikari.util.ClockSource",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "UNSTABLE_HUB",
+      "move" : "Put a small stable interface in front; keep the volatile parts behind it"
+    } ],
+    "evidence" : {
+      "cbo" : 12.0,
+      "rfc" : 33.0,
+      "lcom" : 100.0,
+      "wmc" : 20.0,
+      "ca" : 12.0,
+      "ce" : 0.0,
+      "publicApiSurface" : 23.0,
+      "vHat" : 0.4222534810741987,
+      "idcNet" : 0.0,
+      "outDegree" : 0.0,
+      "percentiles" : {
+        "cbo" : 0.8970588235294118,
+        "rfc" : 0.8382352941176471,
+        "lcom" : 0.9411764705882353,
+        "wmc" : 0.8970588235294118,
+        "ca" : 0.9411764705882353,
+        "ce" : 0.45588235294117646,
+        "publicApiSurface" : 0.9411764705882353,
+        "idcNet" : 0.22916666666666666,
+        "outDegree" : 0.22916666666666666
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.9411764705882353,
+      "volatility" : 0.4222534810741987,
+      "distance" : 0.8,
+      "score" : 0.3576735369099095
+    },
+    "priority" : 0.6800198585647851,
+    "confidence" : "medium"
+  }, {
+    "entity" : "com.zaxxer.hikari.pool.HikariPool",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "GOD_CLASS",
+      "move" : "Extract Class: split into cohesive groups of methods/fields"
+    }, {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 28.0,
+      "rfc" : 130.0,
+      "lcom" : 194.0,
+      "wmc" : 29.0,
+      "ca" : 18.0,
+      "ce" : 12.0,
+      "publicApiSurface" : 20.0,
+      "vHat" : 0.09598634396349429,
+      "idcNet" : 0.776765258710309,
+      "outDegree" : 12.0,
+      "percentiles" : {
+        "cbo" : 0.9705882352941176,
+        "rfc" : 0.9852941176470589,
+        "lcom" : 0.9705882352941176,
+        "wmc" : 0.9411764705882353,
+        "ca" : 0.9558823529411765,
+        "ce" : 1.0,
+        "publicApiSurface" : 0.8970588235294118,
+        "idcNet" : 1.0,
+        "outDegree" : 1.0
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "MODULARITY_VIOLATION", "CROSSING", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.9558823529411765,
+      "volatility" : 0.09598634396349429,
+      "distance" : 0.4,
+      "score" : 0.0642261566226322
+    },
+    "priority" : 0.6154490292316801,
+    "confidence" : "high"
+  }, {
+    "entity" : "com.zaxxer.hikari.util.ConcurrentBag",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 5.0,
+      "rfc" : 55.0,
+      "lcom" : 30.0,
+      "wmc" : 17.0,
+      "ca" : 4.0,
+      "ce" : 1.0,
+      "publicApiSurface" : 15.0,
+      "vHat" : 0.1790939166474016,
+      "idcNet" : 0.08445069621483975,
+      "outDegree" : 1.0,
+      "percentiles" : {
+        "cbo" : 0.7941176470588235,
+        "rfc" : 0.8970588235294118,
+        "lcom" : 0.8382352941176471,
+        "wmc" : 0.8529411764705882,
+        "ca" : 0.7794117647058824,
+        "ce" : 0.6029411764705882,
+        "publicApiSurface" : 0.8676470588235294,
+        "idcNet" : 0.4583333333333333,
+        "outDegree" : 0.4375
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "MODULARITY_VIOLATION", "CROSSING", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.7647058823529411,
+      "volatility" : 0.1790939166474016,
+      "distance" : 1.0,
+      "score" : 0.13695417155389533
+    },
+    "priority" : 0.5938920992536567,
+    "confidence" : "medium"
+  }, {
+    "entity" : "com.zaxxer.hikari.pool.ProxyConnection",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "WIDE_API",
+      "move" : "Interface segregation / move members to the features that own them"
+    }, {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 13.0,
+      "rfc" : 99.0,
+      "lcom" : 0.0,
+      "wmc" : 46.0,
+      "ca" : 10.0,
+      "ce" : 6.0,
+      "publicApiSurface" : 33.0,
+      "vHat" : 0.15324459534588827,
+      "idcNet" : 0.4541790833834862,
+      "outDegree" : 6.0,
+      "percentiles" : {
+        "cbo" : 0.9411764705882353,
+        "rfc" : 0.9558823529411765,
+        "lcom" : 0.5588235294117647,
+        "wmc" : 0.9852941176470589,
+        "ca" : 0.9117647058823529,
+        "ce" : 0.9411764705882353,
+        "publicApiSurface" : 0.9852941176470589,
+        "idcNet" : 0.8958333333333334,
+        "outDegree" : 0.9166666666666666
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "MODULARITY_VIOLATION", "CROSSING", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.8970588235294118,
+      "volatility" : 0.15324459534588827,
+      "distance" : 0.0,
+      "score" : 0.06873470820661165
+    },
+    "priority" : 0.5636833840961353,
+    "confidence" : "high"
+  }, {
+    "entity" : "com.zaxxer.hikari.util.PropertyElf",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 5.0,
+      "rfc" : 72.0,
+      "lcom" : 45.0,
+      "wmc" : 10.0,
+      "ca" : 5.0,
+      "ce" : 1.0,
+      "publicApiSurface" : 4.0,
+      "vHat" : 0.0836324750172053,
+      "idcNet" : 0.029749734630178916,
+      "outDegree" : 1.0,
+      "percentiles" : {
+        "cbo" : 0.7941176470588235,
+        "rfc" : 0.9411764705882353,
+        "lcom" : 0.8970588235294118,
+        "wmc" : 0.8235294117647058,
+        "ca" : 0.8382352941176471,
+        "ce" : 0.6029411764705882,
+        "publicApiSurface" : 0.5735294117647058,
+        "idcNet" : 0.2916666666666667,
+        "outDegree" : 0.4375
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "MODULARITY_VIOLATION", "CROSSING", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.8235294117647058,
+      "volatility" : 0.0836324750172053,
+      "distance" : 1.0,
+      "score" : 0.06887380295534554
+    },
+    "priority" : 0.5575377051576855,
+    "confidence" : "medium"
+  }, {
+    "entity" : "com.zaxxer.hikari.util.FastList",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 4.0,
+      "rfc" : 32.0,
+      "lcom" : 353.0,
+      "wmc" : 30.0,
+      "ca" : 4.0,
+      "ce" : 0.0,
+      "publicApiSurface" : 32.0,
+      "vHat" : 0.1813046321209672,
+      "idcNet" : 0.0,
+      "outDegree" : 0.0,
+      "percentiles" : {
+        "cbo" : 0.7352941176470589,
+        "rfc" : 0.8088235294117647,
+        "lcom" : 0.9852941176470589,
+        "wmc" : 0.9558823529411765,
+        "ca" : 0.7794117647058824,
+        "ce" : 0.45588235294117646,
+        "publicApiSurface" : 0.9705882352941176,
+        "idcNet" : 0.22916666666666666,
+        "outDegree" : 0.22916666666666666
+      }
+    },
+    "hotspotFlags" : [ "MODULARITY_VIOLATION", "CROSSING", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.7647058823529411,
+      "volatility" : 0.1813046321209672,
+      "distance" : 1.0,
+      "score" : 0.1386447186807396
+    },
+    "priority" : 0.54516000959879,
+    "confidence" : "medium"
+  }, {
+    "entity" : "com.zaxxer.hikari.pool.PoolBase",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 13.0,
+      "rfc" : 112.0,
+      "lcom" : 70.0,
+      "wmc" : 25.0,
+      "ca" : 5.0,
+      "ce" : 11.0,
+      "publicApiSurface" : 3.0,
+      "vHat" : 0.14633104882373155,
+      "idcNet" : 0.5052282955831221,
+      "outDegree" : 11.0,
+      "percentiles" : {
+        "cbo" : 0.9411764705882353,
+        "rfc" : 0.9705882352941176,
+        "lcom" : 0.9117647058823529,
+        "wmc" : 0.9264705882352942,
+        "ca" : 0.8382352941176471,
+        "ce" : 0.9852941176470589,
+        "publicApiSurface" : 0.5294117647058824,
+        "idcNet" : 0.9166666666666666,
+        "outDegree" : 0.9791666666666666
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "MODULARITY_VIOLATION", "CROSSING", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.9117647058823529,
+      "volatility" : 0.14633104882373155,
+      "distance" : 0.25,
+      "score" : 0.08338717855764113
+    },
+    "priority" : 0.5050036192123486,
+    "confidence" : "medium"
+  }, {
+    "entity" : "com.zaxxer.hikari.pool.PoolEntry",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 10.0,
+      "rfc" : 33.0,
+      "lcom" : 86.0,
+      "wmc" : 17.0,
+      "ca" : 8.0,
+      "ce" : 7.0,
+      "publicApiSurface" : 5.0,
+      "vHat" : 0.2754269406720785,
+      "idcNet" : 0.36959861876946515,
+      "outDegree" : 7.0,
+      "percentiles" : {
+        "cbo" : 0.8823529411764706,
+        "rfc" : 0.8382352941176471,
+        "lcom" : 0.9264705882352942,
+        "wmc" : 0.8529411764705882,
+        "ca" : 0.8676470588235294,
+        "ce" : 0.9705882352941176,
+        "publicApiSurface" : 0.6323529411764706,
+        "idcNet" : 0.8125,
+        "outDegree" : 0.9583333333333334
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "MODULARITY_VIOLATION", "CROSSING", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.8529411764705882,
+      "volatility" : 0.2754269406720785,
+      "distance" : 0.0,
+      "score" : 0.11746148940426877
+    },
+    "priority" : 0.4947137641120251,
+    "confidence" : "medium"
+  }, {
+    "entity" : "com.zaxxer.hikari.pool.ProxyStatement",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 4.0,
+      "rfc" : 43.0,
+      "lcom" : 0.0,
+      "wmc" : 23.0,
+      "ca" : 3.0,
+      "ce" : 3.0,
+      "publicApiSurface" : 22.0,
+      "vHat" : 0.33194411592350065,
+      "idcNet" : 0.20049378205698748,
+      "outDegree" : 3.0,
+      "percentiles" : {
+        "cbo" : 0.7352941176470589,
+        "rfc" : 0.8529411764705882,
+        "lcom" : 0.5588235294117647,
+        "wmc" : 0.9117647058823529,
+        "ca" : 0.7205882352941176,
+        "ce" : 0.8823529411764706,
+        "publicApiSurface" : 0.9264705882352942,
+        "idcNet" : 0.5625,
+        "outDegree" : 0.8333333333333334
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "MODULARITY_VIOLATION", "CROSSING", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.7058823529411765,
+      "volatility" : 0.33194411592350065,
+      "distance" : 0.0,
+      "score" : 0.11715674679652965
+    },
+    "priority" : 0.47610285421504434,
+    "confidence" : "medium"
+  }, {
+    "entity" : "com.zaxxer.hikari.pool.ProxyLeakTask",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 4.0,
+      "rfc" : 10.0,
+      "lcom" : 0.0,
+      "wmc" : 3.0,
+      "ca" : 4.0,
+      "ce" : 1.0,
+      "publicApiSurface" : 1.0,
+      "vHat" : 0.16995378748104983,
+      "idcNet" : 0.05508538813441571,
+      "outDegree" : 1.0,
+      "percentiles" : {
+        "cbo" : 0.7352941176470589,
+        "rfc" : 0.5294117647058824,
+        "lcom" : 0.5588235294117647,
+        "wmc" : 0.5,
+        "ca" : 0.7794117647058824,
+        "ce" : 0.6029411764705882,
+        "publicApiSurface" : 0.4117647058823529,
+        "idcNet" : 0.3958333333333333,
+        "outDegree" : 0.4375
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "MODULARITY_VIOLATION", "CROSSING", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.7647058823529411,
+      "volatility" : 0.16995378748104983,
+      "distance" : 0.0,
+      "score" : 0.06498233050746023
+    },
+    "priority" : 0.4443249831747128,
+    "confidence" : "medium"
+  }, {
+    "entity" : "com.zaxxer.hikari.metrics.prometheus.HikariCPCollector",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 6.0,
+      "rfc" : 12.0,
+      "lcom" : 0.0,
+      "wmc" : 4.0,
+      "ca" : 5.0,
+      "ce" : 1.0,
+      "publicApiSurface" : 1.0,
+      "vHat" : 0.28204059865184167,
+      "idcNet" : 0.017775336623040518,
+      "outDegree" : 1.0,
+      "percentiles" : {
+        "cbo" : 0.8235294117647058,
+        "rfc" : 0.6029411764705882,
+        "lcom" : 0.5588235294117647,
+        "wmc" : 0.5441176470588235,
+        "ca" : 0.8382352941176471,
+        "ce" : 0.6029411764705882,
+        "publicApiSurface" : 0.4117647058823529,
+        "idcNet" : 0.2708333333333333,
+        "outDegree" : 0.4375
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "MODULARITY_VIOLATION", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.8235294117647058,
+      "volatility" : 0.28204059865184167,
+      "distance" : 0.0,
+      "score" : 0.11613436415075833
+    },
+    "priority" : 0.440041949583657,
+    "confidence" : "medium"
+  }, {
+    "entity" : "com.zaxxer.hikari.metrics.prometheus.PrometheusMetricsTracker",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 2.0,
+      "rfc" : 21.0,
+      "lcom" : 19.0,
+      "wmc" : 7.0,
+      "ca" : 0.0,
+      "ce" : 2.0,
+      "publicApiSurface" : 5.0,
+      "vHat" : 0.38918357997390124,
+      "idcNet" : 0.5255014499864511,
+      "outDegree" : 2.0,
+      "percentiles" : {
+        "cbo" : 0.5294117647058824,
+        "rfc" : 0.7794117647058824,
+        "lcom" : 0.7352941176470589,
+        "wmc" : 0.6764705882352942,
+        "ca" : 0.45588235294117646,
+        "ce" : 0.8088235294117647,
+        "publicApiSurface" : 0.6323529411764706,
+        "idcNet" : 0.9583333333333334,
+        "outDegree" : 0.7291666666666666
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "MODULARITY_VIOLATION", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.6029411764705882,
+      "volatility" : 0.38918357997390124,
+      "distance" : 0.0,
+      "score" : 0.11732740278624963
+    },
+    "priority" : 0.4133631991485108,
+    "confidence" : "medium"
+  }, {
+    "entity" : "com.zaxxer.hikari.metrics.prometheus.PrometheusMetricsTrackerFactory",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 5.0,
+      "rfc" : 6.0,
+      "lcom" : 0.0,
+      "wmc" : 2.0,
+      "ca" : 2.0,
+      "ce" : 3.0,
+      "publicApiSurface" : 3.0,
+      "vHat" : 0.2598320070466121,
+      "idcNet" : 0.3740421215798984,
+      "outDegree" : 3.0,
+      "percentiles" : {
+        "cbo" : 0.7941176470588235,
+        "rfc" : 0.4117647058823529,
+        "lcom" : 0.5588235294117647,
+        "wmc" : 0.4264705882352941,
+        "ca" : 0.6764705882352942,
+        "ce" : 0.8823529411764706,
+        "publicApiSurface" : 0.5294117647058824,
+        "idcNet" : 0.8541666666666666,
+        "outDegree" : 0.8333333333333334
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "MODULARITY_VIOLATION", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.7058823529411765,
+      "volatility" : 0.2598320070466121,
+      "distance" : 0.0,
+      "score" : 0.09170541425174544
+    },
+    "priority" : 0.4070143548064562,
+    "confidence" : "medium"
+  }, {
+    "entity" : "com.zaxxer.hikari.pool.ProxyFactory",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 7.0,
+      "rfc" : 6.0,
+      "lcom" : 15.0,
+      "wmc" : 6.0,
+      "ca" : 5.0,
+      "ce" : 5.0,
+      "publicApiSurface" : 0.0,
+      "vHat" : 0.12433725286907286,
+      "idcNet" : 0.15000548181439294,
+      "outDegree" : 5.0,
+      "percentiles" : {
+        "cbo" : 0.8382352941176471,
+        "rfc" : 0.4117647058823529,
+        "lcom" : 0.7058823529411765,
+        "wmc" : 0.6176470588235294,
+        "ca" : 0.8382352941176471,
+        "ce" : 0.9264705882352942,
+        "publicApiSurface" : 0.16176470588235295,
+        "idcNet" : 0.5416666666666666,
+        "outDegree" : 0.8958333333333334
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "MODULARITY_VIOLATION", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.8235294117647058,
+      "volatility" : 0.12433725286907286,
+      "distance" : 0.0,
+      "score" : 0.05119769235785353
+    },
+    "priority" : 0.3913394457389784,
+    "confidence" : "medium"
+  }, {
+    "entity" : "com.zaxxer.hikari.pool.RampUpDown",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 5.0,
+      "rfc" : 16.0,
+      "lcom" : 0.0,
+      "wmc" : 1.0,
+      "ca" : 0.0,
+      "ce" : 5.0,
+      "publicApiSurface" : 1.0,
+      "vHat" : 0.11630017962307901,
+      "idcNet" : 0.26826905195969464,
+      "outDegree" : 5.0,
+      "percentiles" : {
+        "cbo" : 0.7941176470588235,
+        "rfc" : 0.6911764705882353,
+        "lcom" : 0.5588235294117647,
+        "wmc" : 0.3382352941176471,
+        "ca" : 0.45588235294117646,
+        "ce" : 0.9264705882352942,
+        "publicApiSurface" : 0.4117647058823529,
+        "idcNet" : 0.6666666666666666,
+        "outDegree" : 0.8958333333333334
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "MODULARITY_VIOLATION", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.8235294117647058,
+      "volatility" : 0.11630017962307901,
+      "distance" : 0.0,
+      "score" : 0.04788830925656194
+    },
+    "priority" : 0.38885740841300975,
+    "confidence" : "medium"
+  }, {
+    "entity" : "com.zaxxer.hikari.metrics.MetricsTracker",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 1.0,
+      "rfc" : 0.0,
+      "lcom" : 0.0,
+      "wmc" : 0.0,
+      "ca" : 0.0,
+      "ce" : 1.0,
+      "publicApiSurface" : 0.0,
+      "vHat" : 0.58638132587699,
+      "idcNet" : 0.35627709079534614,
+      "outDegree" : 1.0,
+      "percentiles" : {
+        "cbo" : 0.36764705882352944,
+        "rfc" : 0.08823529411764706,
+        "lcom" : 0.5588235294117647,
+        "wmc" : 0.08823529411764706,
+        "ca" : 0.45588235294117646,
+        "ce" : 0.6029411764705882,
+        "publicApiSurface" : 0.16176470588235295,
+        "idcNet" : 0.7708333333333334,
+        "outDegree" : 0.4375
+      }
+    },
+    "hotspotFlags" : [ "MODULARITY_VIOLATION", "CROSSING", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.38235294117647056,
+      "volatility" : 0.58638132587699,
+      "distance" : 0.0,
+      "score" : 0.11210231230001279
+    },
+    "priority" : 0.38187085187206843,
+    "confidence" : "medium"
+  }, {
+    "entity" : "com.zaxxer.hikari.util.DriverDataSource",
+    "kind" : "class",
+    "diagnoses" : [ {
+      "code" : "HIDDEN_COUPLING",
+      "move" : "Make the dependency explicit or merge the duplicated knowledge"
+    } ],
+    "evidence" : {
+      "cbo" : 2.0,
+      "rfc" : 16.0,
+      "lcom" : 30.0,
+      "wmc" : 9.0,
+      "ca" : 1.0,
+      "ce" : 1.0,
+      "publicApiSurface" : 10.0,
+      "vHat" : 0.12753812543635248,
+      "idcNet" : 0.06949222126340501,
+      "outDegree" : 1.0,
+      "percentiles" : {
+        "cbo" : 0.5294117647058824,
+        "rfc" : 0.6911764705882353,
+        "lcom" : 0.8382352941176471,
+        "wmc" : 0.7941176470588235,
+        "ca" : 0.6470588235294118,
+        "ce" : 0.6029411764705882,
+        "publicApiSurface" : 0.8529411764705882,
+        "idcNet" : 0.4166666666666667,
+        "outDegree" : 0.4375
+      }
+    },
+    "hotspotFlags" : [ "UNSTABLE_INTERFACE", "MODULARITY_VIOLATION", "CROSSING", "CLIQUE" ],
+    "balance" : {
+      "strength" : 0.38235294117647056,
+      "volatility" : 0.12753812543635248,
+      "distance" : 0.0,
+      "score" : 0.024382288686361504
+    },
+    "priority" : 0.36608083416182996,
+    "confidence" : "medium"
+  }, {
+    "entity" : "com.zaxxer.hikari",
+    "kind" : "package",
+    "diagnoses" : [ {
+      "code" : "PACKAGE_CYCLE",
+      "move" : "Break the cycle: move the shared type down a layer or invert one dependency"
+    } ],
+    "evidence" : {
+      "cbo" : null,
+      "rfc" : null,
+      "lcom" : null,
+      "wmc" : null,
+      "ca" : null,
+      "ce" : null,
+      "publicApiSurface" : null,
+      "vHat" : null,
+      "idcNet" : null,
+      "outDegree" : null,
+      "percentiles" : { }
+    },
+    "hotspotFlags" : [ "PACKAGE_CYCLE" ],
+    "balance" : {
+      "strength" : 0.0,
+      "volatility" : 0.0,
+      "distance" : 0.0,
+      "score" : 0.0
+    },
+    "priority" : 0.15000000000000002,
+    "confidence" : "low"
+  }, {
+    "entity" : "com.zaxxer.hikari.pool",
+    "kind" : "package",
+    "diagnoses" : [ {
+      "code" : "PACKAGE_CYCLE",
+      "move" : "Break the cycle: move the shared type down a layer or invert one dependency"
+    } ],
+    "evidence" : {
+      "cbo" : null,
+      "rfc" : null,
+      "lcom" : null,
+      "wmc" : null,
+      "ca" : null,
+      "ce" : null,
+      "publicApiSurface" : null,
+      "vHat" : null,
+      "idcNet" : null,
+      "outDegree" : null,
+      "percentiles" : { }
+    },
+    "hotspotFlags" : [ "PACKAGE_CYCLE" ],
+    "balance" : {
+      "strength" : 0.0,
+      "volatility" : 0.0,
+      "distance" : 0.0,
+      "score" : 0.0
+    },
+    "priority" : 0.15000000000000002,
+    "confidence" : "low"
+  }, {
+    "entity" : "com.zaxxer.hikari.util",
+    "kind" : "package",
+    "diagnoses" : [ {
+      "code" : "PACKAGE_CYCLE",
+      "move" : "Break the cycle: move the shared type down a layer or invert one dependency"
+    } ],
+    "evidence" : {
+      "cbo" : null,
+      "rfc" : null,
+      "lcom" : null,
+      "wmc" : null,
+      "ca" : null,
+      "ce" : null,
+      "publicApiSurface" : null,
+      "vHat" : null,
+      "idcNet" : null,
+      "outDegree" : null,
+      "percentiles" : { }
+    },
+    "hotspotFlags" : [ "PACKAGE_CYCLE" ],
+    "balance" : {
+      "strength" : 0.0,
+      "volatility" : 0.0,
+      "distance" : 0.0,
+      "score" : 0.0
+    },
+    "priority" : 0.15000000000000002,
+    "confidence" : "low"
+  } ]
+}

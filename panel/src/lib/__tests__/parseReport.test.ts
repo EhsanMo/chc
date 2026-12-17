@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
-import { parseAuditJson, parseJsonl, parseRankingJson, parseReportJson, toNum } from "../parseReport.js";
+import { parseAdviceJson, parseAuditJson, parseJsonl, parseRankingJson, parseReportJson, toNum } from "../parseReport.js";
 import type { GraphEdge, MethodEdge } from "../../types/contract.gen.js";
-import { makeAudit, makeReport, readFixture } from "./fixtures.js";
+import { makeAdvice, makeAudit, makeReport, readFixture } from "./fixtures.js";
 
 describe("toNum", () => {
   it("passes real numbers through", () => {
@@ -135,5 +135,18 @@ describe("real HikariCP JSONL fixtures", () => {
     expect(methods.length).toBe(1540);
     expect(graph[0]!.uses).toBe(true);
     expect(methods[0]!.caller).toBeTypeOf("string");
+  });
+});
+
+describe("parseAdviceJson", () => {
+  it("accepts an advice document", () => {
+    const advice = makeAdvice();
+    expect(parseAdviceJson(advice)).toEqual(advice);
+  });
+
+  it("rejects a document whose cards are not an array", () => {
+    expect(() => parseAdviceJson({ repo: "r", predictiveMetrics: [], cards: {} })).toThrow(
+      "Expected array for cards, got object",
+    );
   });
 });
