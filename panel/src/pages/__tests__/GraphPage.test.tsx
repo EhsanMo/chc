@@ -290,6 +290,7 @@ describe("real HikariCP fixture", () => {
     audit: parseAuditJson(JSON.parse(readFixture("audit.json"))),
     report: parseReportJson(JSON.parse(readFixture("report.json"))),
     ranking: null,
+    advice: null,
     graph: parseJsonl<GraphEdge>(readFixture("graph.jsonl")),
     methods: parseJsonl<MethodEdge>(readFixture("methods.jsonl")),
   };

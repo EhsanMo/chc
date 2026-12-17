@@ -16,3 +16,4 @@ chc-out/
 .matplotlib-cache/
 panel/node_modules/
 panel/dist/
+.claude/resume-briefs/

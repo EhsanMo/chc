@@ -4,7 +4,7 @@ import { useRun, useRunLink } from "../context/RunContext.js";
 import { submitJob } from "../services/api.js";
 import { formatWhen, repoName } from "../lib/repos.js";
 
-type IconName = "grid" | "flame" | "list" | "graph" | "box" | "sort" | "bars" | "repo" | "down" | "right" | "refresh";
+type IconName = "grid" | "flame" | "list" | "graph" | "box" | "sort" | "bars" | "repo" | "down" | "right" | "refresh" | "bulb";
 
 const ICONS: Record<IconName, ReactNode> = {
   grid: (
@@ -32,6 +32,7 @@ const ICONS: Record<IconName, ReactNode> = {
   down: <path d="m6 9 6 6 6-6" />,
   right: <path d="m9 6 6 6-6 6" />,
   refresh: <path d="M20 11a8 8 0 1 0-2.3 5.7M20 4.5V11h-6.5" />,
+  bulb: <path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5.9 1.2.9 2V16h5.4v-.2c0-.8.3-1.5.9-2A6 6 0 0 0 12 3z" />,
 };
 
 function Icon({ name, size = 16, className }: { name: IconName; size?: number; className?: string }) {
@@ -56,6 +57,7 @@ function Icon({ name, size = 16, className }: { name: IconName; size?: number; c
 /** Analysis sections in the rail. Hotspots also stays active on its Patterns tab (hotspots/patterns). */
 const ANALYSIS: { path: string; label: string; icon: IconName }[] = [
   { path: "/", label: "Overview", icon: "grid" },
+  { path: "/advice", label: "Advice", icon: "bulb" },
   { path: "/hotspots", label: "Hotspots", icon: "flame" },
   { path: "/ranking", label: "Ranking", icon: "list" },
   { path: "/graph", label: "Graph", icon: "graph" },
@@ -69,6 +71,7 @@ const PAGE_TITLES: Record<string, string> = {
   "": "Overview",
   hotspots: "Hotspots",
   ranking: "Ranking",
+  advice: "Advice",
   graph: "Graph",
   packages: "Packages",
   "class-metrics": "Metrics",

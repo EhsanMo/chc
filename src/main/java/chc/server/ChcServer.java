@@ -1,5 +1,6 @@
 package chc.server;
 
+import chc.advice.AdviceWriter;
 import com.fasterxml.jackson.databind.DeserializationFeature;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
@@ -71,7 +72,8 @@ public final class ChcServer {
           "report", new Artifact("report.json", "application/json"),
           "ranking", new Artifact("ranking.json", "application/json"),
           "graph", new Artifact("graph.jsonl", NDJSON_TYPE),
-          "methods", new Artifact("methods.jsonl", NDJSON_TYPE));
+          "methods", new Artifact("methods.jsonl", NDJSON_TYPE),
+          "advice", new Artifact("advice.json", "application/json"));
 
   private record Artifact(String file, String contentType) {}
 
@@ -92,6 +94,10 @@ public final class ChcServer {
   private final int maxFinishedJobs;
   private final String token;
   private final Map<String, Job> jobs = new ConcurrentHashMap<>();
+  /** One lock per job so advice generation for one job does not block the others. */
+  private final Map<String, Object> adviceLocks = new ConcurrentHashMap<>();
+  /** Jobs whose advice generation failed; they answer 404 without trying again. */
+  private final Set<String> adviceFailed = ConcurrentHashMap.newKeySet();
   private final ExecutorService worker = Executors.newSingleThreadExecutor(task -> thread("chc-analysis", task));
   private final ObjectMapper json =
       new ObjectMapper().enable(DeserializationFeature.FAIL_ON_TRAILING_TOKENS);
@@ -392,6 +398,8 @@ public final class ChcServer {
       Job job = finished.get(i);
       deleteTree(job.outDir());
       jobs.remove(job.id());
+      adviceLocks.remove(job.id());
+      adviceFailed.remove(job.id());
     }
   }
 
@@ -418,8 +426,8 @@ public final class ChcServer {
     if (job.status() != JobStatus.DONE) {
       throw new HttpError(409, "job is " + job.status().name() + ", not DONE");
     }
-    Path file = job.outDir().resolve(artifact.file());
-    if (!Files.isRegularFile(file)) {
+    Path file = "advice".equals(name) ? adviceFile(job) : job.outDir().resolve(artifact.file());
+    if (file == null || !Files.isRegularFile(file)) {
       throw new HttpError(404, "artifact not produced");
     }
     ex.getResponseHeaders().set("Content-Type", artifact.contentType());
@@ -428,6 +436,37 @@ public final class ChcServer {
         OutputStream out = ex.getResponseBody()) {
       in.transferTo(out);
     }
+  }
+
+  /**
+   * The advice.json of a finished job. Jobs that ran before advice existed get it generated here;
+   * returns null when the audit output is missing or generation fails (a failure is remembered, so
+   * repeat requests do not regenerate).
+   */
+  private Path adviceFile(Job job) {
+    Path dir = job.outDir();
+    Path advice = dir.resolve("advice.json");
+    if (Files.isRegularFile(advice)) {
+      return advice;
+    }
+    if (adviceFailed.contains(job.id())
+        || !Files.isRegularFile(dir.resolve("audit.json"))
+        || !Files.isRegularFile(dir.resolve("graph.jsonl"))) {
+      return null;
+    }
+    synchronized (adviceLocks.computeIfAbsent(job.id(), k -> new Object())) {
+      // another request may have generated it while this one waited for the lock
+      if (!Files.isRegularFile(advice)) {
+        try {
+          AdviceWriter.writeAtomically(dir);
+        } catch (IOException | RuntimeException e) {
+          adviceFailed.add(job.id());
+          System.err.println("advice not generated for job " + job.id() + ": " + describe(e));
+          return null;
+        }
+      }
+    }
+    return advice;
   }
 
   private Job find(String id) {

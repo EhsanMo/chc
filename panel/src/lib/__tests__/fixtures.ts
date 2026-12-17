@@ -2,7 +2,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { Bundle } from "../../types/bundle.js";
-import type { AuditJson, GraphEdge, ReportJson } from "../../types/contract.gen.js";
+import type { AdviceCard, AdviceJson, AuditJson, GraphEdge, ReportJson } from "../../types/contract.gen.js";
 import { parseJsonl } from "../parseReport.js";
 
 /** The real HikariCP output the contract is validated against (this file is panel/src/lib/__tests__). */
@@ -51,5 +51,27 @@ export function makeReport(overrides: Partial<ReportJson> = {}): ReportJson {
 }
 
 export function makeBundle(overrides: Partial<Bundle> = {}): Bundle {
-  return { audit: makeAudit(), report: makeReport(), ranking: null, graph: [], methods: [], ...overrides };
+  return { audit: makeAudit(), report: makeReport(), ranking: null, advice: null, graph: [], methods: [], ...overrides };
+}
+
+/** One advice card with every evidence value set; overridden as given. */
+export function makeAdviceCard(overrides: Partial<AdviceCard> = {}): AdviceCard {
+  return {
+    entity: "com.example.pkgA.Foo",
+    kind: "class",
+    diagnoses: [{ code: "GOD_CLASS", move: "Split the class along its responsibilities" }],
+    evidence: {
+      cbo: 12, rfc: 40, lcom: 970, wmc: 55, ca: 3, ce: 9, publicApiSurface: 14, vHat: 0.5123,
+      idcNet: 0.25, outDegree: 4, percentiles: { lcom: 1, cbo: 0.8 },
+    },
+    hotspotFlags: [],
+    balance: { strength: 0.97, volatility: 0.25, distance: 1, score: 0.249 },
+    priority: 1,
+    confidence: "high",
+    ...overrides,
+  };
+}
+
+export function makeAdvice(overrides: Partial<AdviceJson> = {}): AdviceJson {
+  return { repo: "HikariCP", predictiveMetrics: ["cbo", "lcom"], cards: [makeAdviceCard()], ...overrides };
 }

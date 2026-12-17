@@ -185,7 +185,7 @@ public final class Statistics {
     return q3 - q1;
   }
 
-  private static double percentile(double[] sorted, double p) {
+  public static double percentile(double[] sorted, double p) {
     int n = sorted.length;
     double index = p * (n - 1);
     int lower = (int) Math.floor(index);

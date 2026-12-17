@@ -1,19 +1,20 @@
 import { useState, type FormEvent } from 'react'
 import type { Bundle } from '../types/bundle.js'
 import type { GraphEdge, MethodEdge } from '../types/contract.gen.js'
-import { parseAuditJson, parseJsonl, parseRankingJson, parseReportJson } from '../lib/parseReport.js'
+import { parseAdviceJson, parseAuditJson, parseJsonl, parseRankingJson, parseReportJson } from '../lib/parseReport.js'
 
 interface FileUploadProps {
   onLoad: (bundle: Bundle) => void
 }
 
-type FileKey = 'audit' | 'report' | 'graph' | 'ranking' | 'methods'
+type FileKey = 'audit' | 'report' | 'graph' | 'ranking' | 'advice' | 'methods'
 
 const FILES: { key: FileKey; label: string; accept: string; required: boolean }[] = [
   { key: 'audit', label: 'audit.json (required)', accept: '.json', required: true },
   { key: 'report', label: 'report.json (required)', accept: '.json', required: true },
   { key: 'graph', label: 'graph.jsonl (required)', accept: '.jsonl', required: true },
   { key: 'ranking', label: 'ranking.json (optional)', accept: '.json', required: false },
+  { key: 'advice', label: 'advice.json (optional)', accept: '.json', required: false },
   { key: 'methods', label: 'methods.jsonl (optional)', accept: '.jsonl', required: false },
 ]
 
@@ -23,6 +24,7 @@ export default function FileUpload({ onLoad }: FileUploadProps) {
     report: null,
     graph: null,
     ranking: null,
+    advice: null,
     methods: null,
   })
   const [error, setError] = useState<string | null>(null)
@@ -37,8 +39,9 @@ export default function FileUpload({ onLoad }: FileUploadProps) {
       const report = parseReportJson(JSON.parse(await files.report!.text()))
       const graph = parseJsonl<GraphEdge>(await files.graph!.text())
       const ranking = files.ranking ? parseRankingJson(JSON.parse(await files.ranking.text())) : null
+      const advice = files.advice ? parseAdviceJson(JSON.parse(await files.advice.text())) : null
       const methods = files.methods ? parseJsonl<MethodEdge>(await files.methods.text()) : null
-      onLoad({ audit, report, ranking, graph, methods })
+      onLoad({ audit, report, ranking, advice, graph, methods })
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Failed to parse files')
     }

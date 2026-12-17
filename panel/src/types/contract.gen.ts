@@ -353,6 +353,59 @@ export interface RankingMetric {
 }
 
 /**
+ * A double written with `putDoubleOrNull`: NaN/absent becomes null.
+ */
+export interface AdviceJson {
+  repo: string;
+  predictiveMetrics: string[];
+  cards: AdviceCard[];
+}
+/**
+ * One entity with its diagnoses, raw evidence, balance and priority.
+ */
+export interface AdviceCard {
+  entity: string;
+  kind: 'class' | 'package';
+  diagnoses: AdviceDiagnosis[];
+  evidence: AdviceEvidence;
+  hotspotFlags: string[];
+  balance: AdviceBalance;
+  priority: number;
+  confidence: 'high' | 'medium' | 'low';
+}
+export interface AdviceDiagnosis {
+  code: string;
+  move: string;
+}
+/**
+ * Raw metric values for the entity; null when the audit has no such value for it.
+ */
+export interface AdviceEvidence {
+  cbo: NumOrNull;
+  rfc: NumOrNull;
+  lcom: NumOrNull;
+  wmc: NumOrNull;
+  ca: NumOrNull;
+  ce: NumOrNull;
+  publicApiSurface: NumOrNull;
+  vHat: NumOrNull;
+  idcNet: NumOrNull;
+  outDegree: NumOrNull;
+  /**
+   * Metric name -> percentile (0..1).
+   */
+  percentiles: {
+    [k: string]: number;
+  };
+}
+export interface AdviceBalance {
+  strength: number;
+  volatility: number;
+  distance: number;
+  score: number;
+}
+
+/**
  * Fully qualified Java type name.
  */
 export interface GraphEdge {

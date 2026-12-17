@@ -1,5 +1,5 @@
-import { cancelJob, loadRunSummary } from '../api'
-import { makeAudit, makeReport } from '../../lib/__tests__/fixtures'
+import { cancelJob, loadBundle, loadRunSummary } from '../api'
+import { makeAdvice, makeAudit, makeReport } from '../../lib/__tests__/fixtures'
 
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } })
@@ -108,4 +108,36 @@ test('at most four summary loads are in flight; the next starts when one finishe
   await flush()
   expect(audits()).toContain('/api/jobs/cap-5/audit')
   expect(audits()).toHaveLength(4)
+})
+
+/** Serves the five artifacts of a run; advice answers with `adviceResponse`. */
+function bundleFetch(adviceResponse: Response | null) {
+  return vi.fn(async (input: RequestInfo | URL) => {
+    const url = String(input)
+    if (url.endsWith('/audit')) return json(makeAudit())
+    if (url.endsWith('/report')) return json(makeReport())
+    if (url.endsWith('/graph')) return new Response('', { status: 200 })
+    if (url.endsWith('/advice')) return adviceResponse ?? new Response('', { status: 404 })
+    return new Response('', { status: 404 })
+  })
+}
+
+test('loadBundle returns advice null when /advice is not found', async () => {
+  vi.stubGlobal('fetch', bundleFetch(null))
+  const bundle = await loadBundle('run-1')
+  expect(bundle.advice).toBeNull()
+})
+
+test('loadBundle returns advice null when /advice is not valid JSON or not an advice document', async () => {
+  vi.stubGlobal('fetch', bundleFetch(new Response('{not json', { status: 200 })))
+  expect((await loadBundle('run-3')).advice).toBeNull()
+  vi.stubGlobal('fetch', bundleFetch(json({ repo: 'x' })))
+  expect((await loadBundle('run-4')).advice).toBeNull()
+})
+
+test('loadBundle parses advice when /advice answers 200', async () => {
+  const advice = makeAdvice({ repo: 'acme/svc' })
+  vi.stubGlobal('fetch', bundleFetch(json(advice)))
+  const bundle = await loadBundle('run-2')
+  expect(bundle.advice).toEqual(advice)
 })

@@ -2,7 +2,7 @@
 //
 //   node scripts/contract-check.mjs [DIR ...]
 //
-// Each DIR holds some of audit.json, report.json, ranking.json (`chc audit -o DIR`), graph.jsonl
+// Each DIR holds some of audit.json, report.json, ranking.json (`chc audit -o DIR`), advice.json (`chc advise DIR`), graph.jsonl
 // (`chc audit -o DIR` or `chc graph ROOT > DIR/graph.jsonl`) and methods.jsonl (`chc audit -o DIR`
 // or `chc graph --methods ROOT > DIR/methods.jsonl`).
 // Defaults to every directory under ../contract/fixtures. Exits 1 on any violation.
@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'contract');
 const schemaDir = join(root, 'schema');
-const files = ['audit', 'report', 'ranking', 'graph', 'methods'];
+const files = ['audit', 'report', 'ranking', 'advice', 'graph', 'methods'];
 // graph and methods are JSONL: the schema applies to each line.
 const ext = (f) => (f === 'graph' || f === 'methods' ? 'jsonl' : 'json');
 

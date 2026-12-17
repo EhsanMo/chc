@@ -1,4 +1,4 @@
-import type { AuditJson, Num, RankingJson, ReportJson } from "../types/contract.gen.js";
+import type { AdviceJson, AuditJson, Num, RankingJson, ReportJson } from "../types/contract.gen.js";
 
 /** Maps a contract `num` to a number. Jackson writes NaN and ±Infinity as the strings "NaN", "Infinity", "-Infinity". */
 export function toNum(n: Num): number {
@@ -82,4 +82,11 @@ export function parseRankingJson(json: unknown): RankingJson {
   assertArray(json.usedMetrics, "usedMetrics");
   assertArray(json.rows, "rows");
   return json as unknown as RankingJson;
+}
+
+export function parseAdviceJson(json: unknown): AdviceJson {
+  assertObject(json, "advice.json root");
+  assertArray(json.predictiveMetrics, "predictiveMetrics");
+  assertArray(json.cards, "cards");
+  return json as unknown as AdviceJson;
 }

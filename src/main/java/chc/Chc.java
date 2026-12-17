@@ -1,5 +1,6 @@
 package chc;
 
+import chc.cli.AdviseCommand;
 import chc.cli.AnalyzeCommand;
 import chc.cli.AuditCommand;
 import chc.cli.ChangesCommand;
@@ -39,6 +40,7 @@ import picocli.CommandLine.Command;
       AnalyzeCommand.class,
       ValidateCommand.class,
       AuditCommand.class,
+      AdviseCommand.class,
       ReplayCommand.class,
       ExplainCommand.class,
       ExitTestCommand.class,

@@ -11,7 +11,7 @@ const schemaDir = join(here, '..', '..', 'contract', 'schema');
 const out = join(here, '..', 'src', 'types', 'contract.gen.ts');
 
 const parts = [];
-for (const name of ['audit', 'report', 'ranking', 'graph', 'methods']) {
+for (const name of ['audit', 'report', 'ranking', 'advice', 'graph', 'methods']) {
   parts.push(await compileFromFile(join(schemaDir, `${name}.schema.json`), {
     cwd: schemaDir,
     bannerComment: '',
